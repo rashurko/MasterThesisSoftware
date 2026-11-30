@@ -1,0 +1,13 @@
+{
+  "N": 5,
+  "M": 10,
+  "g": 1,
+  "seed": 52,
+  "method": "Projection",
+  "MinEigenValGamma": -1.08201e-06,
+  "MinEigenValQ": 0.00253321,
+  "MinEigenValG": -0.000326315,
+  "SaturationRatioGamma": 0.0222222,
+  "SaturationRatioQ": 0,
+  "SaturationRatioG": 0.07
+}

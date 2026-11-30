@@ -35,11 +35,16 @@ int main() {
         std::cout << "4. Perform Projection Method" << std::endl;
         std::cout << "5. Perform Projection Method with exact projections" << std::endl;
         std::cout << "6. Perform ADMM Method" << std::endl;
-        std::cout << "7. Run PR and ED comparison" << std::endl;
-        std::cout << "8. Run PR and ED comparison for multiple g values" << std::endl;
-        std::cout << "9. Run Projection Method for multiple alpha values" << std::endl;
-        std::cout << "10. Run Projection Method for multiple step sizes" << std::endl;
-        std::cout << "11. Exit" << std::endl;
+        std::cout << "7. Test the closest PSD matrix with trace and norm constraints" << std::endl;
+        std::cout << "8. Perform closest PSD matrix with trace and norm constraints" << std::endl;
+        std::cout << "9. Run importance comparison of different methods" << std::endl;
+        std::cout << "10. Run Exact eigenvalue and Lanczos comparison" << std::endl;
+        std::cout << "11. Run PR and ED comparison" << std::endl;
+        std::cout << "12. Run PR and ED comparison for multiple g values" << std::endl;
+        std::cout << "13. Run Projection Method for multiple alpha values" << std::endl;
+        std::cout << "14. Run Projection Method for multiple step sizes" << std::endl;
+        std::cout << "15. Run saturation ratios comparison for multiple M values" << std::endl;
+        std::cout << "16. Exit" << std::endl;
 
         int choice;
         std::cin >> choice;
@@ -76,12 +81,68 @@ int main() {
             case 6: {
                 double alpha = 0.0;
                 double rho = 1.0;
-                sys.performADMM(alpha, rho, 1e-5, 10.0, 2.0, 100000);
-                sys.saveToJsonADMM("ADMM.json");
+
+                bool norm = false;
+                std::cout << "Use the norm condition? (0 for no, 1 for yes): ";
+                std::cin >> norm;
+                bool FrankWolfe = false;
+                std::cout << "Use Frank-Wolfe for the projection? (0 for no, 1 for yes): ";
+                std::cin >> FrankWolfe;
+
+                sys.performADMM(alpha, rho, 1e-5, 10.0, 2.0, 100000, norm, FrankWolfe);
+
+                if (norm) {
+                    sys.saveToJsonADMM("ADMM_norms.json");
+                } else {
+                    sys.saveToJsonADMM("ADMM.json");
+                }
+
                 break;
             }
 
             case 7: {
+                unsigned int n_tests;
+                std::cout << "Enter the number of tests to run: ";
+                std::cin >> n_tests;
+                bool test_result = sys.test_getFClosestNorm(n_tests);
+                if (test_result) {
+                    std::cout << "All tests passed!" << std::endl;
+                } else {
+                    std::cout << "Some tests failed." << std::endl;
+                }
+                break;
+            }
+
+            case 8: {
+                double alpha = 1e-3;
+                sys.getClosestGamma(alpha);
+                sys.saveToJsonClosestGamma("closestGamma.json");
+                break;
+            }
+
+            case 9: {
+                sys.calcSmallestEigenval("ADMM", "smallestEigenval_ADMM.json");
+                sys.calcSmallestEigenval("Projection", "smallestEigenval_Projection.json");
+                sys.calcSmallestEigenval("SDP", "smallestEigenval_SDP.json");
+                break;
+            }
+
+            case 10: {
+                unsigned int Dmin;
+                unsigned int Dmax;
+                unsigned int n;
+                std::cout << "Enter the minimum dimension (Dmin): ";
+                std::cin >> Dmin;
+                std::cout << "Enter the maximum dimension (Dmax): ";
+                std::cin >> Dmax;
+                std::cout << "Enter the number of points (n): ";
+                std::cin >> n;
+
+                sys.compareLanczosToExact(Dmin, Dmax, n);
+                break;
+            }
+
+            case 11: {
                 // Inputs for the comparison
                 unsigned int M_min;
                 unsigned int M_max;
@@ -96,7 +157,7 @@ int main() {
                 sys.runExactDiagAndSDPMultiple(N, g, M_min, M_max, M_step);
                 break;
             }
-            case 8: {
+            case 12: {
                 // Inputs for the comparison
                 double g_min;
                 double g_max;
@@ -117,7 +178,7 @@ int main() {
                 sys.runExactDiagAndSDPMultipleG(N, M, g_min, g_max, n_g);
                 break;
             }
-            case 9: {
+            case 13: {
                 // Inputs for the comparison
                 double alpha_min;
                 double alpha_max;
@@ -138,7 +199,7 @@ int main() {
                 sys.runProjectionMethodMultipleAlphas(N, M, g, alpha_min, alpha_max, n_alpha);
                 break;
             }
-            case 10: {
+            case 14: {
                 // Inputs for the comparison
                 double step_size_min;
                 double step_size_max;
@@ -159,7 +220,22 @@ int main() {
                 break;
             }
 
-            case 11: {
+            case 15: {
+                unsigned int M_min;
+                unsigned int M_max;
+                unsigned int M_step;
+                std::cout << "Enter the minimum number of 1p-states (M_min): ";
+                std::cin >> M_min;
+                std::cout << "Enter the maximum number of 1p-states (M_max): ";
+                std::cin >> M_max;
+                std::cout << "Enter the step size for 1p-states (M_step): ";
+                std::cin >> M_step;
+
+                sys.runSaturationRatiosMultiple(N, g, M_min, M_max, M_step);
+                break;
+            }
+
+            case 16: {
                 running = false;
                 break;
             }

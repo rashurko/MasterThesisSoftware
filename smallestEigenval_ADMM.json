@@ -1,0 +1,13 @@
+{
+  "N": 5,
+  "M": 10,
+  "g": 1,
+  "seed": 52,
+  "method": "ADMM",
+  "MinEigenValGamma": -4.01814e-07,
+  "MinEigenValQ": -3.99873e-07,
+  "MinEigenValG": -3.0265e-06,
+  "SaturationRatioGamma": 0.155556,
+  "SaturationRatioQ": 0.177778,
+  "SaturationRatioG": 0.2
+}

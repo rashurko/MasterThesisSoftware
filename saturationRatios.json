@@ -1,0 +1,152 @@
+{
+  "N": 5,
+  "g": 1,
+  "seed": 52,
+  "alpha": 0.01,
+  "results": [
+    {
+      "M": 7,
+      "SDP": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.952381,
+        "SaturationRatioG": 0.571429
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.904762,
+        "SaturationRatioG": 0.142857
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.857143,
+        "SaturationRatioG": 0.44898
+      }
+    },
+    {
+      "M": 8,
+      "SDP": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.5,
+        "SaturationRatioG": 0.15625
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.214286,
+        "SaturationRatioG": 0.046875
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.428571,
+        "SaturationRatioG": 0.09375
+      }
+    },
+    {
+      "M": 9,
+      "SDP": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.361111,
+        "SaturationRatioG": 0.197531
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.0833333,
+        "SaturationRatioG": 0.0740741
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0.333333,
+        "SaturationRatioG": 0.17284
+      }
+    },
+    {
+      "M": 10,
+      "SDP": {
+        "SaturationRatioGamma": 0.155556,
+        "SaturationRatioQ": 0.133333,
+        "SaturationRatioG": 0.21
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.08
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0.155556,
+        "SaturationRatioQ": 0.133333,
+        "SaturationRatioG": 0.19
+      }
+    },
+    {
+      "M": 11,
+      "SDP": {
+        "SaturationRatioGamma": 0.363636,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.190083
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0.0545455,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.0743802
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0.363636,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.165289
+      }
+    },
+    {
+      "M": 12,
+      "SDP": {
+        "SaturationRatioGamma": 0.439394,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.180556
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0.0454545,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.0694444
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0.439394,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.159722
+      }
+    },
+    {
+      "M": 13,
+      "SDP": {
+        "SaturationRatioGamma": 0.5,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.159763
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0.102564,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.0591716
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0.5,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.153846
+      }
+    },
+    {
+      "M": 14,
+      "SDP": {
+        "SaturationRatioGamma": 0.549451,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.147959
+      },
+      "Projection": {
+        "SaturationRatioGamma": 0.131868,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.0612245
+      },
+      "ADMM": {
+        "SaturationRatioGamma": 0.549451,
+        "SaturationRatioQ": 0,
+        "SaturationRatioG": 0.142857
+      }
+    }
+  ]
+}

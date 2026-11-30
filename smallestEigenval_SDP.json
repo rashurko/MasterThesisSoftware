@@ -1,0 +1,13 @@
+{
+  "N": 5,
+  "M": 10,
+  "g": 1,
+  "seed": 52,
+  "method": "SDP",
+  "MinEigenValGamma": 1.1547e-09,
+  "MinEigenValQ": 1.38857e-09,
+  "MinEigenValG": 6.01354e-10,
+  "SaturationRatioGamma": 0.155556,
+  "SaturationRatioQ": 0.177778,
+  "SaturationRatioG": 0.22
+}
