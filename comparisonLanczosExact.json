@@ -1,0 +1,6002 @@
+{
+  "D_1": {
+    "exact_eigenvalues": [0.768794],
+    "elapsed_time_exact": 1.633e-06,
+    "lanczos_eigenvalues": [0.768794],
+    "elapsed_time_lanczos": 2.535e-06
+  },
+  "D_2": {
+    "exact_eigenvalues": [0.127357],
+    "elapsed_time_exact": 1.7554e-05,
+    "lanczos_eigenvalues": [0.127357],
+    "elapsed_time_lanczos": 2.185e-06
+  },
+  "D_3": {
+    "exact_eigenvalues": [-1.17427],
+    "elapsed_time_exact": 4.799e-06,
+    "lanczos_eigenvalues": [-1.17427],
+    "elapsed_time_lanczos": 4.959e-06
+  },
+  "D_4": {
+    "exact_eigenvalues": [-0.588142],
+    "elapsed_time_exact": 3.156e-06,
+    "lanczos_eigenvalues": [-0.588142],
+    "elapsed_time_lanczos": 6.072e-06
+  },
+  "D_5": {
+    "exact_eigenvalues": [-1.7201],
+    "elapsed_time_exact": 4.889e-06,
+    "lanczos_eigenvalues": [-1.7201],
+    "elapsed_time_lanczos": 9.478e-06
+  },
+  "D_6": {
+    "exact_eigenvalues": [-1.32254],
+    "elapsed_time_exact": 5.671e-06,
+    "lanczos_eigenvalues": [-1.32254],
+    "elapsed_time_lanczos": 1.3877e-05
+  },
+  "D_7": {
+    "exact_eigenvalues": [-1.1007],
+    "elapsed_time_exact": 7.635e-06,
+    "lanczos_eigenvalues": [-1.1007],
+    "elapsed_time_lanczos": 1.8576e-05
+  },
+  "D_8": {
+    "exact_eigenvalues": [-2.12588],
+    "elapsed_time_exact": 8.837e-06,
+    "lanczos_eigenvalues": [-2.12588],
+    "elapsed_time_lanczos": 2.5449e-05
+  },
+  "D_9": {
+    "exact_eigenvalues": [-1.75992],
+    "elapsed_time_exact": 1.0831e-05,
+    "lanczos_eigenvalues": [-1.75992],
+    "elapsed_time_lanczos": 3.8775e-05
+  },
+  "D_10": {
+    "exact_eigenvalues": [-1.73792],
+    "elapsed_time_exact": 1.2324e-05,
+    "lanczos_eigenvalues": [-1.73792],
+    "elapsed_time_lanczos": 4.3504e-05
+  },
+  "D_11": {
+    "exact_eigenvalues": [-2.6758],
+    "elapsed_time_exact": 1.564e-05,
+    "lanczos_eigenvalues": [-2.6758],
+    "elapsed_time_lanczos": 4.1871e-05
+  },
+  "D_12": {
+    "exact_eigenvalues": [-2.16049],
+    "elapsed_time_exact": 2.6802e-05,
+    "lanczos_eigenvalues": [-2.16049],
+    "elapsed_time_lanczos": 6.9304e-05
+  },
+  "D_13": {
+    "exact_eigenvalues": [-3.62686],
+    "elapsed_time_exact": 1.9417e-05,
+    "lanczos_eigenvalues": [-3.62686],
+    "elapsed_time_lanczos": 6.4806e-05
+  },
+  "D_14": {
+    "exact_eigenvalues": [-2.36543],
+    "elapsed_time_exact": 2.2264e-05,
+    "lanczos_eigenvalues": [-2.36543],
+    "elapsed_time_lanczos": 8.1437e-05
+  },
+  "D_15": {
+    "exact_eigenvalues": [-2.64691],
+    "elapsed_time_exact": 2.3095e-05,
+    "lanczos_eigenvalues": [-2.64691],
+    "elapsed_time_lanczos": 9.0595e-05
+  },
+  "D_16": {
+    "exact_eigenvalues": [-3.62703],
+    "elapsed_time_exact": 1.9908e-05,
+    "lanczos_eigenvalues": [-3.62703],
+    "elapsed_time_lanczos": 4.111e-05
+  },
+  "D_17": {
+    "exact_eigenvalues": [-3.5645],
+    "elapsed_time_exact": 2.2814e-05,
+    "lanczos_eigenvalues": [-3.5645],
+    "elapsed_time_lanczos": 4.1169e-05
+  },
+  "D_18": {
+    "exact_eigenvalues": [-3.21714],
+    "elapsed_time_exact": 2.6231e-05,
+    "lanczos_eigenvalues": [-3.21714],
+    "elapsed_time_lanczos": 0.000111466
+  },
+  "D_19": {
+    "exact_eigenvalues": [-3.42136],
+    "elapsed_time_exact": 2.7954e-05,
+    "lanczos_eigenvalues": [-3.42136],
+    "elapsed_time_lanczos": 5.15e-05
+  },
+  "D_20": {
+    "exact_eigenvalues": [-3.36659],
+    "elapsed_time_exact": 2.8455e-05,
+    "lanczos_eigenvalues": [-3.36659],
+    "elapsed_time_lanczos": 6.1389e-05
+  },
+  "D_21": {
+    "exact_eigenvalues": [-4.05996],
+    "elapsed_time_exact": 3.1962e-05,
+    "lanczos_eigenvalues": [-4.05996],
+    "elapsed_time_lanczos": 4.9576e-05
+  },
+  "D_22": {
+    "exact_eigenvalues": [-3.52438],
+    "elapsed_time_exact": 3.5098e-05,
+    "lanczos_eigenvalues": [-3.52438],
+    "elapsed_time_lanczos": 7.9504e-05
+  },
+  "D_23": {
+    "exact_eigenvalues": [-3.74754],
+    "elapsed_time_exact": 3.8394e-05,
+    "lanczos_eigenvalues": [-3.74754],
+    "elapsed_time_lanczos": 9.4253e-05
+  },
+  "D_24": {
+    "exact_eigenvalues": [-3.73732],
+    "elapsed_time_exact": 3.9136e-05,
+    "lanczos_eigenvalues": [-3.73732],
+    "elapsed_time_lanczos": 9.1607e-05
+  },
+  "D_25": {
+    "exact_eigenvalues": [-3.91115],
+    "elapsed_time_exact": 4.4847e-05,
+    "lanczos_eigenvalues": [-3.91115],
+    "elapsed_time_lanczos": 4.0238e-05
+  },
+  "D_26": {
+    "exact_eigenvalues": [-3.33408],
+    "elapsed_time_exact": 4.643e-05,
+    "lanczos_eigenvalues": [-3.33408],
+    "elapsed_time_lanczos": 0.000255455
+  },
+  "D_27": {
+    "exact_eigenvalues": [-3.6505],
+    "elapsed_time_exact": 5.2743e-05,
+    "lanczos_eigenvalues": [-3.6505],
+    "elapsed_time_lanczos": 0.000106035
+  },
+  "D_28": {
+    "exact_eigenvalues": [-3.71948],
+    "elapsed_time_exact": 5.2512e-05,
+    "lanczos_eigenvalues": [-3.71948],
+    "elapsed_time_lanczos": 0.000105113
+  },
+  "D_29": {
+    "exact_eigenvalues": [-4.04546],
+    "elapsed_time_exact": 5.8624e-05,
+    "lanczos_eigenvalues": [-4.04546],
+    "elapsed_time_lanczos": 9.0094e-05
+  },
+  "D_30": {
+    "exact_eigenvalues": [-4.06954],
+    "elapsed_time_exact": 5.9014e-05,
+    "lanczos_eigenvalues": [-4.06954],
+    "elapsed_time_lanczos": 7.7831e-05
+  },
+  "D_31": {
+    "exact_eigenvalues": [-3.80558],
+    "elapsed_time_exact": 6.5497e-05,
+    "lanczos_eigenvalues": [-3.80558],
+    "elapsed_time_lanczos": 0.000259192
+  },
+  "D_32": {
+    "exact_eigenvalues": [-4.80953],
+    "elapsed_time_exact": 6.716e-05,
+    "lanczos_eigenvalues": [-4.80953],
+    "elapsed_time_lanczos": 0.000124041
+  },
+  "D_33": {
+    "exact_eigenvalues": [-3.94495],
+    "elapsed_time_exact": 7.1849e-05,
+    "lanczos_eigenvalues": [-3.94495],
+    "elapsed_time_lanczos": 0.000250175
+  },
+  "D_34": {
+    "exact_eigenvalues": [-4.66385],
+    "elapsed_time_exact": 7.4264e-05,
+    "lanczos_eigenvalues": [-4.66385],
+    "elapsed_time_lanczos": 0.000189868
+  },
+  "D_35": {
+    "exact_eigenvalues": [-4.36114],
+    "elapsed_time_exact": 9.0315e-05,
+    "lanczos_eigenvalues": [-4.36114],
+    "elapsed_time_lanczos": 0.000145953
+  },
+  "D_36": {
+    "exact_eigenvalues": [-4.43521],
+    "elapsed_time_exact": 8.248e-05,
+    "lanczos_eigenvalues": [-4.43521],
+    "elapsed_time_lanczos": 0.00024773
+  },
+  "D_37": {
+    "exact_eigenvalues": [-4.84161],
+    "elapsed_time_exact": 9.1287e-05,
+    "lanczos_eigenvalues": [-4.84161],
+    "elapsed_time_lanczos": 0.000146534
+  },
+  "D_38": {
+    "exact_eigenvalues": [-4.31735],
+    "elapsed_time_exact": 9.5034e-05,
+    "lanczos_eigenvalues": [-4.31735],
+    "elapsed_time_lanczos": 0.000131805
+  },
+  "D_39": {
+    "exact_eigenvalues": [-4.65186],
+    "elapsed_time_exact": 0.000101657,
+    "lanczos_eigenvalues": [-4.65186],
+    "elapsed_time_lanczos": 0.000275393
+  },
+  "D_40": {
+    "exact_eigenvalues": [-4.83309],
+    "elapsed_time_exact": 9.9303e-05,
+    "lanczos_eigenvalues": [-4.83309],
+    "elapsed_time_lanczos": 0.000281004
+  },
+  "D_41": {
+    "exact_eigenvalues": [-4.49966],
+    "elapsed_time_exact": 0.000116656,
+    "lanczos_eigenvalues": [-4.49966],
+    "elapsed_time_lanczos": 0.000282077
+  },
+  "D_42": {
+    "exact_eigenvalues": [-4.75498],
+    "elapsed_time_exact": 0.000114432,
+    "lanczos_eigenvalues": [-4.75498],
+    "elapsed_time_lanczos": 0.000285333
+  },
+  "D_43": {
+    "exact_eigenvalues": [-5.31695],
+    "elapsed_time_exact": 0.000126285,
+    "lanczos_eigenvalues": [-5.31695],
+    "elapsed_time_lanczos": 0.000225727
+  },
+  "D_44": {
+    "exact_eigenvalues": [-4.95048],
+    "elapsed_time_exact": 0.00012371,
+    "lanczos_eigenvalues": [-4.95048],
+    "elapsed_time_lanczos": 0.000191521
+  },
+  "D_45": {
+    "exact_eigenvalues": [-5.22151],
+    "elapsed_time_exact": 0.000131245,
+    "lanczos_eigenvalues": [-5.22151],
+    "elapsed_time_lanczos": 0.000249453
+  },
+  "D_46": {
+    "exact_eigenvalues": [-5.10414],
+    "elapsed_time_exact": 0.00014428,
+    "lanczos_eigenvalues": [-5.10414],
+    "elapsed_time_lanczos": 0.000248251
+  },
+  "D_47": {
+    "exact_eigenvalues": [-4.92608],
+    "elapsed_time_exact": 0.000144941,
+    "lanczos_eigenvalues": [-4.92608],
+    "elapsed_time_lanczos": 0.000316403
+  },
+  "D_48": {
+    "exact_eigenvalues": [-5.31589],
+    "elapsed_time_exact": 0.000143929,
+    "lanczos_eigenvalues": [-5.31589],
+    "elapsed_time_lanczos": 0.000203684
+  },
+  "D_49": {
+    "exact_eigenvalues": [-5.04552],
+    "elapsed_time_exact": 0.000160151,
+    "lanczos_eigenvalues": [-5.04552],
+    "elapsed_time_lanczos": 0.00022203
+  },
+  "D_50": {
+    "exact_eigenvalues": [-5.60862],
+    "elapsed_time_exact": 0.000160531,
+    "lanczos_eigenvalues": [-5.60862],
+    "elapsed_time_lanczos": 0.000318046
+  },
+  "D_51": {
+    "exact_eigenvalues": [-5.27094],
+    "elapsed_time_exact": 0.000177093,
+    "lanczos_eigenvalues": [-5.27093],
+    "elapsed_time_lanczos": 0.000216249
+  },
+  "D_52": {
+    "exact_eigenvalues": [-5.89484],
+    "elapsed_time_exact": 0.000168436,
+    "lanczos_eigenvalues": [-5.89484],
+    "elapsed_time_lanczos": 0.00033004
+  },
+  "D_53": {
+    "exact_eigenvalues": [-6.31492],
+    "elapsed_time_exact": 0.000182393,
+    "lanczos_eigenvalues": [-6.31492],
+    "elapsed_time_lanczos": 8.6337e-05
+  },
+  "D_54": {
+    "exact_eigenvalues": [-5.80987],
+    "elapsed_time_exact": 0.000168777,
+    "lanczos_eigenvalues": [-5.80987],
+    "elapsed_time_lanczos": 0.000156493
+  },
+  "D_55": {
+    "exact_eigenvalues": [-5.42251],
+    "elapsed_time_exact": 0.000188225,
+    "lanczos_eigenvalues": [-5.42251],
+    "elapsed_time_lanczos": 0.000275764
+  },
+  "D_56": {
+    "exact_eigenvalues": [-5.57244],
+    "elapsed_time_exact": 0.000179889,
+    "lanczos_eigenvalues": [-5.57244],
+    "elapsed_time_lanczos": 0.000288118
+  },
+  "D_57": {
+    "exact_eigenvalues": [-5.96612],
+    "elapsed_time_exact": 0.000200478,
+    "lanczos_eigenvalues": [-5.96612],
+    "elapsed_time_lanczos": 0.000230236
+  },
+  "D_58": {
+    "exact_eigenvalues": [-5.87],
+    "elapsed_time_exact": 0.000183856,
+    "lanczos_eigenvalues": [-5.87],
+    "elapsed_time_lanczos": 0.000281335
+  },
+  "D_59": {
+    "exact_eigenvalues": [-6.37316],
+    "elapsed_time_exact": 0.000196371,
+    "lanczos_eigenvalues": [-6.37316],
+    "elapsed_time_lanczos": 0.000111887
+  },
+  "D_60": {
+    "exact_eigenvalues": [-6.2745],
+    "elapsed_time_exact": 0.000184698,
+    "lanczos_eigenvalues": [-6.2745],
+    "elapsed_time_lanczos": 0.000563141
+  },
+  "D_61": {
+    "exact_eigenvalues": [-6.38678],
+    "elapsed_time_exact": 0.000191672,
+    "lanczos_eigenvalues": [-6.38678],
+    "elapsed_time_lanczos": 0.000142115
+  },
+  "D_62": {
+    "exact_eigenvalues": [-6.29461],
+    "elapsed_time_exact": 0.000194667,
+    "lanczos_eigenvalues": [-6.29461],
+    "elapsed_time_lanczos": 0.000224345
+  },
+  "D_63": {
+    "exact_eigenvalues": [-6.69861],
+    "elapsed_time_exact": 0.000204837,
+    "lanczos_eigenvalues": [-6.69861],
+    "elapsed_time_lanczos": 0.000141204
+  },
+  "D_64": {
+    "exact_eigenvalues": [-6.29931],
+    "elapsed_time_exact": 0.000187753,
+    "lanczos_eigenvalues": [-6.29931],
+    "elapsed_time_lanczos": 0.000106857
+  },
+  "D_65": {
+    "exact_eigenvalues": [-6.50384],
+    "elapsed_time_exact": 0.000207583,
+    "lanczos_eigenvalues": [-6.50384],
+    "elapsed_time_lanczos": 0.000106646
+  },
+  "D_66": {
+    "exact_eigenvalues": [-6.34559],
+    "elapsed_time_exact": 0.000205649,
+    "lanczos_eigenvalues": [-6.34558],
+    "elapsed_time_lanczos": 0.000202693
+  },
+  "D_67": {
+    "exact_eigenvalues": [-6.68774],
+    "elapsed_time_exact": 0.000228543,
+    "lanczos_eigenvalues": [-6.68774],
+    "elapsed_time_lanczos": 0.0001598
+  },
+  "D_68": {
+    "exact_eigenvalues": [-5.90239],
+    "elapsed_time_exact": 0.00023215,
+    "lanczos_eigenvalues": [-5.90239],
+    "elapsed_time_lanczos": 0.000382541
+  },
+  "D_69": {
+    "exact_eigenvalues": [-6.60307],
+    "elapsed_time_exact": 0.000236178,
+    "lanczos_eigenvalues": [-6.60307],
+    "elapsed_time_lanczos": 0.000292467
+  },
+  "D_70": {
+    "exact_eigenvalues": [-6.31459],
+    "elapsed_time_exact": 0.000239444,
+    "lanczos_eigenvalues": [-6.31459],
+    "elapsed_time_lanczos": 0.000231218
+  },
+  "D_71": {
+    "exact_eigenvalues": [-5.96275],
+    "elapsed_time_exact": 0.000313186,
+    "lanczos_eigenvalues": [-5.96275],
+    "elapsed_time_lanczos": 0.000611485
+  },
+  "D_72": {
+    "exact_eigenvalues": [-6.26595],
+    "elapsed_time_exact": 0.000263381,
+    "lanczos_eigenvalues": [-6.26595],
+    "elapsed_time_lanczos": 0.000252229
+  },
+  "D_73": {
+    "exact_eigenvalues": [-6.55395],
+    "elapsed_time_exact": 0.000271997,
+    "lanczos_eigenvalues": [-6.55395],
+    "elapsed_time_lanczos": 0.000345971
+  },
+  "D_74": {
+    "exact_eigenvalues": [-6.62995],
+    "elapsed_time_exact": 0.000280463,
+    "lanczos_eigenvalues": [-6.62995],
+    "elapsed_time_lanczos": 0.00038228
+  },
+  "D_75": {
+    "exact_eigenvalues": [-7.03323],
+    "elapsed_time_exact": 0.000290433,
+    "lanczos_eigenvalues": [-7.03323],
+    "elapsed_time_lanczos": 0.00026833
+  },
+  "D_76": {
+    "exact_eigenvalues": [-7.01722],
+    "elapsed_time_exact": 0.000286906,
+    "lanczos_eigenvalues": [-7.01722],
+    "elapsed_time_lanczos": 0.000184497
+  },
+  "D_77": {
+    "exact_eigenvalues": [-7.11279],
+    "elapsed_time_exact": 0.0003098,
+    "lanczos_eigenvalues": [-7.11279],
+    "elapsed_time_lanczos": 0.000185259
+  },
+  "D_78": {
+    "exact_eigenvalues": [-6.38173],
+    "elapsed_time_exact": 0.000318126,
+    "lanczos_eigenvalues": [-6.38173],
+    "elapsed_time_lanczos": 0.000469149
+  },
+  "D_79": {
+    "exact_eigenvalues": [-6.79244],
+    "elapsed_time_exact": 0.000330811,
+    "lanczos_eigenvalues": [-6.79244],
+    "elapsed_time_lanczos": 0.000353785
+  },
+  "D_80": {
+    "exact_eigenvalues": [-7.21488],
+    "elapsed_time_exact": 0.000378062,
+    "lanczos_eigenvalues": [-7.21488],
+    "elapsed_time_lanczos": 0.000190429
+  },
+  "D_81": {
+    "exact_eigenvalues": [-6.95919],
+    "elapsed_time_exact": 0.000642084,
+    "lanczos_eigenvalues": [-6.95919],
+    "elapsed_time_lanczos": 0.000479539
+  },
+  "D_82": {
+    "exact_eigenvalues": [-7.12316],
+    "elapsed_time_exact": 0.000362402,
+    "lanczos_eigenvalues": [-7.12316],
+    "elapsed_time_lanczos": 0.000265014
+  },
+  "D_83": {
+    "exact_eigenvalues": [-7.18243],
+    "elapsed_time_exact": 0.000361701,
+    "lanczos_eigenvalues": [-7.18243],
+    "elapsed_time_lanczos": 0.000293258
+  },
+  "D_84": {
+    "exact_eigenvalues": [-6.93487],
+    "elapsed_time_exact": 0.000357883,
+    "lanczos_eigenvalues": [-6.93487],
+    "elapsed_time_lanczos": 0.000537552
+  },
+  "D_85": {
+    "exact_eigenvalues": [-7.31756],
+    "elapsed_time_exact": 0.000386058,
+    "lanczos_eigenvalues": [-7.31756],
+    "elapsed_time_lanczos": 0.000260024
+  },
+  "D_86": {
+    "exact_eigenvalues": [-7.86764],
+    "elapsed_time_exact": 0.000428641,
+    "lanczos_eigenvalues": [-7.86764],
+    "elapsed_time_lanczos": 0.000196921
+  },
+  "D_87": {
+    "exact_eigenvalues": [-7.38765],
+    "elapsed_time_exact": 0.00066034,
+    "lanczos_eigenvalues": [-7.38765],
+    "elapsed_time_lanczos": 0.000277808
+  },
+  "D_88": {
+    "exact_eigenvalues": [-7.83974],
+    "elapsed_time_exact": 0.000491903,
+    "lanczos_eigenvalues": [-7.83974],
+    "elapsed_time_lanczos": 0.000214365
+  },
+  "D_89": {
+    "exact_eigenvalues": [-7.28543],
+    "elapsed_time_exact": 0.000425434,
+    "lanczos_eigenvalues": [-7.28543],
+    "elapsed_time_lanczos": 0.000459991
+  },
+  "D_90": {
+    "exact_eigenvalues": [-7.49021],
+    "elapsed_time_exact": 0.000512984,
+    "lanczos_eigenvalues": [-7.49021],
+    "elapsed_time_lanczos": 0.000274101
+  },
+  "D_91": {
+    "exact_eigenvalues": [-7.77028],
+    "elapsed_time_exact": 0.000519377,
+    "lanczos_eigenvalues": [-7.77027],
+    "elapsed_time_lanczos": 0.000225447
+  },
+  "D_92": {
+    "exact_eigenvalues": [-7.27637],
+    "elapsed_time_exact": 0.000458048,
+    "lanczos_eigenvalues": [-7.27637],
+    "elapsed_time_lanczos": 0.00046983
+  },
+  "D_93": {
+    "exact_eigenvalues": [-7.9457],
+    "elapsed_time_exact": 0.000489789,
+    "lanczos_eigenvalues": [-7.9457],
+    "elapsed_time_lanczos": 0.000323727
+  },
+  "D_94": {
+    "exact_eigenvalues": [-7.59217],
+    "elapsed_time_exact": 0.000495089,
+    "lanczos_eigenvalues": [-7.59217],
+    "elapsed_time_lanczos": 0.000271537
+  },
+  "D_95": {
+    "exact_eigenvalues": [-7.77814],
+    "elapsed_time_exact": 0.000607477,
+    "lanczos_eigenvalues": [-7.77814],
+    "elapsed_time_lanczos": 0.000332234
+  },
+  "D_96": {
+    "exact_eigenvalues": [-7.77966],
+    "elapsed_time_exact": 0.000511942,
+    "lanczos_eigenvalues": [-7.77966],
+    "elapsed_time_lanczos": 0.000393363
+  },
+  "D_97": {
+    "exact_eigenvalues": [-7.83792],
+    "elapsed_time_exact": 0.000541109,
+    "lanczos_eigenvalues": [-7.83791],
+    "elapsed_time_lanczos": 0.000331031
+  },
+  "D_98": {
+    "exact_eigenvalues": [-7.80579],
+    "elapsed_time_exact": 0.000548062,
+    "lanczos_eigenvalues": [-7.80579],
+    "elapsed_time_lanczos": 0.000654158
+  },
+  "D_99": {
+    "exact_eigenvalues": [-7.61824],
+    "elapsed_time_exact": 0.000595834,
+    "lanczos_eigenvalues": [-7.61823],
+    "elapsed_time_lanczos": 0.000207392
+  },
+  "D_100": {
+    "exact_eigenvalues": [-7.97478],
+    "elapsed_time_exact": 0.000559695,
+    "lanczos_eigenvalues": [-7.97478],
+    "elapsed_time_lanczos": 0.000519897
+  },
+  "D_101": {
+    "exact_eigenvalues": [-7.8828],
+    "elapsed_time_exact": 0.000590134,
+    "lanczos_eigenvalues": [-7.8828],
+    "elapsed_time_lanczos": 0.000317275
+  },
+  "D_102": {
+    "exact_eigenvalues": [-8.29293],
+    "elapsed_time_exact": 0.000630281,
+    "lanczos_eigenvalues": [-8.29293],
+    "elapsed_time_lanczos": 0.000204577
+  },
+  "D_103": {
+    "exact_eigenvalues": [-7.82574],
+    "elapsed_time_exact": 0.000628047,
+    "lanczos_eigenvalues": [-7.82574],
+    "elapsed_time_lanczos": 0.0010419
+  },
+  "D_104": {
+    "exact_eigenvalues": [-7.95695],
+    "elapsed_time_exact": 0.000632877,
+    "lanczos_eigenvalues": [-7.95695],
+    "elapsed_time_lanczos": 0.00049025
+  },
+  "D_105": {
+    "exact_eigenvalues": [-7.8557],
+    "elapsed_time_exact": 0.000661061,
+    "lanczos_eigenvalues": [-7.8557],
+    "elapsed_time_lanczos": 0.000306003
+  },
+  "D_106": {
+    "exact_eigenvalues": [-8.14689],
+    "elapsed_time_exact": 0.000684587,
+    "lanczos_eigenvalues": [-8.14689],
+    "elapsed_time_lanczos": 0.000406928
+  },
+  "D_107": {
+    "exact_eigenvalues": [-8.04082],
+    "elapsed_time_exact": 0.000865407,
+    "lanczos_eigenvalues": [-8.04082],
+    "elapsed_time_lanczos": 0.000681
+  },
+  "D_108": {
+    "exact_eigenvalues": [-8.41231],
+    "elapsed_time_exact": 0.00103302,
+    "lanczos_eigenvalues": [-8.41231],
+    "elapsed_time_lanczos": 0.000437407
+  },
+  "D_109": {
+    "exact_eigenvalues": [-8.58775],
+    "elapsed_time_exact": 0.000785422,
+    "lanczos_eigenvalues": [-8.58774],
+    "elapsed_time_lanczos": 0.000354206
+  },
+  "D_110": {
+    "exact_eigenvalues": [-8.43251],
+    "elapsed_time_exact": 0.000751045,
+    "lanczos_eigenvalues": [-8.43251],
+    "elapsed_time_lanczos": 0.000258341
+  },
+  "D_111": {
+    "exact_eigenvalues": [-8.2846],
+    "elapsed_time_exact": 0.0007845,
+    "lanczos_eigenvalues": [-8.2846],
+    "elapsed_time_lanczos": 0.000301103
+  },
+  "D_112": {
+    "exact_eigenvalues": [-8.25633],
+    "elapsed_time_exact": 0.000928369,
+    "lanczos_eigenvalues": [-8.25633],
+    "elapsed_time_lanczos": 0.000307536
+  },
+  "D_113": {
+    "exact_eigenvalues": [-8.39885],
+    "elapsed_time_exact": 0.000817454,
+    "lanczos_eigenvalues": [-8.39885],
+    "elapsed_time_lanczos": 0.000396709
+  },
+  "D_114": {
+    "exact_eigenvalues": [-8.20851],
+    "elapsed_time_exact": 0.000847312,
+    "lanczos_eigenvalues": [-8.20851],
+    "elapsed_time_lanczos": 0.000736267
+  },
+  "D_115": {
+    "exact_eigenvalues": [-8.75382],
+    "elapsed_time_exact": 0.000850569,
+    "lanczos_eigenvalues": [-8.75382],
+    "elapsed_time_lanczos": 0.000455593
+  },
+  "D_116": {
+    "exact_eigenvalues": [-8.64503],
+    "elapsed_time_exact": 0.00106029,
+    "lanczos_eigenvalues": [-8.64503],
+    "elapsed_time_lanczos": 0.000319579
+  },
+  "D_117": {
+    "exact_eigenvalues": [-8.45329],
+    "elapsed_time_exact": 0.000907539,
+    "lanczos_eigenvalues": [-8.45329],
+    "elapsed_time_lanczos": 0.000514547
+  },
+  "D_118": {
+    "exact_eigenvalues": [-8.52617],
+    "elapsed_time_exact": 0.00101208,
+    "lanczos_eigenvalues": [-8.52617],
+    "elapsed_time_lanczos": 0.000327525
+  },
+  "D_119": {
+    "exact_eigenvalues": [-8.46204],
+    "elapsed_time_exact": 0.000926746,
+    "lanczos_eigenvalues": [-8.46204],
+    "elapsed_time_lanczos": 0.000594702
+  },
+  "D_120": {
+    "exact_eigenvalues": [-8.88105],
+    "elapsed_time_exact": 0.000974389,
+    "lanczos_eigenvalues": [-8.88105],
+    "elapsed_time_lanczos": 0.000296174
+  },
+  "D_121": {
+    "exact_eigenvalues": [-8.47727],
+    "elapsed_time_exact": 0.0010471,
+    "lanczos_eigenvalues": [-8.47727],
+    "elapsed_time_lanczos": 0.000475802
+  },
+  "D_122": {
+    "exact_eigenvalues": [-8.92607],
+    "elapsed_time_exact": 0.00120262,
+    "lanczos_eigenvalues": [-8.92607],
+    "elapsed_time_lanczos": 0.000378984
+  },
+  "D_123": {
+    "exact_eigenvalues": [-8.9326],
+    "elapsed_time_exact": 0.00103357,
+    "lanczos_eigenvalues": [-8.93259],
+    "elapsed_time_lanczos": 0.000382532
+  },
+  "D_124": {
+    "exact_eigenvalues": [-8.84316],
+    "elapsed_time_exact": 0.00100704,
+    "lanczos_eigenvalues": [-8.84316],
+    "elapsed_time_lanczos": 0.000645942
+  },
+  "D_125": {
+    "exact_eigenvalues": [-8.86412],
+    "elapsed_time_exact": 0.00107128,
+    "lanczos_eigenvalues": [-8.86412],
+    "elapsed_time_lanczos": 0.000396428
+  },
+  "D_126": {
+    "exact_eigenvalues": [-8.65333],
+    "elapsed_time_exact": 0.00107259,
+    "lanczos_eigenvalues": [-8.65333],
+    "elapsed_time_lanczos": 0.000477215
+  },
+  "D_127": {
+    "exact_eigenvalues": [-8.78103],
+    "elapsed_time_exact": 0.00116909,
+    "lanczos_eigenvalues": [-8.78103],
+    "elapsed_time_lanczos": 0.000648517
+  },
+  "D_128": {
+    "exact_eigenvalues": [-8.95911],
+    "elapsed_time_exact": 0.00118248,
+    "lanczos_eigenvalues": [-8.95911],
+    "elapsed_time_lanczos": 0.000922358
+  },
+  "D_129": {
+    "exact_eigenvalues": [-9.04315],
+    "elapsed_time_exact": 0.0011159,
+    "lanczos_eigenvalues": [-9.04315],
+    "elapsed_time_lanczos": 0.000841531
+  },
+  "D_130": {
+    "exact_eigenvalues": [-9.1468],
+    "elapsed_time_exact": 0.00115407,
+    "lanczos_eigenvalues": [-9.1468],
+    "elapsed_time_lanczos": 0.000447818
+  },
+  "D_131": {
+    "exact_eigenvalues": [-8.98444],
+    "elapsed_time_exact": 0.00128974,
+    "lanczos_eigenvalues": [-8.98444],
+    "elapsed_time_lanczos": 0.000426697
+  },
+  "D_132": {
+    "exact_eigenvalues": [-9.02993],
+    "elapsed_time_exact": 0.00124153,
+    "lanczos_eigenvalues": [-9.02993],
+    "elapsed_time_lanczos": 0.000718463
+  },
+  "D_133": {
+    "exact_eigenvalues": [-9.46543],
+    "elapsed_time_exact": 0.00120945,
+    "lanczos_eigenvalues": [-9.46543],
+    "elapsed_time_lanczos": 0.000301574
+  },
+  "D_134": {
+    "exact_eigenvalues": [-9.10555],
+    "elapsed_time_exact": 0.00123893,
+    "lanczos_eigenvalues": [-9.10555],
+    "elapsed_time_lanczos": 0.00031494
+  },
+  "D_135": {
+    "exact_eigenvalues": [-9.14973],
+    "elapsed_time_exact": 0.00141661,
+    "lanczos_eigenvalues": [-9.14973],
+    "elapsed_time_lanczos": 0.000428069
+  },
+  "D_136": {
+    "exact_eigenvalues": [-9.52576],
+    "elapsed_time_exact": 0.00128668,
+    "lanczos_eigenvalues": [-9.52576],
+    "elapsed_time_lanczos": 0.000285163
+  },
+  "D_137": {
+    "exact_eigenvalues": [-9.72213],
+    "elapsed_time_exact": 0.00136307,
+    "lanczos_eigenvalues": [-9.72213],
+    "elapsed_time_lanczos": 0.0003251
+  },
+  "D_138": {
+    "exact_eigenvalues": [-9.03908],
+    "elapsed_time_exact": 0.00145251,
+    "lanczos_eigenvalues": [-9.03908],
+    "elapsed_time_lanczos": 0.000518485
+  },
+  "D_139": {
+    "exact_eigenvalues": [-9.1687],
+    "elapsed_time_exact": 0.00148341,
+    "lanczos_eigenvalues": [-9.1687],
+    "elapsed_time_lanczos": 0.000761446
+  },
+  "D_140": {
+    "exact_eigenvalues": [-9.48966],
+    "elapsed_time_exact": 0.00137073,
+    "lanczos_eigenvalues": [-9.48966],
+    "elapsed_time_lanczos": 0.000601766
+  },
+  "D_141": {
+    "exact_eigenvalues": [-9.77749],
+    "elapsed_time_exact": 0.00150212,
+    "lanczos_eigenvalues": [-9.77749],
+    "elapsed_time_lanczos": 0.000318257
+  },
+  "D_142": {
+    "exact_eigenvalues": [-9.30061],
+    "elapsed_time_exact": 0.00147426,
+    "lanczos_eigenvalues": [-9.30061],
+    "elapsed_time_lanczos": 0.000870677
+  },
+  "D_143": {
+    "exact_eigenvalues": [-9.62204],
+    "elapsed_time_exact": 0.00160057,
+    "lanczos_eigenvalues": [-9.62204],
+    "elapsed_time_lanczos": 0.000654598
+  },
+  "D_144": {
+    "exact_eigenvalues": [-9.77454],
+    "elapsed_time_exact": 0.00149773,
+    "lanczos_eigenvalues": [-9.77454],
+    "elapsed_time_lanczos": 0.000411999
+  },
+  "D_145": {
+    "exact_eigenvalues": [-9.3978],
+    "elapsed_time_exact": 0.00185132,
+    "lanczos_eigenvalues": [-9.3978],
+    "elapsed_time_lanczos": 0.000643026
+  },
+  "D_146": {
+    "exact_eigenvalues": [-9.42681],
+    "elapsed_time_exact": 0.0021019,
+    "lanczos_eigenvalues": [-9.42681],
+    "elapsed_time_lanczos": 0.000635261
+  },
+  "D_147": {
+    "exact_eigenvalues": [-9.77085],
+    "elapsed_time_exact": 0.00176031,
+    "lanczos_eigenvalues": [-9.77085],
+    "elapsed_time_lanczos": 0.000571227
+  },
+  "D_148": {
+    "exact_eigenvalues": [-9.61913],
+    "elapsed_time_exact": 0.00147032,
+    "lanczos_eigenvalues": [-9.61913],
+    "elapsed_time_lanczos": 0.000514918
+  },
+  "D_149": {
+    "exact_eigenvalues": [-9.71676],
+    "elapsed_time_exact": 0.00217042,
+    "lanczos_eigenvalues": [-9.71676],
+    "elapsed_time_lanczos": 0.000480221
+  },
+  "D_150": {
+    "exact_eigenvalues": [-9.69098],
+    "elapsed_time_exact": 0.00155478,
+    "lanczos_eigenvalues": [-9.69098],
+    "elapsed_time_lanczos": 0.000615412
+  },
+  "D_151": {
+    "exact_eigenvalues": [-9.83412],
+    "elapsed_time_exact": 0.00171392,
+    "lanczos_eigenvalues": [-9.83412],
+    "elapsed_time_lanczos": 0.00113171
+  },
+  "D_152": {
+    "exact_eigenvalues": [-9.94301],
+    "elapsed_time_exact": 0.00181763,
+    "lanczos_eigenvalues": [-9.94301],
+    "elapsed_time_lanczos": 0.000667944
+  },
+  "D_153": {
+    "exact_eigenvalues": [-9.96233],
+    "elapsed_time_exact": 0.00172851,
+    "lanczos_eigenvalues": [-9.96233],
+    "elapsed_time_lanczos": 0.000844426
+  },
+  "D_154": {
+    "exact_eigenvalues": [-9.42183],
+    "elapsed_time_exact": 0.00189371,
+    "lanczos_eigenvalues": [-9.42183],
+    "elapsed_time_lanczos": 0.00108685
+  },
+  "D_155": {
+    "exact_eigenvalues": [-10.1301],
+    "elapsed_time_exact": 0.00186394,
+    "lanczos_eigenvalues": [-10.1301],
+    "elapsed_time_lanczos": 0.000697071
+  },
+  "D_156": {
+    "exact_eigenvalues": [-10.238],
+    "elapsed_time_exact": 0.00255875,
+    "lanczos_eigenvalues": [-10.238],
+    "elapsed_time_lanczos": 0.000532292
+  },
+  "D_157": {
+    "exact_eigenvalues": [-10.0822],
+    "elapsed_time_exact": 0.00253988,
+    "lanczos_eigenvalues": [-10.0822],
+    "elapsed_time_lanczos": 0.000467866
+  },
+  "D_158": {
+    "exact_eigenvalues": [-10.3132],
+    "elapsed_time_exact": 0.00209149,
+    "lanczos_eigenvalues": [-10.3132],
+    "elapsed_time_lanczos": 0.00051585
+  },
+  "D_159": {
+    "exact_eigenvalues": [-9.94436],
+    "elapsed_time_exact": 0.00200183,
+    "lanczos_eigenvalues": [-9.94436],
+    "elapsed_time_lanczos": 0.000546439
+  },
+  "D_160": {
+    "exact_eigenvalues": [-9.65456],
+    "elapsed_time_exact": 0.00191716,
+    "lanczos_eigenvalues": [-9.65456],
+    "elapsed_time_lanczos": 0.00141684
+  },
+  "D_161": {
+    "exact_eigenvalues": [-10.302],
+    "elapsed_time_exact": 0.00198685,
+    "lanczos_eigenvalues": [-10.302],
+    "elapsed_time_lanczos": 0.000723872
+  },
+  "D_162": {
+    "exact_eigenvalues": [-10.2637],
+    "elapsed_time_exact": 0.00197932,
+    "lanczos_eigenvalues": [-10.2637],
+    "elapsed_time_lanczos": 0.000626353
+  },
+  "D_163": {
+    "exact_eigenvalues": [-10.042],
+    "elapsed_time_exact": 0.00209188,
+    "lanczos_eigenvalues": [-10.042],
+    "elapsed_time_lanczos": 0.000461114
+  },
+  "D_164": {
+    "exact_eigenvalues": [-10.1116],
+    "elapsed_time_exact": 0.00195853,
+    "lanczos_eigenvalues": [-10.1116],
+    "elapsed_time_lanczos": 0.000543133
+  },
+  "D_165": {
+    "exact_eigenvalues": [-10.1916],
+    "elapsed_time_exact": 0.00222442,
+    "lanczos_eigenvalues": [-10.1916],
+    "elapsed_time_lanczos": 0.000465722
+  },
+  "D_166": {
+    "exact_eigenvalues": [-10.5044],
+    "elapsed_time_exact": 0.0020538,
+    "lanczos_eigenvalues": [-10.5044],
+    "elapsed_time_lanczos": 0.000827884
+  },
+  "D_167": {
+    "exact_eigenvalues": [-10.0937],
+    "elapsed_time_exact": 0.00230717,
+    "lanczos_eigenvalues": [-10.0937],
+    "elapsed_time_lanczos": 0.000930583
+  },
+  "D_168": {
+    "exact_eigenvalues": [-10.1958],
+    "elapsed_time_exact": 0.00214932,
+    "lanczos_eigenvalues": [-10.1958],
+    "elapsed_time_lanczos": 0.000896116
+  },
+  "D_169": {
+    "exact_eigenvalues": [-10.0355],
+    "elapsed_time_exact": 0.00232772,
+    "lanczos_eigenvalues": [-10.0355],
+    "elapsed_time_lanczos": 0.000796272
+  },
+  "D_170": {
+    "exact_eigenvalues": [-10.3022],
+    "elapsed_time_exact": 0.00226081,
+    "lanczos_eigenvalues": [-10.3022],
+    "elapsed_time_lanczos": 0.000434021
+  },
+  "D_171": {
+    "exact_eigenvalues": [-10.3116],
+    "elapsed_time_exact": 0.00260774,
+    "lanczos_eigenvalues": [-10.3116],
+    "elapsed_time_lanczos": 0.000657364
+  },
+  "D_172": {
+    "exact_eigenvalues": [-10.6724],
+    "elapsed_time_exact": 0.00239318,
+    "lanczos_eigenvalues": [-10.6724],
+    "elapsed_time_lanczos": 0.000696309
+  },
+  "D_173": {
+    "exact_eigenvalues": [-10.6831],
+    "elapsed_time_exact": 0.00298562,
+    "lanczos_eigenvalues": [-10.6831],
+    "elapsed_time_lanczos": 0.000438089
+  },
+  "D_174": {
+    "exact_eigenvalues": [-10.5837],
+    "elapsed_time_exact": 0.00255106,
+    "lanczos_eigenvalues": [-10.5837],
+    "elapsed_time_lanczos": 0.000719344
+  },
+  "D_175": {
+    "exact_eigenvalues": [-10.2501],
+    "elapsed_time_exact": 0.00272998,
+    "lanczos_eigenvalues": [-10.2501],
+    "elapsed_time_lanczos": 0.000694395
+  },
+  "D_176": {
+    "exact_eigenvalues": [-10.7411],
+    "elapsed_time_exact": 0.00241358,
+    "lanczos_eigenvalues": [-10.7411],
+    "elapsed_time_lanczos": 0.000789349
+  },
+  "D_177": {
+    "exact_eigenvalues": [-10.8934],
+    "elapsed_time_exact": 0.00284118,
+    "lanczos_eigenvalues": [-10.8934],
+    "elapsed_time_lanczos": 0.000927667
+  },
+  "D_178": {
+    "exact_eigenvalues": [-10.9084],
+    "elapsed_time_exact": 0.0027182,
+    "lanczos_eigenvalues": [-10.9084],
+    "elapsed_time_lanczos": 0.000501292
+  },
+  "D_179": {
+    "exact_eigenvalues": [-10.335],
+    "elapsed_time_exact": 0.00288738,
+    "lanczos_eigenvalues": [-10.335],
+    "elapsed_time_lanczos": 0.000656802
+  },
+  "D_180": {
+    "exact_eigenvalues": [-10.624],
+    "elapsed_time_exact": 0.00280839,
+    "lanczos_eigenvalues": [-10.624],
+    "elapsed_time_lanczos": 0.000766555
+  },
+  "D_181": {
+    "exact_eigenvalues": [-10.3381],
+    "elapsed_time_exact": 0.00291139,
+    "lanczos_eigenvalues": [-10.3381],
+    "elapsed_time_lanczos": 0.00151093
+  },
+  "D_182": {
+    "exact_eigenvalues": [-11.0013],
+    "elapsed_time_exact": 0.00300494,
+    "lanczos_eigenvalues": [-11.0013],
+    "elapsed_time_lanczos": 0.000565997
+  },
+  "D_183": {
+    "exact_eigenvalues": [-11.3189],
+    "elapsed_time_exact": 0.0033365,
+    "lanczos_eigenvalues": [-11.3189],
+    "elapsed_time_lanczos": 0.0003921
+  },
+  "D_184": {
+    "exact_eigenvalues": [-11.1136],
+    "elapsed_time_exact": 0.00275548,
+    "lanczos_eigenvalues": [-11.1136],
+    "elapsed_time_lanczos": 0.000373013
+  },
+  "D_185": {
+    "exact_eigenvalues": [-10.6759],
+    "elapsed_time_exact": 0.00322745,
+    "lanczos_eigenvalues": [-10.6759],
+    "elapsed_time_lanczos": 0.00115157
+  },
+  "D_186": {
+    "exact_eigenvalues": [-11.1244],
+    "elapsed_time_exact": 0.00303639,
+    "lanczos_eigenvalues": [-11.1244],
+    "elapsed_time_lanczos": 0.000770453
+  },
+  "D_187": {
+    "exact_eigenvalues": [-10.8383],
+    "elapsed_time_exact": 0.00326054,
+    "lanczos_eigenvalues": [-10.8383],
+    "elapsed_time_lanczos": 0.000620662
+  },
+  "D_188": {
+    "exact_eigenvalues": [-10.8166],
+    "elapsed_time_exact": 0.00315876,
+    "lanczos_eigenvalues": [-10.8166],
+    "elapsed_time_lanczos": 0.00106706
+  },
+  "D_189": {
+    "exact_eigenvalues": [-11.1343],
+    "elapsed_time_exact": 0.00324263,
+    "lanczos_eigenvalues": [-11.1343],
+    "elapsed_time_lanczos": 0.00148093
+  },
+  "D_190": {
+    "exact_eigenvalues": [-11.1514],
+    "elapsed_time_exact": 0.00315954,
+    "lanczos_eigenvalues": [-11.1514],
+    "elapsed_time_lanczos": 0.00067627
+  },
+  "D_191": {
+    "exact_eigenvalues": [-11.0372],
+    "elapsed_time_exact": 0.00365942,
+    "lanczos_eigenvalues": [-11.0372],
+    "elapsed_time_lanczos": 0.00102476
+  },
+  "D_192": {
+    "exact_eigenvalues": [-11.3932],
+    "elapsed_time_exact": 0.00330208,
+    "lanczos_eigenvalues": [-11.3932],
+    "elapsed_time_lanczos": 0.000512913
+  },
+  "D_193": {
+    "exact_eigenvalues": [-11.2437],
+    "elapsed_time_exact": 0.00440207,
+    "lanczos_eigenvalues": [-11.2437],
+    "elapsed_time_lanczos": 0.000510048
+  },
+  "D_194": {
+    "exact_eigenvalues": [-11.3384],
+    "elapsed_time_exact": 0.00321846,
+    "lanczos_eigenvalues": [-11.3384],
+    "elapsed_time_lanczos": 0.000674397
+  },
+  "D_195": {
+    "exact_eigenvalues": [-10.9841],
+    "elapsed_time_exact": 0.00381864,
+    "lanczos_eigenvalues": [-10.9841],
+    "elapsed_time_lanczos": 0.000744693
+  },
+  "D_196": {
+    "exact_eigenvalues": [-11.259],
+    "elapsed_time_exact": 0.00308458,
+    "lanczos_eigenvalues": [-11.259],
+    "elapsed_time_lanczos": 0.000707662
+  },
+  "D_197": {
+    "exact_eigenvalues": [-11.5943],
+    "elapsed_time_exact": 0.00360079,
+    "lanczos_eigenvalues": [-11.5943],
+    "elapsed_time_lanczos": 0.000436626
+  },
+  "D_198": {
+    "exact_eigenvalues": [-11.2408],
+    "elapsed_time_exact": 0.00381827,
+    "lanczos_eigenvalues": [-11.2408],
+    "elapsed_time_lanczos": 0.000571538
+  },
+  "D_199": {
+    "exact_eigenvalues": [-11.4099],
+    "elapsed_time_exact": 0.00409974,
+    "lanczos_eigenvalues": [-11.4099],
+    "elapsed_time_lanczos": 0.000612267
+  },
+  "D_200": {
+    "exact_eigenvalues": [-11.1557],
+    "elapsed_time_exact": 0.00346499,
+    "lanczos_eigenvalues": [-11.1557],
+    "elapsed_time_lanczos": 0.000641774
+  },
+  "D_201": {
+    "exact_eigenvalues": [-11.1096],
+    "elapsed_time_exact": 0.00398317,
+    "lanczos_eigenvalues": [-11.1096],
+    "elapsed_time_lanczos": 0.000849856
+  },
+  "D_202": {
+    "exact_eigenvalues": [-11.443],
+    "elapsed_time_exact": 0.00415021,
+    "lanczos_eigenvalues": [-11.443],
+    "elapsed_time_lanczos": 0.00103185
+  },
+  "D_203": {
+    "exact_eigenvalues": [-11.5864],
+    "elapsed_time_exact": 0.00449577,
+    "lanczos_eigenvalues": [-11.5864],
+    "elapsed_time_lanczos": 0.000676751
+  },
+  "D_204": {
+    "exact_eigenvalues": [-11.663],
+    "elapsed_time_exact": 0.00374418,
+    "lanczos_eigenvalues": [-11.663],
+    "elapsed_time_lanczos": 0.000832463
+  },
+  "D_205": {
+    "exact_eigenvalues": [-11.7665],
+    "elapsed_time_exact": 0.00429613,
+    "lanczos_eigenvalues": [-11.7665],
+    "elapsed_time_lanczos": 0.000699816
+  },
+  "D_206": {
+    "exact_eigenvalues": [-11.4549],
+    "elapsed_time_exact": 0.00401659,
+    "lanczos_eigenvalues": [-11.4549],
+    "elapsed_time_lanczos": 0.000652805
+  },
+  "D_207": {
+    "exact_eigenvalues": [-11.5651],
+    "elapsed_time_exact": 0.00498695,
+    "lanczos_eigenvalues": [-11.5651],
+    "elapsed_time_lanczos": 0.000918219
+  },
+  "D_208": {
+    "exact_eigenvalues": [-11.3473],
+    "elapsed_time_exact": 0.00423272,
+    "lanczos_eigenvalues": [-11.3473],
+    "elapsed_time_lanczos": 0.00147743
+  },
+  "D_209": {
+    "exact_eigenvalues": [-11.4359],
+    "elapsed_time_exact": 0.00510624,
+    "lanczos_eigenvalues": [-11.4358],
+    "elapsed_time_lanczos": 0.000584613
+  },
+  "D_210": {
+    "exact_eigenvalues": [-11.8789],
+    "elapsed_time_exact": 0.00446276,
+    "lanczos_eigenvalues": [-11.8789],
+    "elapsed_time_lanczos": 0.000669517
+  },
+  "D_211": {
+    "exact_eigenvalues": [-11.804],
+    "elapsed_time_exact": 0.00451698,
+    "lanczos_eigenvalues": [-11.804],
+    "elapsed_time_lanczos": 0.000563532
+  },
+  "D_212": {
+    "exact_eigenvalues": [-11.6371],
+    "elapsed_time_exact": 0.00404991,
+    "lanczos_eigenvalues": [-11.6371],
+    "elapsed_time_lanczos": 0.000911716
+  },
+  "D_213": {
+    "exact_eigenvalues": [-11.9054],
+    "elapsed_time_exact": 0.0048913,
+    "lanczos_eigenvalues": [-11.9054],
+    "elapsed_time_lanczos": 0.00103611
+  },
+  "D_214": {
+    "exact_eigenvalues": [-11.6471],
+    "elapsed_time_exact": 0.00459355,
+    "lanczos_eigenvalues": [-11.6471],
+    "elapsed_time_lanczos": 0.00131572
+  },
+  "D_215": {
+    "exact_eigenvalues": [-11.4503],
+    "elapsed_time_exact": 0.00532912,
+    "lanczos_eigenvalues": [-11.4503],
+    "elapsed_time_lanczos": 0.00167627
+  },
+  "D_216": {
+    "exact_eigenvalues": [-11.5659],
+    "elapsed_time_exact": 0.00434169,
+    "lanczos_eigenvalues": [-11.5659],
+    "elapsed_time_lanczos": 0.000717179
+  },
+  "D_217": {
+    "exact_eigenvalues": [-11.491],
+    "elapsed_time_exact": 0.00511776,
+    "lanczos_eigenvalues": [-11.491],
+    "elapsed_time_lanczos": 0.00151054
+  },
+  "D_218": {
+    "exact_eigenvalues": [-11.5415],
+    "elapsed_time_exact": 0.00477319,
+    "lanczos_eigenvalues": [-11.5415],
+    "elapsed_time_lanczos": 0.00142204
+  },
+  "D_219": {
+    "exact_eigenvalues": [-11.8026],
+    "elapsed_time_exact": 0.00531754,
+    "lanczos_eigenvalues": [-11.8026],
+    "elapsed_time_lanczos": 0.00114001
+  },
+  "D_220": {
+    "exact_eigenvalues": [-11.7522],
+    "elapsed_time_exact": 0.00467579,
+    "lanczos_eigenvalues": [-11.7522],
+    "elapsed_time_lanczos": 0.00205544
+  },
+  "D_221": {
+    "exact_eigenvalues": [-11.9926],
+    "elapsed_time_exact": 0.00536095,
+    "lanczos_eigenvalues": [-11.9926],
+    "elapsed_time_lanczos": 0.00115406
+  },
+  "D_222": {
+    "exact_eigenvalues": [-12.0715],
+    "elapsed_time_exact": 0.00524475,
+    "lanczos_eigenvalues": [-12.0715],
+    "elapsed_time_lanczos": 0.000722269
+  },
+  "D_223": {
+    "exact_eigenvalues": [-11.9586],
+    "elapsed_time_exact": 0.00566011,
+    "lanczos_eigenvalues": [-11.9586],
+    "elapsed_time_lanczos": 0.000982694
+  },
+  "D_224": {
+    "exact_eigenvalues": [-11.7533],
+    "elapsed_time_exact": 0.00516237,
+    "lanczos_eigenvalues": [-11.7533],
+    "elapsed_time_lanczos": 0.00118993
+  },
+  "D_225": {
+    "exact_eigenvalues": [-11.991],
+    "elapsed_time_exact": 0.00572583,
+    "lanczos_eigenvalues": [-11.991],
+    "elapsed_time_lanczos": 0.000859525
+  },
+  "D_226": {
+    "exact_eigenvalues": [-11.9108],
+    "elapsed_time_exact": 0.00565066,
+    "lanczos_eigenvalues": [-11.9108],
+    "elapsed_time_lanczos": 0.00133609
+  },
+  "D_227": {
+    "exact_eigenvalues": [-12.0612],
+    "elapsed_time_exact": 0.00612478,
+    "lanczos_eigenvalues": [-12.0612],
+    "elapsed_time_lanczos": 0.0012797
+  },
+  "D_228": {
+    "exact_eigenvalues": [-12.512],
+    "elapsed_time_exact": 0.00560648,
+    "lanczos_eigenvalues": [-12.512],
+    "elapsed_time_lanczos": 0.00114827
+  },
+  "D_229": {
+    "exact_eigenvalues": [-12.0723],
+    "elapsed_time_exact": 0.00620483,
+    "lanczos_eigenvalues": [-12.0723],
+    "elapsed_time_lanczos": 0.000826922
+  },
+  "D_230": {
+    "exact_eigenvalues": [-11.9091],
+    "elapsed_time_exact": 0.0062772,
+    "lanczos_eigenvalues": [-11.9091],
+    "elapsed_time_lanczos": 0.0016655
+  },
+  "D_231": {
+    "exact_eigenvalues": [-12.1616],
+    "elapsed_time_exact": 0.00667549,
+    "lanczos_eigenvalues": [-12.1616],
+    "elapsed_time_lanczos": 0.000881638
+  },
+  "D_232": {
+    "exact_eigenvalues": [-11.7631],
+    "elapsed_time_exact": 0.00624506,
+    "lanczos_eigenvalues": [-11.7631],
+    "elapsed_time_lanczos": 0.0011705
+  },
+  "D_233": {
+    "exact_eigenvalues": [-12.1105],
+    "elapsed_time_exact": 0.00627425,
+    "lanczos_eigenvalues": [-12.1105],
+    "elapsed_time_lanczos": 0.000725185
+  },
+  "D_234": {
+    "exact_eigenvalues": [-12.7691],
+    "elapsed_time_exact": 0.00643713,
+    "lanczos_eigenvalues": [-12.7691],
+    "elapsed_time_lanczos": 0.000469881
+  },
+  "D_235": {
+    "exact_eigenvalues": [-12.0271],
+    "elapsed_time_exact": 0.00624597,
+    "lanczos_eigenvalues": [-12.0271],
+    "elapsed_time_lanczos": 0.0022844
+  },
+  "D_236": {
+    "exact_eigenvalues": [-12.1027],
+    "elapsed_time_exact": 0.0069753,
+    "lanczos_eigenvalues": [-12.1027],
+    "elapsed_time_lanczos": 0.00113468
+  },
+  "D_237": {
+    "exact_eigenvalues": [-12.5441],
+    "elapsed_time_exact": 0.00756122,
+    "lanczos_eigenvalues": [-12.5441],
+    "elapsed_time_lanczos": 0.000835078
+  },
+  "D_238": {
+    "exact_eigenvalues": [-12.0909],
+    "elapsed_time_exact": 0.00663223,
+    "lanczos_eigenvalues": [-12.0909],
+    "elapsed_time_lanczos": 0.00106271
+  },
+  "D_239": {
+    "exact_eigenvalues": [-12.644],
+    "elapsed_time_exact": 0.00766269,
+    "lanczos_eigenvalues": [-12.644],
+    "elapsed_time_lanczos": 0.00060857
+  },
+  "D_240": {
+    "exact_eigenvalues": [-12.1795],
+    "elapsed_time_exact": 0.00582222,
+    "lanczos_eigenvalues": [-12.1795],
+    "elapsed_time_lanczos": 0.00137852
+  },
+  "D_241": {
+    "exact_eigenvalues": [-12.5727],
+    "elapsed_time_exact": 0.00694106,
+    "lanczos_eigenvalues": [-12.5727],
+    "elapsed_time_lanczos": 0.00107102
+  },
+  "D_242": {
+    "exact_eigenvalues": [-12.6784],
+    "elapsed_time_exact": 0.00657987,
+    "lanczos_eigenvalues": [-12.6784],
+    "elapsed_time_lanczos": 0.000653657
+  },
+  "D_243": {
+    "exact_eigenvalues": [-12.4574],
+    "elapsed_time_exact": 0.00708687,
+    "lanczos_eigenvalues": [-12.4574],
+    "elapsed_time_lanczos": 0.000987864
+  },
+  "D_244": {
+    "exact_eigenvalues": [-12.4301],
+    "elapsed_time_exact": 0.00634876,
+    "lanczos_eigenvalues": [-12.4301],
+    "elapsed_time_lanczos": 0.00120625
+  },
+  "D_245": {
+    "exact_eigenvalues": [-12.5246],
+    "elapsed_time_exact": 0.00718814,
+    "lanczos_eigenvalues": [-12.5246],
+    "elapsed_time_lanczos": 0.00128083
+  },
+  "D_246": {
+    "exact_eigenvalues": [-12.6049],
+    "elapsed_time_exact": 0.00690695,
+    "lanczos_eigenvalues": [-12.6049],
+    "elapsed_time_lanczos": 0.00192097
+  },
+  "D_247": {
+    "exact_eigenvalues": [-12.5496],
+    "elapsed_time_exact": 0.00743303,
+    "lanczos_eigenvalues": [-12.5496],
+    "elapsed_time_lanczos": 0.00109355
+  },
+  "D_248": {
+    "exact_eigenvalues": [-12.3705],
+    "elapsed_time_exact": 0.00655226,
+    "lanczos_eigenvalues": [-12.3705],
+    "elapsed_time_lanczos": 0.00197621
+  },
+  "D_249": {
+    "exact_eigenvalues": [-13.1817],
+    "elapsed_time_exact": 0.00745869,
+    "lanczos_eigenvalues": [-13.1817],
+    "elapsed_time_lanczos": 0.000845879
+  },
+  "D_250": {
+    "exact_eigenvalues": [-12.5194],
+    "elapsed_time_exact": 0.00773984,
+    "lanczos_eigenvalues": [-12.5194],
+    "elapsed_time_lanczos": 0.00177056
+  },
+  "D_251": {
+    "exact_eigenvalues": [-12.6871],
+    "elapsed_time_exact": 0.00774386,
+    "lanczos_eigenvalues": [-12.6871],
+    "elapsed_time_lanczos": 0.00148876
+  },
+  "D_252": {
+    "exact_eigenvalues": [-13.1011],
+    "elapsed_time_exact": 0.00685102,
+    "lanczos_eigenvalues": [-13.1011],
+    "elapsed_time_lanczos": 0.000684015
+  },
+  "D_253": {
+    "exact_eigenvalues": [-12.7955],
+    "elapsed_time_exact": 0.00780473,
+    "lanczos_eigenvalues": [-12.7955],
+    "elapsed_time_lanczos": 0.00102224
+  },
+  "D_254": {
+    "exact_eigenvalues": [-12.4963],
+    "elapsed_time_exact": 0.00736905,
+    "lanczos_eigenvalues": [-12.4963],
+    "elapsed_time_lanczos": 0.00347559
+  },
+  "D_255": {
+    "exact_eigenvalues": [-12.6408],
+    "elapsed_time_exact": 0.00794132,
+    "lanczos_eigenvalues": [-12.6408],
+    "elapsed_time_lanczos": 0.00156783
+  },
+  "D_256": {
+    "exact_eigenvalues": [-12.9224],
+    "elapsed_time_exact": 0.00737373,
+    "lanczos_eigenvalues": [-12.9224],
+    "elapsed_time_lanczos": 0.00102486
+  },
+  "D_257": {
+    "exact_eigenvalues": [-12.5849],
+    "elapsed_time_exact": 0.00830977,
+    "lanczos_eigenvalues": [-12.5849],
+    "elapsed_time_lanczos": 0.00141831
+  },
+  "D_258": {
+    "exact_eigenvalues": [-12.5254],
+    "elapsed_time_exact": 0.00780156,
+    "lanczos_eigenvalues": [-12.5254],
+    "elapsed_time_lanczos": 0.00116579
+  },
+  "D_259": {
+    "exact_eigenvalues": [-13.1212],
+    "elapsed_time_exact": 0.00840663,
+    "lanczos_eigenvalues": [-13.1212],
+    "elapsed_time_lanczos": 0.00124727
+  },
+  "D_260": {
+    "exact_eigenvalues": [-12.7729],
+    "elapsed_time_exact": 0.00746276,
+    "lanczos_eigenvalues": [-12.7729],
+    "elapsed_time_lanczos": 0.00083588
+  },
+  "D_261": {
+    "exact_eigenvalues": [-13.2055],
+    "elapsed_time_exact": 0.0088179,
+    "lanczos_eigenvalues": [-13.2055],
+    "elapsed_time_lanczos": 0.000771926
+  },
+  "D_262": {
+    "exact_eigenvalues": [-12.8665],
+    "elapsed_time_exact": 0.00898484,
+    "lanczos_eigenvalues": [-12.8665],
+    "elapsed_time_lanczos": 0.00145403
+  },
+  "D_263": {
+    "exact_eigenvalues": [-13.3386],
+    "elapsed_time_exact": 0.0089599,
+    "lanczos_eigenvalues": [-13.3386],
+    "elapsed_time_lanczos": 0.00147861
+  },
+  "D_264": {
+    "exact_eigenvalues": [-12.8527],
+    "elapsed_time_exact": 0.00784096,
+    "lanczos_eigenvalues": [-12.8527],
+    "elapsed_time_lanczos": 0.00136907
+  },
+  "D_265": {
+    "exact_eigenvalues": [-13.2343],
+    "elapsed_time_exact": 0.00914488,
+    "lanczos_eigenvalues": [-13.2343],
+    "elapsed_time_lanczos": 0.0010697
+  },
+  "D_266": {
+    "exact_eigenvalues": [-13.1866],
+    "elapsed_time_exact": 0.00930295,
+    "lanczos_eigenvalues": [-13.1866],
+    "elapsed_time_lanczos": 0.000881708
+  },
+  "D_267": {
+    "exact_eigenvalues": [-13.2932],
+    "elapsed_time_exact": 0.00912369,
+    "lanczos_eigenvalues": [-13.2932],
+    "elapsed_time_lanczos": 0.000838525
+  },
+  "D_268": {
+    "exact_eigenvalues": [-13.1831],
+    "elapsed_time_exact": 0.00845956,
+    "lanczos_eigenvalues": [-13.1831],
+    "elapsed_time_lanczos": 0.00116596
+  },
+  "D_269": {
+    "exact_eigenvalues": [-13.2327],
+    "elapsed_time_exact": 0.00903527,
+    "lanczos_eigenvalues": [-13.2327],
+    "elapsed_time_lanczos": 0.00130229
+  },
+  "D_270": {
+    "exact_eigenvalues": [-13.1697],
+    "elapsed_time_exact": 0.00929801,
+    "lanczos_eigenvalues": [-13.1697],
+    "elapsed_time_lanczos": 0.000803757
+  },
+  "D_271": {
+    "exact_eigenvalues": [-13.2706],
+    "elapsed_time_exact": 0.00960008,
+    "lanczos_eigenvalues": [-13.2706],
+    "elapsed_time_lanczos": 0.0012607
+  },
+  "D_272": {
+    "exact_eigenvalues": [-12.8706],
+    "elapsed_time_exact": 0.00914362,
+    "lanczos_eigenvalues": [-12.8706],
+    "elapsed_time_lanczos": 0.00157352
+  },
+  "D_273": {
+    "exact_eigenvalues": [-13.2145],
+    "elapsed_time_exact": 0.0102467,
+    "lanczos_eigenvalues": [-13.2145],
+    "elapsed_time_lanczos": 0.00170392
+  },
+  "D_274": {
+    "exact_eigenvalues": [-13.3702],
+    "elapsed_time_exact": 0.00933909,
+    "lanczos_eigenvalues": [-13.3702],
+    "elapsed_time_lanczos": 0.00141101
+  },
+  "D_275": {
+    "exact_eigenvalues": [-13.4093],
+    "elapsed_time_exact": 0.0106273,
+    "lanczos_eigenvalues": [-13.4093],
+    "elapsed_time_lanczos": 0.00101162
+  },
+  "D_276": {
+    "exact_eigenvalues": [-13.371],
+    "elapsed_time_exact": 0.00888895,
+    "lanczos_eigenvalues": [-13.371],
+    "elapsed_time_lanczos": 0.00126745
+  },
+  "D_277": {
+    "exact_eigenvalues": [-13.4766],
+    "elapsed_time_exact": 0.00988149,
+    "lanczos_eigenvalues": [-13.4766],
+    "elapsed_time_lanczos": 0.000705437
+  },
+  "D_278": {
+    "exact_eigenvalues": [-13.4525],
+    "elapsed_time_exact": 0.00979868,
+    "lanczos_eigenvalues": [-13.4525],
+    "elapsed_time_lanczos": 0.000906386
+  },
+  "D_279": {
+    "exact_eigenvalues": [-13.118],
+    "elapsed_time_exact": 0.0120601,
+    "lanczos_eigenvalues": [-13.118],
+    "elapsed_time_lanczos": 0.00170921
+  },
+  "D_280": {
+    "exact_eigenvalues": [-13.7331],
+    "elapsed_time_exact": 0.00912882,
+    "lanczos_eigenvalues": [-13.7331],
+    "elapsed_time_lanczos": 0.000740285
+  },
+  "D_281": {
+    "exact_eigenvalues": [-13.2531],
+    "elapsed_time_exact": 0.0111667,
+    "lanczos_eigenvalues": [-13.2531],
+    "elapsed_time_lanczos": 0.00152667
+  },
+  "D_282": {
+    "exact_eigenvalues": [-13.6082],
+    "elapsed_time_exact": 0.0101629,
+    "lanczos_eigenvalues": [-13.6082],
+    "elapsed_time_lanczos": 0.00116128
+  },
+  "D_283": {
+    "exact_eigenvalues": [-13.4094],
+    "elapsed_time_exact": 0.0111916,
+    "lanczos_eigenvalues": [-13.4094],
+    "elapsed_time_lanczos": 0.00198492
+  },
+  "D_284": {
+    "exact_eigenvalues": [-13.3799],
+    "elapsed_time_exact": 0.00947516,
+    "lanczos_eigenvalues": [-13.3799],
+    "elapsed_time_lanczos": 0.00136673
+  },
+  "D_285": {
+    "exact_eigenvalues": [-13.6511],
+    "elapsed_time_exact": 0.0113126,
+    "lanczos_eigenvalues": [-13.6511],
+    "elapsed_time_lanczos": 0.0012597
+  },
+  "D_286": {
+    "exact_eigenvalues": [-13.9397],
+    "elapsed_time_exact": 0.0104984,
+    "lanczos_eigenvalues": [-13.9397],
+    "elapsed_time_lanczos": 0.000666231
+  },
+  "D_287": {
+    "exact_eigenvalues": [-13.4488],
+    "elapsed_time_exact": 0.011788,
+    "lanczos_eigenvalues": [-13.4488],
+    "elapsed_time_lanczos": 0.00130149
+  },
+  "D_288": {
+    "exact_eigenvalues": [-13.9909],
+    "elapsed_time_exact": 0.0103901,
+    "lanczos_eigenvalues": [-13.9909],
+    "elapsed_time_lanczos": 0.000999747
+  },
+  "D_289": {
+    "exact_eigenvalues": [-13.8719],
+    "elapsed_time_exact": 0.0120996,
+    "lanczos_eigenvalues": [-13.8719],
+    "elapsed_time_lanczos": 0.00136961
+  },
+  "D_290": {
+    "exact_eigenvalues": [-13.716],
+    "elapsed_time_exact": 0.0113353,
+    "lanczos_eigenvalues": [-13.716],
+    "elapsed_time_lanczos": 0.00104852
+  },
+  "D_291": {
+    "exact_eigenvalues": [-13.4505],
+    "elapsed_time_exact": 0.0124251,
+    "lanczos_eigenvalues": [-13.4505],
+    "elapsed_time_lanczos": 0.00216931
+  },
+  "D_292": {
+    "exact_eigenvalues": [-13.7542],
+    "elapsed_time_exact": 0.0114133,
+    "lanczos_eigenvalues": [-13.7542],
+    "elapsed_time_lanczos": 0.00145109
+  },
+  "D_293": {
+    "exact_eigenvalues": [-13.6953],
+    "elapsed_time_exact": 0.0126682,
+    "lanczos_eigenvalues": [-13.6953],
+    "elapsed_time_lanczos": 0.00188188
+  },
+  "D_294": {
+    "exact_eigenvalues": [-13.5967],
+    "elapsed_time_exact": 0.011459,
+    "lanczos_eigenvalues": [-13.5967],
+    "elapsed_time_lanczos": 0.00218492
+  },
+  "D_295": {
+    "exact_eigenvalues": [-14.0855],
+    "elapsed_time_exact": 0.0125891,
+    "lanczos_eigenvalues": [-14.0855],
+    "elapsed_time_lanczos": 0.000964879
+  },
+  "D_296": {
+    "exact_eigenvalues": [-13.969],
+    "elapsed_time_exact": 0.0106866,
+    "lanczos_eigenvalues": [-13.969],
+    "elapsed_time_lanczos": 0.00134475
+  },
+  "D_297": {
+    "exact_eigenvalues": [-13.8046],
+    "elapsed_time_exact": 0.0127492,
+    "lanczos_eigenvalues": [-13.8046],
+    "elapsed_time_lanczos": 0.0013836
+  },
+  "D_298": {
+    "exact_eigenvalues": [-13.7034],
+    "elapsed_time_exact": 0.0118287,
+    "lanczos_eigenvalues": [-13.7034],
+    "elapsed_time_lanczos": 0.00111331
+  },
+  "D_299": {
+    "exact_eigenvalues": [-13.7317],
+    "elapsed_time_exact": 0.0129718,
+    "lanczos_eigenvalues": [-13.7317],
+    "elapsed_time_lanczos": 0.00148334
+  },
+  "D_300": {
+    "exact_eigenvalues": [-14.4787],
+    "elapsed_time_exact": 0.0112689,
+    "lanczos_eigenvalues": [-14.4787],
+    "elapsed_time_lanczos": 0.000807545
+  },
+  "D_301": {
+    "exact_eigenvalues": [-14.1565],
+    "elapsed_time_exact": 0.0132769,
+    "lanczos_eigenvalues": [-14.1565],
+    "elapsed_time_lanczos": 0.00159554
+  },
+  "D_302": {
+    "exact_eigenvalues": [-14.299],
+    "elapsed_time_exact": 0.013051,
+    "lanczos_eigenvalues": [-14.299],
+    "elapsed_time_lanczos": 0.000936525
+  },
+  "D_303": {
+    "exact_eigenvalues": [-14.172],
+    "elapsed_time_exact": 0.0128439,
+    "lanczos_eigenvalues": [-14.172],
+    "elapsed_time_lanczos": 0.00282457
+  },
+  "D_304": {
+    "exact_eigenvalues": [-14.2725],
+    "elapsed_time_exact": 0.012064,
+    "lanczos_eigenvalues": [-14.2725],
+    "elapsed_time_lanczos": 0.00147828
+  },
+  "D_305": {
+    "exact_eigenvalues": [-14.077],
+    "elapsed_time_exact": 0.0131869,
+    "lanczos_eigenvalues": [-14.077],
+    "elapsed_time_lanczos": 0.00126549
+  },
+  "D_306": {
+    "exact_eigenvalues": [-13.9377],
+    "elapsed_time_exact": 0.0124718,
+    "lanczos_eigenvalues": [-13.9377],
+    "elapsed_time_lanczos": 0.00134479
+  },
+  "D_307": {
+    "exact_eigenvalues": [-13.5813],
+    "elapsed_time_exact": 0.014116,
+    "lanczos_eigenvalues": [-13.5813],
+    "elapsed_time_lanczos": 0.00284421
+  },
+  "D_308": {
+    "exact_eigenvalues": [-13.9519],
+    "elapsed_time_exact": 0.0122702,
+    "lanczos_eigenvalues": [-13.9519],
+    "elapsed_time_lanczos": 0.00317215
+  },
+  "D_309": {
+    "exact_eigenvalues": [-14.0213],
+    "elapsed_time_exact": 0.0144511,
+    "lanczos_eigenvalues": [-14.0213],
+    "elapsed_time_lanczos": 0.00184497
+  },
+  "D_310": {
+    "exact_eigenvalues": [-14.0056],
+    "elapsed_time_exact": 0.0128153,
+    "lanczos_eigenvalues": [-14.0056],
+    "elapsed_time_lanczos": 0.00117453
+  },
+  "D_311": {
+    "exact_eigenvalues": [-14.2143],
+    "elapsed_time_exact": 0.0148321,
+    "lanczos_eigenvalues": [-14.2143],
+    "elapsed_time_lanczos": 0.00126239
+  },
+  "D_312": {
+    "exact_eigenvalues": [-13.8641],
+    "elapsed_time_exact": 0.012049,
+    "lanczos_eigenvalues": [-13.8641],
+    "elapsed_time_lanczos": 0.00196762
+  },
+  "D_313": {
+    "exact_eigenvalues": [-14.2322],
+    "elapsed_time_exact": 0.0158243,
+    "lanczos_eigenvalues": [-14.2322],
+    "elapsed_time_lanczos": 0.00140672
+  },
+  "D_314": {
+    "exact_eigenvalues": [-14.2138],
+    "elapsed_time_exact": 0.0148193,
+    "lanczos_eigenvalues": [-14.2138],
+    "elapsed_time_lanczos": 0.00178951
+  },
+  "D_315": {
+    "exact_eigenvalues": [-14.3193],
+    "elapsed_time_exact": 0.0163388,
+    "lanczos_eigenvalues": [-14.3193],
+    "elapsed_time_lanczos": 0.00137721
+  },
+  "D_316": {
+    "exact_eigenvalues": [-14.1269],
+    "elapsed_time_exact": 0.0137757,
+    "lanczos_eigenvalues": [-14.1269],
+    "elapsed_time_lanczos": 0.00142889
+  },
+  "D_317": {
+    "exact_eigenvalues": [-14.3156],
+    "elapsed_time_exact": 0.0158289,
+    "lanczos_eigenvalues": [-14.3156],
+    "elapsed_time_lanczos": 0.0013196
+  },
+  "D_318": {
+    "exact_eigenvalues": [-14.4524],
+    "elapsed_time_exact": 0.0155087,
+    "lanczos_eigenvalues": [-14.4524],
+    "elapsed_time_lanczos": 0.00162473
+  },
+  "D_319": {
+    "exact_eigenvalues": [-14.2742],
+    "elapsed_time_exact": 0.0164902,
+    "lanczos_eigenvalues": [-14.2742],
+    "elapsed_time_lanczos": 0.00231271
+  },
+  "D_320": {
+    "exact_eigenvalues": [-14.304],
+    "elapsed_time_exact": 0.0139683,
+    "lanczos_eigenvalues": [-14.304],
+    "elapsed_time_lanczos": 0.00123422
+  },
+  "D_321": {
+    "exact_eigenvalues": [-14.3447],
+    "elapsed_time_exact": 0.0170939,
+    "lanczos_eigenvalues": [-14.3447],
+    "elapsed_time_lanczos": 0.00186684
+  },
+  "D_322": {
+    "exact_eigenvalues": [-14.2342],
+    "elapsed_time_exact": 0.0157956,
+    "lanczos_eigenvalues": [-14.2342],
+    "elapsed_time_lanczos": 0.00332515
+  },
+  "D_323": {
+    "exact_eigenvalues": [-14.7661],
+    "elapsed_time_exact": 0.0172548,
+    "lanczos_eigenvalues": [-14.7661],
+    "elapsed_time_lanczos": 0.000991221
+  },
+  "D_324": {
+    "exact_eigenvalues": [-14.83],
+    "elapsed_time_exact": 0.0145145,
+    "lanczos_eigenvalues": [-14.83],
+    "elapsed_time_lanczos": 0.00124617
+  },
+  "D_325": {
+    "exact_eigenvalues": [-14.3502],
+    "elapsed_time_exact": 0.0168994,
+    "lanczos_eigenvalues": [-14.3502],
+    "elapsed_time_lanczos": 0.00141072
+  },
+  "D_326": {
+    "exact_eigenvalues": [-14.397],
+    "elapsed_time_exact": 0.015695,
+    "lanczos_eigenvalues": [-14.397],
+    "elapsed_time_lanczos": 0.00142414
+  },
+  "D_327": {
+    "exact_eigenvalues": [-14.5547],
+    "elapsed_time_exact": 0.0175507,
+    "lanczos_eigenvalues": [-14.5547],
+    "elapsed_time_lanczos": 0.0012921
+  },
+  "D_328": {
+    "exact_eigenvalues": [-14.7075],
+    "elapsed_time_exact": 0.0150204,
+    "lanczos_eigenvalues": [-14.7075],
+    "elapsed_time_lanczos": 0.00168424
+  },
+  "D_329": {
+    "exact_eigenvalues": [-14.4551],
+    "elapsed_time_exact": 0.0189954,
+    "lanczos_eigenvalues": [-14.4551],
+    "elapsed_time_lanczos": 0.0016351
+  },
+  "D_330": {
+    "exact_eigenvalues": [-14.8901],
+    "elapsed_time_exact": 0.0164744,
+    "lanczos_eigenvalues": [-14.8901],
+    "elapsed_time_lanczos": 0.00153436
+  },
+  "D_331": {
+    "exact_eigenvalues": [-14.9576],
+    "elapsed_time_exact": 0.0199856,
+    "lanczos_eigenvalues": [-14.9576],
+    "elapsed_time_lanczos": 0.00326977
+  },
+  "D_332": {
+    "exact_eigenvalues": [-14.8027],
+    "elapsed_time_exact": 0.0170263,
+    "lanczos_eigenvalues": [-14.8027],
+    "elapsed_time_lanczos": 0.0012946
+  },
+  "D_333": {
+    "exact_eigenvalues": [-14.5749],
+    "elapsed_time_exact": 0.0193942,
+    "lanczos_eigenvalues": [-14.5749],
+    "elapsed_time_lanczos": 0.00311807
+  },
+  "D_334": {
+    "exact_eigenvalues": [-14.6115],
+    "elapsed_time_exact": 0.0168228,
+    "lanczos_eigenvalues": [-14.6115],
+    "elapsed_time_lanczos": 0.0035727
+  },
+  "D_335": {
+    "exact_eigenvalues": [-14.678],
+    "elapsed_time_exact": 0.0186911,
+    "lanczos_eigenvalues": [-14.6779],
+    "elapsed_time_lanczos": 0.00201584
+  },
+  "D_336": {
+    "exact_eigenvalues": [-15.0386],
+    "elapsed_time_exact": 0.0161821,
+    "lanczos_eigenvalues": [-15.0386],
+    "elapsed_time_lanczos": 0.00221135
+  },
+  "D_337": {
+    "exact_eigenvalues": [-14.8226],
+    "elapsed_time_exact": 0.0196875,
+    "lanczos_eigenvalues": [-14.8226],
+    "elapsed_time_lanczos": 0.001431
+  },
+  "D_338": {
+    "exact_eigenvalues": [-14.8398],
+    "elapsed_time_exact": 0.0182193,
+    "lanczos_eigenvalues": [-14.8398],
+    "elapsed_time_lanczos": 0.00189512
+  },
+  "D_339": {
+    "exact_eigenvalues": [-14.9794],
+    "elapsed_time_exact": 0.021138,
+    "lanczos_eigenvalues": [-14.9794],
+    "elapsed_time_lanczos": 0.00171464
+  },
+  "D_340": {
+    "exact_eigenvalues": [-15.0671],
+    "elapsed_time_exact": 0.0165248,
+    "lanczos_eigenvalues": [-15.0671],
+    "elapsed_time_lanczos": 0.0012658
+  },
+  "D_341": {
+    "exact_eigenvalues": [-14.6137],
+    "elapsed_time_exact": 0.0197215,
+    "lanczos_eigenvalues": [-14.6137],
+    "elapsed_time_lanczos": 0.0021353
+  },
+  "D_342": {
+    "exact_eigenvalues": [-14.7143],
+    "elapsed_time_exact": 0.0180129,
+    "lanczos_eigenvalues": [-14.7143],
+    "elapsed_time_lanczos": 0.00168745
+  },
+  "D_343": {
+    "exact_eigenvalues": [-15.0062],
+    "elapsed_time_exact": 0.0197446,
+    "lanczos_eigenvalues": [-15.0062],
+    "elapsed_time_lanczos": 0.0015037
+  },
+  "D_344": {
+    "exact_eigenvalues": [-15.3779],
+    "elapsed_time_exact": 0.0163157,
+    "lanczos_eigenvalues": [-15.3779],
+    "elapsed_time_lanczos": 0.00180539
+  },
+  "D_345": {
+    "exact_eigenvalues": [-14.8862],
+    "elapsed_time_exact": 0.020001,
+    "lanczos_eigenvalues": [-14.8862],
+    "elapsed_time_lanczos": 0.00157837
+  },
+  "D_346": {
+    "exact_eigenvalues": [-15.1846],
+    "elapsed_time_exact": 0.0183345,
+    "lanczos_eigenvalues": [-15.1846],
+    "elapsed_time_lanczos": 0.00157927
+  },
+  "D_347": {
+    "exact_eigenvalues": [-15.1785],
+    "elapsed_time_exact": 0.0206101,
+    "lanczos_eigenvalues": [-15.1785],
+    "elapsed_time_lanczos": 0.00137238
+  },
+  "D_348": {
+    "exact_eigenvalues": [-15.1312],
+    "elapsed_time_exact": 0.0176088,
+    "lanczos_eigenvalues": [-15.1312],
+    "elapsed_time_lanczos": 0.00216758
+  },
+  "D_349": {
+    "exact_eigenvalues": [-14.6361],
+    "elapsed_time_exact": 0.020656,
+    "lanczos_eigenvalues": [-14.6361],
+    "elapsed_time_lanczos": 0.00528258
+  },
+  "D_350": {
+    "exact_eigenvalues": [-14.8565],
+    "elapsed_time_exact": 0.0200075,
+    "lanczos_eigenvalues": [-14.8565],
+    "elapsed_time_lanczos": 0.00179191
+  },
+  "D_351": {
+    "exact_eigenvalues": [-15.1921],
+    "elapsed_time_exact": 0.0218743,
+    "lanczos_eigenvalues": [-15.1921],
+    "elapsed_time_lanczos": 0.00141206
+  },
+  "D_352": {
+    "exact_eigenvalues": [-15.0587],
+    "elapsed_time_exact": 0.0179949,
+    "lanczos_eigenvalues": [-15.0587],
+    "elapsed_time_lanczos": 0.00147853
+  },
+  "D_353": {
+    "exact_eigenvalues": [-14.7938],
+    "elapsed_time_exact": 0.0214712,
+    "lanczos_eigenvalues": [-14.7938],
+    "elapsed_time_lanczos": 0.00228477
+  },
+  "D_354": {
+    "exact_eigenvalues": [-15.1921],
+    "elapsed_time_exact": 0.0199889,
+    "lanczos_eigenvalues": [-15.1921],
+    "elapsed_time_lanczos": 0.00197554
+  },
+  "D_355": {
+    "exact_eigenvalues": [-15.1685],
+    "elapsed_time_exact": 0.0219369,
+    "lanczos_eigenvalues": [-15.1685],
+    "elapsed_time_lanczos": 0.00171987
+  },
+  "D_356": {
+    "exact_eigenvalues": [-14.9216],
+    "elapsed_time_exact": 0.0202698,
+    "lanczos_eigenvalues": [-14.9216],
+    "elapsed_time_lanczos": 0.00547708
+  },
+  "D_357": {
+    "exact_eigenvalues": [-15.3197],
+    "elapsed_time_exact": 0.0233841,
+    "lanczos_eigenvalues": [-15.3197],
+    "elapsed_time_lanczos": 0.00166474
+  },
+  "D_358": {
+    "exact_eigenvalues": [-15.1011],
+    "elapsed_time_exact": 0.0226628,
+    "lanczos_eigenvalues": [-15.1011],
+    "elapsed_time_lanczos": 0.00230871
+  },
+  "D_359": {
+    "exact_eigenvalues": [-15.3127],
+    "elapsed_time_exact": 0.0233921,
+    "lanczos_eigenvalues": [-15.3127],
+    "elapsed_time_lanczos": 0.0015926
+  },
+  "D_360": {
+    "exact_eigenvalues": [-15.107],
+    "elapsed_time_exact": 0.0191987,
+    "lanczos_eigenvalues": [-15.107],
+    "elapsed_time_lanczos": 0.00193601
+  },
+  "D_361": {
+    "exact_eigenvalues": [-15.0602],
+    "elapsed_time_exact": 0.0223918,
+    "lanczos_eigenvalues": [-15.0602],
+    "elapsed_time_lanczos": 0.00218794
+  },
+  "D_362": {
+    "exact_eigenvalues": [-15.2948],
+    "elapsed_time_exact": 0.0208768,
+    "lanczos_eigenvalues": [-15.2948],
+    "elapsed_time_lanczos": 0.00203621
+  },
+  "D_363": {
+    "exact_eigenvalues": [-15.5256],
+    "elapsed_time_exact": 0.022865,
+    "lanczos_eigenvalues": [-15.5256],
+    "elapsed_time_lanczos": 0.00250791
+  },
+  "D_364": {
+    "exact_eigenvalues": [-15.3367],
+    "elapsed_time_exact": 0.0208573,
+    "lanczos_eigenvalues": [-15.3367],
+    "elapsed_time_lanczos": 0.0022354
+  },
+  "D_365": {
+    "exact_eigenvalues": [-15.2213],
+    "elapsed_time_exact": 0.0248677,
+    "lanczos_eigenvalues": [-15.2213],
+    "elapsed_time_lanczos": 0.00317445
+  },
+  "D_366": {
+    "exact_eigenvalues": [-15.4752],
+    "elapsed_time_exact": 0.0240261,
+    "lanczos_eigenvalues": [-15.4752],
+    "elapsed_time_lanczos": 0.00188205
+  },
+  "D_367": {
+    "exact_eigenvalues": [-15.4184],
+    "elapsed_time_exact": 0.0251693,
+    "lanczos_eigenvalues": [-15.4184],
+    "elapsed_time_lanczos": 0.00173607
+  },
+  "D_368": {
+    "exact_eigenvalues": [-15.6647],
+    "elapsed_time_exact": 0.0194374,
+    "lanczos_eigenvalues": [-15.6647],
+    "elapsed_time_lanczos": 0.0017044
+  },
+  "D_369": {
+    "exact_eigenvalues": [-15.2676],
+    "elapsed_time_exact": 0.0239128,
+    "lanczos_eigenvalues": [-15.2676],
+    "elapsed_time_lanczos": 0.00246782
+  },
+  "D_370": {
+    "exact_eigenvalues": [-15.368],
+    "elapsed_time_exact": 0.0237459,
+    "lanczos_eigenvalues": [-15.368],
+    "elapsed_time_lanczos": 0.00321099
+  },
+  "D_371": {
+    "exact_eigenvalues": [-15.6721],
+    "elapsed_time_exact": 0.025581,
+    "lanczos_eigenvalues": [-15.6721],
+    "elapsed_time_lanczos": 0.00219192
+  },
+  "D_372": {
+    "exact_eigenvalues": [-15.5013],
+    "elapsed_time_exact": 0.0201722,
+    "lanczos_eigenvalues": [-15.5013],
+    "elapsed_time_lanczos": 0.00172338
+  },
+  "D_373": {
+    "exact_eigenvalues": [-15.5112],
+    "elapsed_time_exact": 0.0245997,
+    "lanczos_eigenvalues": [-15.5112],
+    "elapsed_time_lanczos": 0.00160555
+  },
+  "D_374": {
+    "exact_eigenvalues": [-15.6409],
+    "elapsed_time_exact": 0.022326,
+    "lanczos_eigenvalues": [-15.6409],
+    "elapsed_time_lanczos": 0.00165938
+  },
+  "D_375": {
+    "exact_eigenvalues": [-15.4916],
+    "elapsed_time_exact": 0.0254694,
+    "lanczos_eigenvalues": [-15.4916],
+    "elapsed_time_lanczos": 0.00246678
+  },
+  "D_376": {
+    "exact_eigenvalues": [-15.7388],
+    "elapsed_time_exact": 0.0210448,
+    "lanczos_eigenvalues": [-15.7388],
+    "elapsed_time_lanczos": 0.00161766
+  },
+  "D_377": {
+    "exact_eigenvalues": [-15.6043],
+    "elapsed_time_exact": 0.0257571,
+    "lanczos_eigenvalues": [-15.6043],
+    "elapsed_time_lanczos": 0.00272804
+  },
+  "D_378": {
+    "exact_eigenvalues": [-15.5283],
+    "elapsed_time_exact": 0.0240486,
+    "lanczos_eigenvalues": [-15.5283],
+    "elapsed_time_lanczos": 0.00242476
+  },
+  "D_379": {
+    "exact_eigenvalues": [-15.5487],
+    "elapsed_time_exact": 0.0269657,
+    "lanczos_eigenvalues": [-15.5487],
+    "elapsed_time_lanczos": 0.00223559
+  },
+  "D_380": {
+    "exact_eigenvalues": [-15.8015],
+    "elapsed_time_exact": 0.0239651,
+    "lanczos_eigenvalues": [-15.8015],
+    "elapsed_time_lanczos": 0.00225466
+  },
+  "D_381": {
+    "exact_eigenvalues": [-15.8601],
+    "elapsed_time_exact": 0.0272297,
+    "lanczos_eigenvalues": [-15.8601],
+    "elapsed_time_lanczos": 0.00129993
+  },
+  "D_382": {
+    "exact_eigenvalues": [-15.7752],
+    "elapsed_time_exact": 0.024656,
+    "lanczos_eigenvalues": [-15.7752],
+    "elapsed_time_lanczos": 0.00189088
+  },
+  "D_383": {
+    "exact_eigenvalues": [-15.6418],
+    "elapsed_time_exact": 0.0267477,
+    "lanczos_eigenvalues": [-15.6418],
+    "elapsed_time_lanczos": 0.00196737
+  },
+  "D_384": {
+    "exact_eigenvalues": [-15.8809],
+    "elapsed_time_exact": 0.0226297,
+    "lanczos_eigenvalues": [-15.8809],
+    "elapsed_time_lanczos": 0.0015878
+  },
+  "D_385": {
+    "exact_eigenvalues": [-15.7875],
+    "elapsed_time_exact": 0.0273489,
+    "lanczos_eigenvalues": [-15.7875],
+    "elapsed_time_lanczos": 0.00211312
+  },
+  "D_386": {
+    "exact_eigenvalues": [-15.5595],
+    "elapsed_time_exact": 0.0256574,
+    "lanczos_eigenvalues": [-15.5595],
+    "elapsed_time_lanczos": 0.0033796
+  },
+  "D_387": {
+    "exact_eigenvalues": [-16.1308],
+    "elapsed_time_exact": 0.0283354,
+    "lanczos_eigenvalues": [-16.1308],
+    "elapsed_time_lanczos": 0.00142379
+  },
+  "D_388": {
+    "exact_eigenvalues": [-16.1268],
+    "elapsed_time_exact": 0.0234813,
+    "lanczos_eigenvalues": [-16.1268],
+    "elapsed_time_lanczos": 0.00174262
+  },
+  "D_389": {
+    "exact_eigenvalues": [-15.9253],
+    "elapsed_time_exact": 0.0283248,
+    "lanczos_eigenvalues": [-15.9253],
+    "elapsed_time_lanczos": 0.00181599
+  },
+  "D_390": {
+    "exact_eigenvalues": [-15.9198],
+    "elapsed_time_exact": 0.0264992,
+    "lanczos_eigenvalues": [-15.9198],
+    "elapsed_time_lanczos": 0.00355354
+  },
+  "D_391": {
+    "exact_eigenvalues": [-15.9941],
+    "elapsed_time_exact": 0.0287307,
+    "lanczos_eigenvalues": [-15.9941],
+    "elapsed_time_lanczos": 0.00144207
+  },
+  "D_392": {
+    "exact_eigenvalues": [-16.0606],
+    "elapsed_time_exact": 0.023876,
+    "lanczos_eigenvalues": [-16.0606],
+    "elapsed_time_lanczos": 0.00175323
+  },
+  "D_393": {
+    "exact_eigenvalues": [-15.65],
+    "elapsed_time_exact": 0.0290602,
+    "lanczos_eigenvalues": [-15.65],
+    "elapsed_time_lanczos": 0.00248925
+  },
+  "D_394": {
+    "exact_eigenvalues": [-16.1782],
+    "elapsed_time_exact": 0.0273383,
+    "lanczos_eigenvalues": [-16.1782],
+    "elapsed_time_lanczos": 0.00144778
+  },
+  "D_395": {
+    "exact_eigenvalues": [-15.7698],
+    "elapsed_time_exact": 0.029377,
+    "lanczos_eigenvalues": [-15.7698],
+    "elapsed_time_lanczos": 0.00557792
+  },
+  "D_396": {
+    "exact_eigenvalues": [-16.1337],
+    "elapsed_time_exact": 0.0243467,
+    "lanczos_eigenvalues": [-16.1337],
+    "elapsed_time_lanczos": 0.00226518
+  },
+  "D_397": {
+    "exact_eigenvalues": [-16.1691],
+    "elapsed_time_exact": 0.0293882,
+    "lanczos_eigenvalues": [-16.1691],
+    "elapsed_time_lanczos": 0.00266021
+  },
+  "D_398": {
+    "exact_eigenvalues": [-15.9399],
+    "elapsed_time_exact": 0.0274896,
+    "lanczos_eigenvalues": [-15.9399],
+    "elapsed_time_lanczos": 0.00391576
+  },
+  "D_399": {
+    "exact_eigenvalues": [-15.8531],
+    "elapsed_time_exact": 0.0302734,
+    "lanczos_eigenvalues": [-15.8531],
+    "elapsed_time_lanczos": 0.00292656
+  },
+  "D_400": {
+    "exact_eigenvalues": [-16.1051],
+    "elapsed_time_exact": 0.0254014,
+    "lanczos_eigenvalues": [-16.1051],
+    "elapsed_time_lanczos": 0.00270504
+  },
+  "D_401": {
+    "exact_eigenvalues": [-15.8783],
+    "elapsed_time_exact": 0.0305695,
+    "lanczos_eigenvalues": [-15.8783],
+    "elapsed_time_lanczos": 0.00413682
+  },
+  "D_402": {
+    "exact_eigenvalues": [-16.1332],
+    "elapsed_time_exact": 0.0289477,
+    "lanczos_eigenvalues": [-16.1332],
+    "elapsed_time_lanczos": 0.00307118
+  },
+  "D_403": {
+    "exact_eigenvalues": [-15.9943],
+    "elapsed_time_exact": 0.0314807,
+    "lanczos_eigenvalues": [-15.9943],
+    "elapsed_time_lanczos": 0.00337709
+  },
+  "D_404": {
+    "exact_eigenvalues": [-16.1171],
+    "elapsed_time_exact": 0.0260903,
+    "lanczos_eigenvalues": [-16.1171],
+    "elapsed_time_lanczos": 0.00452928
+  },
+  "D_405": {
+    "exact_eigenvalues": [-16.004],
+    "elapsed_time_exact": 0.0331833,
+    "lanczos_eigenvalues": [-16.004],
+    "elapsed_time_lanczos": 0.00353755
+  },
+  "D_406": {
+    "exact_eigenvalues": [-16.4656],
+    "elapsed_time_exact": 0.0289143,
+    "lanczos_eigenvalues": [-16.4656],
+    "elapsed_time_lanczos": 0.00174295
+  },
+  "D_407": {
+    "exact_eigenvalues": [-16.2902],
+    "elapsed_time_exact": 0.0325822,
+    "lanczos_eigenvalues": [-16.2902],
+    "elapsed_time_lanczos": 0.0017605
+  },
+  "D_408": {
+    "exact_eigenvalues": [-16.3162],
+    "elapsed_time_exact": 0.0271218,
+    "lanczos_eigenvalues": [-16.3162],
+    "elapsed_time_lanczos": 0.00168204
+  },
+  "D_409": {
+    "exact_eigenvalues": [-16.1969],
+    "elapsed_time_exact": 0.0325674,
+    "lanczos_eigenvalues": [-16.1969],
+    "elapsed_time_lanczos": 0.00309412
+  },
+  "D_410": {
+    "exact_eigenvalues": [-16.4409],
+    "elapsed_time_exact": 0.0308598,
+    "lanczos_eigenvalues": [-16.4409],
+    "elapsed_time_lanczos": 0.00224006
+  },
+  "D_411": {
+    "exact_eigenvalues": [-16.4649],
+    "elapsed_time_exact": 0.0336439,
+    "lanczos_eigenvalues": [-16.4649],
+    "elapsed_time_lanczos": 0.00230841
+  },
+  "D_412": {
+    "exact_eigenvalues": [-16.3427],
+    "elapsed_time_exact": 0.0278473,
+    "lanczos_eigenvalues": [-16.3427],
+    "elapsed_time_lanczos": 0.00284156
+  },
+  "D_413": {
+    "exact_eigenvalues": [-16.2825],
+    "elapsed_time_exact": 0.0337002,
+    "lanczos_eigenvalues": [-16.2825],
+    "elapsed_time_lanczos": 0.00215906
+  },
+  "D_414": {
+    "exact_eigenvalues": [-16.5997],
+    "elapsed_time_exact": 0.0315536,
+    "lanczos_eigenvalues": [-16.5997],
+    "elapsed_time_lanczos": 0.00255338
+  },
+  "D_415": {
+    "exact_eigenvalues": [-16.2689],
+    "elapsed_time_exact": 0.0345107,
+    "lanczos_eigenvalues": [-16.2689],
+    "elapsed_time_lanczos": 0.00331356
+  },
+  "D_416": {
+    "exact_eigenvalues": [-16.668],
+    "elapsed_time_exact": 0.0287306,
+    "lanczos_eigenvalues": [-16.668],
+    "elapsed_time_lanczos": 0.00217001
+  },
+  "D_417": {
+    "exact_eigenvalues": [-16.6954],
+    "elapsed_time_exact": 0.0350403,
+    "lanczos_eigenvalues": [-16.6954],
+    "elapsed_time_lanczos": 0.00202293
+  },
+  "D_418": {
+    "exact_eigenvalues": [-16.8165],
+    "elapsed_time_exact": 0.0328897,
+    "lanczos_eigenvalues": [-16.8165],
+    "elapsed_time_lanczos": 0.00193619
+  },
+  "D_419": {
+    "exact_eigenvalues": [-16.5467],
+    "elapsed_time_exact": 0.0352662,
+    "lanczos_eigenvalues": [-16.5467],
+    "elapsed_time_lanczos": 0.00203381
+  },
+  "D_420": {
+    "exact_eigenvalues": [-16.4164],
+    "elapsed_time_exact": 0.0299583,
+    "lanczos_eigenvalues": [-16.4164],
+    "elapsed_time_lanczos": 0.00209949
+  },
+  "D_421": {
+    "exact_eigenvalues": [-16.9001],
+    "elapsed_time_exact": 0.0358888,
+    "lanczos_eigenvalues": [-16.9001],
+    "elapsed_time_lanczos": 0.00176061
+  },
+  "D_422": {
+    "exact_eigenvalues": [-16.4771],
+    "elapsed_time_exact": 0.0337762,
+    "lanczos_eigenvalues": [-16.4771],
+    "elapsed_time_lanczos": 0.00332607
+  },
+  "D_423": {
+    "exact_eigenvalues": [-16.6464],
+    "elapsed_time_exact": 0.0365054,
+    "lanczos_eigenvalues": [-16.6464],
+    "elapsed_time_lanczos": 0.00311738
+  },
+  "D_424": {
+    "exact_eigenvalues": [-16.9583],
+    "elapsed_time_exact": 0.0302957,
+    "lanczos_eigenvalues": [-16.9583],
+    "elapsed_time_lanczos": 0.0017224
+  },
+  "D_425": {
+    "exact_eigenvalues": [-16.6231],
+    "elapsed_time_exact": 0.037205,
+    "lanczos_eigenvalues": [-16.6231],
+    "elapsed_time_lanczos": 0.00292739
+  },
+  "D_426": {
+    "exact_eigenvalues": [-16.7964],
+    "elapsed_time_exact": 0.0345449,
+    "lanczos_eigenvalues": [-16.7964],
+    "elapsed_time_lanczos": 0.00192596
+  },
+  "D_427": {
+    "exact_eigenvalues": [-16.1864],
+    "elapsed_time_exact": 0.0374676,
+    "lanczos_eigenvalues": [-16.1864],
+    "elapsed_time_lanczos": 0.00581804
+  },
+  "D_428": {
+    "exact_eigenvalues": [-16.4483],
+    "elapsed_time_exact": 0.0312067,
+    "lanczos_eigenvalues": [-16.4483],
+    "elapsed_time_lanczos": 0.00337571
+  },
+  "D_429": {
+    "exact_eigenvalues": [-17.3308],
+    "elapsed_time_exact": 0.0377493,
+    "lanczos_eigenvalues": [-17.3308],
+    "elapsed_time_lanczos": 0.00184815
+  },
+  "D_430": {
+    "exact_eigenvalues": [-16.8654],
+    "elapsed_time_exact": 0.0358146,
+    "lanczos_eigenvalues": [-16.8654],
+    "elapsed_time_lanczos": 0.00209531
+  },
+  "D_431": {
+    "exact_eigenvalues": [-16.8225],
+    "elapsed_time_exact": 0.03886,
+    "lanczos_eigenvalues": [-16.8225],
+    "elapsed_time_lanczos": 0.00206483
+  },
+  "D_432": {
+    "exact_eigenvalues": [-16.7959],
+    "elapsed_time_exact": 0.0323316,
+    "lanczos_eigenvalues": [-16.7959],
+    "elapsed_time_lanczos": 0.00236338
+  },
+  "D_433": {
+    "exact_eigenvalues": [-17.0339],
+    "elapsed_time_exact": 0.0388921,
+    "lanczos_eigenvalues": [-17.0339],
+    "elapsed_time_lanczos": 0.00215849
+  },
+  "D_434": {
+    "exact_eigenvalues": [-16.8434],
+    "elapsed_time_exact": 0.036572,
+    "lanczos_eigenvalues": [-16.8434],
+    "elapsed_time_lanczos": 0.00176556
+  },
+  "D_435": {
+    "exact_eigenvalues": [-16.6425],
+    "elapsed_time_exact": 0.0403464,
+    "lanczos_eigenvalues": [-16.6425],
+    "elapsed_time_lanczos": 0.00366064
+  },
+  "D_436": {
+    "exact_eigenvalues": [-16.7273],
+    "elapsed_time_exact": 0.0329054,
+    "lanczos_eigenvalues": [-16.7273],
+    "elapsed_time_lanczos": 0.00375864
+  },
+  "D_437": {
+    "exact_eigenvalues": [-16.667],
+    "elapsed_time_exact": 0.0394596,
+    "lanczos_eigenvalues": [-16.667],
+    "elapsed_time_lanczos": 0.00297244
+  },
+  "D_438": {
+    "exact_eigenvalues": [-17.1504],
+    "elapsed_time_exact": 0.0372324,
+    "lanczos_eigenvalues": [-17.1504],
+    "elapsed_time_lanczos": 0.00255921
+  },
+  "D_439": {
+    "exact_eigenvalues": [-16.9923],
+    "elapsed_time_exact": 0.0406086,
+    "lanczos_eigenvalues": [-16.9923],
+    "elapsed_time_lanczos": 0.00197202
+  },
+  "D_440": {
+    "exact_eigenvalues": [-16.7185],
+    "elapsed_time_exact": 0.0339219,
+    "lanczos_eigenvalues": [-16.7185],
+    "elapsed_time_lanczos": 0.00290218
+  },
+  "D_441": {
+    "exact_eigenvalues": [-17.0049],
+    "elapsed_time_exact": 0.0409958,
+    "lanczos_eigenvalues": [-17.0049],
+    "elapsed_time_lanczos": 0.00205279
+  },
+  "D_442": {
+    "exact_eigenvalues": [-17.0526],
+    "elapsed_time_exact": 0.0385934,
+    "lanczos_eigenvalues": [-17.0526],
+    "elapsed_time_lanczos": 0.00194253
+  },
+  "D_443": {
+    "exact_eigenvalues": [-17.3873],
+    "elapsed_time_exact": 0.0417406,
+    "lanczos_eigenvalues": [-17.3873],
+    "elapsed_time_lanczos": 0.00165513
+  },
+  "D_444": {
+    "exact_eigenvalues": [-16.9598],
+    "elapsed_time_exact": 0.0349742,
+    "lanczos_eigenvalues": [-16.9598],
+    "elapsed_time_lanczos": 0.00266877
+  },
+  "D_445": {
+    "exact_eigenvalues": [-16.6397],
+    "elapsed_time_exact": 0.0419794,
+    "lanczos_eigenvalues": [-16.6397],
+    "elapsed_time_lanczos": 0.0039748
+  },
+  "D_446": {
+    "exact_eigenvalues": [-17.2253],
+    "elapsed_time_exact": 0.0390345,
+    "lanczos_eigenvalues": [-17.2253],
+    "elapsed_time_lanczos": 0.00310866
+  },
+  "D_447": {
+    "exact_eigenvalues": [-17.4647],
+    "elapsed_time_exact": 0.0436735,
+    "lanczos_eigenvalues": [-17.4647],
+    "elapsed_time_lanczos": 0.00226837
+  },
+  "D_448": {
+    "exact_eigenvalues": [-17.0962],
+    "elapsed_time_exact": 0.0366178,
+    "lanczos_eigenvalues": [-17.0962],
+    "elapsed_time_lanczos": 0.00214007
+  },
+  "D_449": {
+    "exact_eigenvalues": [-17.1094],
+    "elapsed_time_exact": 0.0450321,
+    "lanczos_eigenvalues": [-17.1094],
+    "elapsed_time_lanczos": 0.00334706
+  },
+  "D_450": {
+    "exact_eigenvalues": [-16.9769],
+    "elapsed_time_exact": 0.0429175,
+    "lanczos_eigenvalues": [-16.9769],
+    "elapsed_time_lanczos": 0.00283231
+  },
+  "D_451": {
+    "exact_eigenvalues": [-17.2242],
+    "elapsed_time_exact": 0.0457447,
+    "lanczos_eigenvalues": [-17.2242],
+    "elapsed_time_lanczos": 0.00445469
+  },
+  "D_452": {
+    "exact_eigenvalues": [-17.4364],
+    "elapsed_time_exact": 0.038723,
+    "lanczos_eigenvalues": [-17.4364],
+    "elapsed_time_lanczos": 0.00215855
+  },
+  "D_453": {
+    "exact_eigenvalues": [-17.0752],
+    "elapsed_time_exact": 0.0452372,
+    "lanczos_eigenvalues": [-17.0752],
+    "elapsed_time_lanczos": 0.00239163
+  },
+  "D_454": {
+    "exact_eigenvalues": [-17.2445],
+    "elapsed_time_exact": 0.0420928,
+    "lanczos_eigenvalues": [-17.2445],
+    "elapsed_time_lanczos": 0.00248184
+  },
+  "D_455": {
+    "exact_eigenvalues": [-17.2687],
+    "elapsed_time_exact": 0.0454911,
+    "lanczos_eigenvalues": [-17.2687],
+    "elapsed_time_lanczos": 0.00228437
+  },
+  "D_456": {
+    "exact_eigenvalues": [-17.1343],
+    "elapsed_time_exact": 0.0408938,
+    "lanczos_eigenvalues": [-17.1343],
+    "elapsed_time_lanczos": 0.002757
+  },
+  "D_457": {
+    "exact_eigenvalues": [-17.4065],
+    "elapsed_time_exact": 0.0469999,
+    "lanczos_eigenvalues": [-17.4065],
+    "elapsed_time_lanczos": 0.00252919
+  },
+  "D_458": {
+    "exact_eigenvalues": [-17.5082],
+    "elapsed_time_exact": 0.0469683,
+    "lanczos_eigenvalues": [-17.5082],
+    "elapsed_time_lanczos": 0.00291673
+  },
+  "D_459": {
+    "exact_eigenvalues": [-17.0451],
+    "elapsed_time_exact": 0.0471835,
+    "lanczos_eigenvalues": [-17.0451],
+    "elapsed_time_lanczos": 0.00398234
+  },
+  "D_460": {
+    "exact_eigenvalues": [-17.3713],
+    "elapsed_time_exact": 0.0392514,
+    "lanczos_eigenvalues": [-17.3713],
+    "elapsed_time_lanczos": 0.00421741
+  },
+  "D_461": {
+    "exact_eigenvalues": [-17.3063],
+    "elapsed_time_exact": 0.0473472,
+    "lanczos_eigenvalues": [-17.3063],
+    "elapsed_time_lanczos": 0.00263901
+  },
+  "D_462": {
+    "exact_eigenvalues": [-17.3762],
+    "elapsed_time_exact": 0.0443393,
+    "lanczos_eigenvalues": [-17.3762],
+    "elapsed_time_lanczos": 0.00252661
+  },
+  "D_463": {
+    "exact_eigenvalues": [-17.0151],
+    "elapsed_time_exact": 0.0485809,
+    "lanczos_eigenvalues": [-17.0151],
+    "elapsed_time_lanczos": 0.00275795
+  },
+  "D_464": {
+    "exact_eigenvalues": [-17.3127],
+    "elapsed_time_exact": 0.0421028,
+    "lanczos_eigenvalues": [-17.3127],
+    "elapsed_time_lanczos": 0.00371259
+  },
+  "D_465": {
+    "exact_eigenvalues": [-17.4384],
+    "elapsed_time_exact": 0.0491525,
+    "lanczos_eigenvalues": [-17.4384],
+    "elapsed_time_lanczos": 0.00232099
+  },
+  "D_466": {
+    "exact_eigenvalues": [-17.7583],
+    "elapsed_time_exact": 0.0447287,
+    "lanczos_eigenvalues": [-17.7583],
+    "elapsed_time_lanczos": 0.00165885
+  },
+  "D_467": {
+    "exact_eigenvalues": [-17.2798],
+    "elapsed_time_exact": 0.0477812,
+    "lanczos_eigenvalues": [-17.2798],
+    "elapsed_time_lanczos": 0.00566599
+  },
+  "D_468": {
+    "exact_eigenvalues": [-17.5227],
+    "elapsed_time_exact": 0.0413186,
+    "lanczos_eigenvalues": [-17.5227],
+    "elapsed_time_lanczos": 0.00233123
+  },
+  "D_469": {
+    "exact_eigenvalues": [-17.4055],
+    "elapsed_time_exact": 0.0500354,
+    "lanczos_eigenvalues": [-17.4055],
+    "elapsed_time_lanczos": 0.00407177
+  },
+  "D_470": {
+    "exact_eigenvalues": [-17.6581],
+    "elapsed_time_exact": 0.0469158,
+    "lanczos_eigenvalues": [-17.6581],
+    "elapsed_time_lanczos": 0.00315591
+  },
+  "D_471": {
+    "exact_eigenvalues": [-17.5425],
+    "elapsed_time_exact": 0.0501774,
+    "lanczos_eigenvalues": [-17.5425],
+    "elapsed_time_lanczos": 0.00380697
+  },
+  "D_472": {
+    "exact_eigenvalues": [-17.3153],
+    "elapsed_time_exact": 0.0422205,
+    "lanczos_eigenvalues": [-17.3153],
+    "elapsed_time_lanczos": 0.00348871
+  },
+  "D_473": {
+    "exact_eigenvalues": [-17.9606],
+    "elapsed_time_exact": 0.0510983,
+    "lanczos_eigenvalues": [-17.9606],
+    "elapsed_time_lanczos": 0.00225248
+  },
+  "D_474": {
+    "exact_eigenvalues": [-17.7916],
+    "elapsed_time_exact": 0.0487135,
+    "lanczos_eigenvalues": [-17.7916],
+    "elapsed_time_lanczos": 0.00454827
+  },
+  "D_475": {
+    "exact_eigenvalues": [-17.7018],
+    "elapsed_time_exact": 0.0532742,
+    "lanczos_eigenvalues": [-17.7018],
+    "elapsed_time_lanczos": 0.00294788
+  },
+  "D_476": {
+    "exact_eigenvalues": [-17.5322],
+    "elapsed_time_exact": 0.0440915,
+    "lanczos_eigenvalues": [-17.5322],
+    "elapsed_time_lanczos": 0.00364684
+  },
+  "D_477": {
+    "exact_eigenvalues": [-17.6819],
+    "elapsed_time_exact": 0.055098,
+    "lanczos_eigenvalues": [-17.6819],
+    "elapsed_time_lanczos": 0.00298418
+  },
+  "D_478": {
+    "exact_eigenvalues": [-17.6995],
+    "elapsed_time_exact": 0.0505981,
+    "lanczos_eigenvalues": [-17.6995],
+    "elapsed_time_lanczos": 0.00257049
+  },
+  "D_479": {
+    "exact_eigenvalues": [-17.6329],
+    "elapsed_time_exact": 0.0577676,
+    "lanczos_eigenvalues": [-17.6329],
+    "elapsed_time_lanczos": 0.00336087
+  },
+  "D_480": {
+    "exact_eigenvalues": [-17.6381],
+    "elapsed_time_exact": 0.0463701,
+    "lanczos_eigenvalues": [-17.6381],
+    "elapsed_time_lanczos": 0.00221803
+  },
+  "D_481": {
+    "exact_eigenvalues": [-17.551],
+    "elapsed_time_exact": 0.0546805,
+    "lanczos_eigenvalues": [-17.551],
+    "elapsed_time_lanczos": 0.00280206
+  },
+  "D_482": {
+    "exact_eigenvalues": [-17.4875],
+    "elapsed_time_exact": 0.0524952,
+    "lanczos_eigenvalues": [-17.4875],
+    "elapsed_time_lanczos": 0.00269978
+  },
+  "D_483": {
+    "exact_eigenvalues": [-18.066],
+    "elapsed_time_exact": 0.0549756,
+    "lanczos_eigenvalues": [-18.066],
+    "elapsed_time_lanczos": 0.00205036
+  },
+  "D_484": {
+    "exact_eigenvalues": [-17.7049],
+    "elapsed_time_exact": 0.0474132,
+    "lanczos_eigenvalues": [-17.7049],
+    "elapsed_time_lanczos": 0.00341499
+  },
+  "D_485": {
+    "exact_eigenvalues": [-18.2515],
+    "elapsed_time_exact": 0.0564958,
+    "lanczos_eigenvalues": [-18.2515],
+    "elapsed_time_lanczos": 0.00168653
+  },
+  "D_486": {
+    "exact_eigenvalues": [-17.7581],
+    "elapsed_time_exact": 0.0531838,
+    "lanczos_eigenvalues": [-17.7581],
+    "elapsed_time_lanczos": 0.00374286
+  },
+  "D_487": {
+    "exact_eigenvalues": [-17.5354],
+    "elapsed_time_exact": 0.0566928,
+    "lanczos_eigenvalues": [-17.5354],
+    "elapsed_time_lanczos": 0.00314312
+  },
+  "D_488": {
+    "exact_eigenvalues": [-17.8003],
+    "elapsed_time_exact": 0.0459357,
+    "lanczos_eigenvalues": [-17.8003],
+    "elapsed_time_lanczos": 0.00463976
+  },
+  "D_489": {
+    "exact_eigenvalues": [-17.9232],
+    "elapsed_time_exact": 0.0554502,
+    "lanczos_eigenvalues": [-17.9232],
+    "elapsed_time_lanczos": 0.00197148
+  },
+  "D_490": {
+    "exact_eigenvalues": [-17.8446],
+    "elapsed_time_exact": 0.055505,
+    "lanczos_eigenvalues": [-17.8446],
+    "elapsed_time_lanczos": 0.00416126
+  },
+  "D_491": {
+    "exact_eigenvalues": [-17.62],
+    "elapsed_time_exact": 0.0639032,
+    "lanczos_eigenvalues": [-17.62],
+    "elapsed_time_lanczos": 0.00497642
+  },
+  "D_492": {
+    "exact_eigenvalues": [-17.6865],
+    "elapsed_time_exact": 0.0484464,
+    "lanczos_eigenvalues": [-17.6865],
+    "elapsed_time_lanczos": 0.00476374
+  },
+  "D_493": {
+    "exact_eigenvalues": [-17.8542],
+    "elapsed_time_exact": 0.0625112,
+    "lanczos_eigenvalues": [-17.8542],
+    "elapsed_time_lanczos": 0.00311534
+  },
+  "D_494": {
+    "exact_eigenvalues": [-18.3224],
+    "elapsed_time_exact": 0.0588962,
+    "lanczos_eigenvalues": [-18.3224],
+    "elapsed_time_lanczos": 0.00276072
+  },
+  "D_495": {
+    "exact_eigenvalues": [-18.212],
+    "elapsed_time_exact": 0.0617317,
+    "lanczos_eigenvalues": [-18.212],
+    "elapsed_time_lanczos": 0.00249975
+  },
+  "D_496": {
+    "exact_eigenvalues": [-18.1115],
+    "elapsed_time_exact": 0.0500486,
+    "lanczos_eigenvalues": [-18.1115],
+    "elapsed_time_lanczos": 0.00278416
+  },
+  "D_497": {
+    "exact_eigenvalues": [-18.2372],
+    "elapsed_time_exact": 0.064045,
+    "lanczos_eigenvalues": [-18.2372],
+    "elapsed_time_lanczos": 0.00294986
+  },
+  "D_498": {
+    "exact_eigenvalues": [-18.3274],
+    "elapsed_time_exact": 0.0605733,
+    "lanczos_eigenvalues": [-18.3274],
+    "elapsed_time_lanczos": 0.00221122
+  },
+  "D_499": {
+    "exact_eigenvalues": [-18.3078],
+    "elapsed_time_exact": 0.0634376,
+    "lanczos_eigenvalues": [-18.3078],
+    "elapsed_time_lanczos": 0.00238065
+  },
+  "D_500": {
+    "exact_eigenvalues": [-17.9517],
+    "elapsed_time_exact": 0.053586,
+    "lanczos_eigenvalues": [-17.9517],
+    "elapsed_time_lanczos": 0.00186914
+  },
+  "D_501": {
+    "exact_eigenvalues": [-18.2565],
+    "elapsed_time_exact": 0.0639781,
+    "lanczos_eigenvalues": [-18.2565],
+    "elapsed_time_lanczos": 0.00308591
+  },
+  "D_502": {
+    "exact_eigenvalues": [-17.9861],
+    "elapsed_time_exact": 0.0638834,
+    "lanczos_eigenvalues": [-17.9861],
+    "elapsed_time_lanczos": 0.00508319
+  },
+  "D_503": {
+    "exact_eigenvalues": [-18.2838],
+    "elapsed_time_exact": 0.0634761,
+    "lanczos_eigenvalues": [-18.2838],
+    "elapsed_time_lanczos": 0.00369111
+  },
+  "D_504": {
+    "exact_eigenvalues": [-18.0761],
+    "elapsed_time_exact": 0.0529996,
+    "lanczos_eigenvalues": [-18.0761],
+    "elapsed_time_lanczos": 0.00614441
+  },
+  "D_505": {
+    "exact_eigenvalues": [-18.0498],
+    "elapsed_time_exact": 0.0660224,
+    "lanczos_eigenvalues": [-18.0498],
+    "elapsed_time_lanczos": 0.00324838
+  },
+  "D_506": {
+    "exact_eigenvalues": [-18.2341],
+    "elapsed_time_exact": 0.067348,
+    "lanczos_eigenvalues": [-18.2341],
+    "elapsed_time_lanczos": 0.00357036
+  },
+  "D_507": {
+    "exact_eigenvalues": [-18.0363],
+    "elapsed_time_exact": 0.0724234,
+    "lanczos_eigenvalues": [-18.0363],
+    "elapsed_time_lanczos": 0.0038872
+  },
+  "D_508": {
+    "exact_eigenvalues": [-18.3118],
+    "elapsed_time_exact": 0.0550477,
+    "lanczos_eigenvalues": [-18.3118],
+    "elapsed_time_lanczos": 0.00243711
+  },
+  "D_509": {
+    "exact_eigenvalues": [-18.2067],
+    "elapsed_time_exact": 0.0732868,
+    "lanczos_eigenvalues": [-18.2067],
+    "elapsed_time_lanczos": 0.00370848
+  },
+  "D_510": {
+    "exact_eigenvalues": [-18.4947],
+    "elapsed_time_exact": 0.064,
+    "lanczos_eigenvalues": [-18.4947],
+    "elapsed_time_lanczos": 0.00264119
+  },
+  "D_511": {
+    "exact_eigenvalues": [-18.5223],
+    "elapsed_time_exact": 0.0671384,
+    "lanczos_eigenvalues": [-18.5223],
+    "elapsed_time_lanczos": 0.00259556
+  },
+  "D_512": {
+    "exact_eigenvalues": [-18.2223],
+    "elapsed_time_exact": 0.0574273,
+    "lanczos_eigenvalues": [-18.2223],
+    "elapsed_time_lanczos": 0.00478943
+  },
+  "D_513": {
+    "exact_eigenvalues": [-18.2453],
+    "elapsed_time_exact": 0.0683063,
+    "lanczos_eigenvalues": [-18.2453],
+    "elapsed_time_lanczos": 0.00395631
+  },
+  "D_514": {
+    "exact_eigenvalues": [-18.6246],
+    "elapsed_time_exact": 0.0651755,
+    "lanczos_eigenvalues": [-18.6246],
+    "elapsed_time_lanczos": 0.00295386
+  },
+  "D_515": {
+    "exact_eigenvalues": [-17.9333],
+    "elapsed_time_exact": 0.0720738,
+    "lanczos_eigenvalues": [-17.9333],
+    "elapsed_time_lanczos": 0.00722161
+  },
+  "D_516": {
+    "exact_eigenvalues": [-18.2184],
+    "elapsed_time_exact": 0.0606118,
+    "lanczos_eigenvalues": [-18.2184],
+    "elapsed_time_lanczos": 0.00313271
+  },
+  "D_517": {
+    "exact_eigenvalues": [-18.4543],
+    "elapsed_time_exact": 0.079406,
+    "lanczos_eigenvalues": [-18.4543],
+    "elapsed_time_lanczos": 0.0054389
+  },
+  "D_518": {
+    "exact_eigenvalues": [-18.0811],
+    "elapsed_time_exact": 0.0741726,
+    "lanczos_eigenvalues": [-18.0811],
+    "elapsed_time_lanczos": 0.005958
+  },
+  "D_519": {
+    "exact_eigenvalues": [-18.2567],
+    "elapsed_time_exact": 0.0703913,
+    "lanczos_eigenvalues": [-18.2567],
+    "elapsed_time_lanczos": 0.00367327
+  },
+  "D_520": {
+    "exact_eigenvalues": [-18.552],
+    "elapsed_time_exact": 0.0594523,
+    "lanczos_eigenvalues": [-18.552],
+    "elapsed_time_lanczos": 0.00292597
+  },
+  "D_521": {
+    "exact_eigenvalues": [-18.6189],
+    "elapsed_time_exact": 0.0737503,
+    "lanczos_eigenvalues": [-18.6189],
+    "elapsed_time_lanczos": 0.00480259
+  },
+  "D_522": {
+    "exact_eigenvalues": [-18.8438],
+    "elapsed_time_exact": 0.0683915,
+    "lanczos_eigenvalues": [-18.8438],
+    "elapsed_time_lanczos": 0.00310609
+  },
+  "D_523": {
+    "exact_eigenvalues": [-18.278],
+    "elapsed_time_exact": 0.0720692,
+    "lanczos_eigenvalues": [-18.278],
+    "elapsed_time_lanczos": 0.00378606
+  },
+  "D_524": {
+    "exact_eigenvalues": [-18.7804],
+    "elapsed_time_exact": 0.0593024,
+    "lanczos_eigenvalues": [-18.7804],
+    "elapsed_time_lanczos": 0.00500511
+  },
+  "D_525": {
+    "exact_eigenvalues": [-18.6701],
+    "elapsed_time_exact": 0.0798443,
+    "lanczos_eigenvalues": [-18.6701],
+    "elapsed_time_lanczos": 0.00251115
+  },
+  "D_526": {
+    "exact_eigenvalues": [-18.9048],
+    "elapsed_time_exact": 0.0693413,
+    "lanczos_eigenvalues": [-18.9048],
+    "elapsed_time_lanczos": 0.00240757
+  },
+  "D_527": {
+    "exact_eigenvalues": [-18.5357],
+    "elapsed_time_exact": 0.0726808,
+    "lanczos_eigenvalues": [-18.5357],
+    "elapsed_time_lanczos": 0.00286618
+  },
+  "D_528": {
+    "exact_eigenvalues": [-18.3786],
+    "elapsed_time_exact": 0.0593442,
+    "lanczos_eigenvalues": [-18.3786],
+    "elapsed_time_lanczos": 0.00562463
+  },
+  "D_529": {
+    "exact_eigenvalues": [-18.409],
+    "elapsed_time_exact": 0.0734758,
+    "lanczos_eigenvalues": [-18.409],
+    "elapsed_time_lanczos": 0.00463538
+  },
+  "D_530": {
+    "exact_eigenvalues": [-18.7886],
+    "elapsed_time_exact": 0.0724683,
+    "lanczos_eigenvalues": [-18.7886],
+    "elapsed_time_lanczos": 0.00319493
+  },
+  "D_531": {
+    "exact_eigenvalues": [-18.505],
+    "elapsed_time_exact": 0.0767909,
+    "lanczos_eigenvalues": [-18.505],
+    "elapsed_time_lanczos": 0.00330663
+  },
+  "D_532": {
+    "exact_eigenvalues": [-18.4311],
+    "elapsed_time_exact": 0.061112,
+    "lanczos_eigenvalues": [-18.4311],
+    "elapsed_time_lanczos": 0.00528532
+  },
+  "D_533": {
+    "exact_eigenvalues": [-19.0495],
+    "elapsed_time_exact": 0.0811922,
+    "lanczos_eigenvalues": [-19.0495],
+    "elapsed_time_lanczos": 0.00245808
+  },
+  "D_534": {
+    "exact_eigenvalues": [-18.5254],
+    "elapsed_time_exact": 0.0712846,
+    "lanczos_eigenvalues": [-18.5254],
+    "elapsed_time_lanczos": 0.00448695
+  },
+  "D_535": {
+    "exact_eigenvalues": [-18.5722],
+    "elapsed_time_exact": 0.0740564,
+    "lanczos_eigenvalues": [-18.5722],
+    "elapsed_time_lanczos": 0.00414768
+  },
+  "D_536": {
+    "exact_eigenvalues": [-18.9755],
+    "elapsed_time_exact": 0.0608847,
+    "lanczos_eigenvalues": [-18.9755],
+    "elapsed_time_lanczos": 0.00314286
+  },
+  "D_537": {
+    "exact_eigenvalues": [-18.5973],
+    "elapsed_time_exact": 0.0754597,
+    "lanczos_eigenvalues": [-18.5973],
+    "elapsed_time_lanczos": 0.00543423
+  },
+  "D_538": {
+    "exact_eigenvalues": [-18.6103],
+    "elapsed_time_exact": 0.0744872,
+    "lanczos_eigenvalues": [-18.6103],
+    "elapsed_time_lanczos": 0.00414421
+  },
+  "D_539": {
+    "exact_eigenvalues": [-18.7962],
+    "elapsed_time_exact": 0.076485,
+    "lanczos_eigenvalues": [-18.7962],
+    "elapsed_time_lanczos": 0.00331378
+  },
+  "D_540": {
+    "exact_eigenvalues": [-19.11],
+    "elapsed_time_exact": 0.0637374,
+    "lanczos_eigenvalues": [-19.11],
+    "elapsed_time_lanczos": 0.00395961
+  },
+  "D_541": {
+    "exact_eigenvalues": [-18.8772],
+    "elapsed_time_exact": 0.0776213,
+    "lanczos_eigenvalues": [-18.8772],
+    "elapsed_time_lanczos": 0.00325335
+  },
+  "D_542": {
+    "exact_eigenvalues": [-18.9863],
+    "elapsed_time_exact": 0.0788042,
+    "lanczos_eigenvalues": [-18.9863],
+    "elapsed_time_lanczos": 0.00327876
+  },
+  "D_543": {
+    "exact_eigenvalues": [-18.6615],
+    "elapsed_time_exact": 0.0791052,
+    "lanczos_eigenvalues": [-18.6615],
+    "elapsed_time_lanczos": 0.00436193
+  },
+  "D_544": {
+    "exact_eigenvalues": [-18.6546],
+    "elapsed_time_exact": 0.0665342,
+    "lanczos_eigenvalues": [-18.6546],
+    "elapsed_time_lanczos": 0.00454986
+  },
+  "D_545": {
+    "exact_eigenvalues": [-19.0007],
+    "elapsed_time_exact": 0.0802519,
+    "lanczos_eigenvalues": [-19.0007],
+    "elapsed_time_lanczos": 0.00322334
+  },
+  "D_546": {
+    "exact_eigenvalues": [-18.7666],
+    "elapsed_time_exact": 0.0743015,
+    "lanczos_eigenvalues": [-18.7666],
+    "elapsed_time_lanczos": 0.00362256
+  },
+  "D_547": {
+    "exact_eigenvalues": [-18.8648],
+    "elapsed_time_exact": 0.079554,
+    "lanczos_eigenvalues": [-18.8648],
+    "elapsed_time_lanczos": 0.00357393
+  },
+  "D_548": {
+    "exact_eigenvalues": [-18.8882],
+    "elapsed_time_exact": 0.0697179,
+    "lanczos_eigenvalues": [-18.8882],
+    "elapsed_time_lanczos": 0.00436384
+  },
+  "D_549": {
+    "exact_eigenvalues": [-18.9098],
+    "elapsed_time_exact": 0.0816025,
+    "lanczos_eigenvalues": [-18.9098],
+    "elapsed_time_lanczos": 0.00311659
+  },
+  "D_550": {
+    "exact_eigenvalues": [-18.9042],
+    "elapsed_time_exact": 0.0776356,
+    "lanczos_eigenvalues": [-18.9042],
+    "elapsed_time_lanczos": 0.0058324
+  },
+  "D_551": {
+    "exact_eigenvalues": [-19.4546],
+    "elapsed_time_exact": 0.0804653,
+    "lanczos_eigenvalues": [-19.4546],
+    "elapsed_time_lanczos": 0.00251769
+  },
+  "D_552": {
+    "exact_eigenvalues": [-19.0238],
+    "elapsed_time_exact": 0.070697,
+    "lanczos_eigenvalues": [-19.0238],
+    "elapsed_time_lanczos": 0.00493388
+  },
+  "D_553": {
+    "exact_eigenvalues": [-18.847],
+    "elapsed_time_exact": 0.0815472,
+    "lanczos_eigenvalues": [-18.847],
+    "elapsed_time_lanczos": 0.003781
+  },
+  "D_554": {
+    "exact_eigenvalues": [-18.8882],
+    "elapsed_time_exact": 0.0773871,
+    "lanczos_eigenvalues": [-18.8882],
+    "elapsed_time_lanczos": 0.00334477
+  },
+  "D_555": {
+    "exact_eigenvalues": [-19.0786],
+    "elapsed_time_exact": 0.0835185,
+    "lanczos_eigenvalues": [-19.0786],
+    "elapsed_time_lanczos": 0.00344372
+  },
+  "D_556": {
+    "exact_eigenvalues": [-18.8978],
+    "elapsed_time_exact": 0.0676809,
+    "lanczos_eigenvalues": [-18.8978],
+    "elapsed_time_lanczos": 0.00424102
+  },
+  "D_557": {
+    "exact_eigenvalues": [-19.0029],
+    "elapsed_time_exact": 0.0841957,
+    "lanczos_eigenvalues": [-19.0029],
+    "elapsed_time_lanczos": 0.00348891
+  },
+  "D_558": {
+    "exact_eigenvalues": [-19.0061],
+    "elapsed_time_exact": 0.0803919,
+    "lanczos_eigenvalues": [-19.0061],
+    "elapsed_time_lanczos": 0.00378618
+  },
+  "D_559": {
+    "exact_eigenvalues": [-18.9484],
+    "elapsed_time_exact": 0.0920086,
+    "lanczos_eigenvalues": [-18.9484],
+    "elapsed_time_lanczos": 0.00364226
+  },
+  "D_560": {
+    "exact_eigenvalues": [-19.1096],
+    "elapsed_time_exact": 0.0695837,
+    "lanczos_eigenvalues": [-19.1096],
+    "elapsed_time_lanczos": 0.00495886
+  },
+  "D_561": {
+    "exact_eigenvalues": [-19.0791],
+    "elapsed_time_exact": 0.0871375,
+    "lanczos_eigenvalues": [-19.0791],
+    "elapsed_time_lanczos": 0.00518863
+  },
+  "D_562": {
+    "exact_eigenvalues": [-19.0374],
+    "elapsed_time_exact": 0.0848162,
+    "lanczos_eigenvalues": [-19.0374],
+    "elapsed_time_lanczos": 0.00475738
+  },
+  "D_563": {
+    "exact_eigenvalues": [-18.8572],
+    "elapsed_time_exact": 0.090779,
+    "lanczos_eigenvalues": [-18.8572],
+    "elapsed_time_lanczos": 0.00780491
+  },
+  "D_564": {
+    "exact_eigenvalues": [-19.3828],
+    "elapsed_time_exact": 0.0784474,
+    "lanczos_eigenvalues": [-19.3828],
+    "elapsed_time_lanczos": 0.00388618
+  },
+  "D_565": {
+    "exact_eigenvalues": [-18.8813],
+    "elapsed_time_exact": 0.0982346,
+    "lanczos_eigenvalues": [-18.8813],
+    "elapsed_time_lanczos": 0.0061613
+  },
+  "D_566": {
+    "exact_eigenvalues": [-19.1339],
+    "elapsed_time_exact": 0.0847648,
+    "lanczos_eigenvalues": [-19.1339],
+    "elapsed_time_lanczos": 0.00445438
+  },
+  "D_567": {
+    "exact_eigenvalues": [-19.3404],
+    "elapsed_time_exact": 0.0872576,
+    "lanczos_eigenvalues": [-19.3404],
+    "elapsed_time_lanczos": 0.00500266
+  },
+  "D_568": {
+    "exact_eigenvalues": [-19.7224],
+    "elapsed_time_exact": 0.0728381,
+    "lanczos_eigenvalues": [-19.7224],
+    "elapsed_time_lanczos": 0.00274878
+  },
+  "D_569": {
+    "exact_eigenvalues": [-19.2076],
+    "elapsed_time_exact": 0.0859685,
+    "lanczos_eigenvalues": [-19.2076],
+    "elapsed_time_lanczos": 0.00315606
+  },
+  "D_570": {
+    "exact_eigenvalues": [-19.2547],
+    "elapsed_time_exact": 0.0835213,
+    "lanczos_eigenvalues": [-19.2547],
+    "elapsed_time_lanczos": 0.00429376
+  },
+  "D_571": {
+    "exact_eigenvalues": [-19.3908],
+    "elapsed_time_exact": 0.0876322,
+    "lanczos_eigenvalues": [-19.3908],
+    "elapsed_time_lanczos": 0.00622251
+  },
+  "D_572": {
+    "exact_eigenvalues": [-19.2435],
+    "elapsed_time_exact": 0.0777482,
+    "lanczos_eigenvalues": [-19.2435],
+    "elapsed_time_lanczos": 0.00570948
+  },
+  "D_573": {
+    "exact_eigenvalues": [-19.0887],
+    "elapsed_time_exact": 0.0902614,
+    "lanczos_eigenvalues": [-19.0887],
+    "elapsed_time_lanczos": 0.00488235
+  },
+  "D_574": {
+    "exact_eigenvalues": [-19.7432],
+    "elapsed_time_exact": 0.0832486,
+    "lanczos_eigenvalues": [-19.7432],
+    "elapsed_time_lanczos": 0.00268568
+  },
+  "D_575": {
+    "exact_eigenvalues": [-19.6465],
+    "elapsed_time_exact": 0.0906358,
+    "lanczos_eigenvalues": [-19.6465],
+    "elapsed_time_lanczos": 0.00414299
+  },
+  "D_576": {
+    "exact_eigenvalues": [-19.1725],
+    "elapsed_time_exact": 0.073265,
+    "lanczos_eigenvalues": [-19.1725],
+    "elapsed_time_lanczos": 0.00868629
+  },
+  "D_577": {
+    "exact_eigenvalues": [-19.2261],
+    "elapsed_time_exact": 0.0911236,
+    "lanczos_eigenvalues": [-19.2261],
+    "elapsed_time_lanczos": 0.00509674
+  },
+  "D_578": {
+    "exact_eigenvalues": [-19.1757],
+    "elapsed_time_exact": 0.0851753,
+    "lanczos_eigenvalues": [-19.1757],
+    "elapsed_time_lanczos": 0.00446041
+  },
+  "D_579": {
+    "exact_eigenvalues": [-19.5119],
+    "elapsed_time_exact": 0.0921955,
+    "lanczos_eigenvalues": [-19.5119],
+    "elapsed_time_lanczos": 0.0057601
+  },
+  "D_580": {
+    "exact_eigenvalues": [-19.4887],
+    "elapsed_time_exact": 0.0755009,
+    "lanczos_eigenvalues": [-19.4887],
+    "elapsed_time_lanczos": 0.00369142
+  },
+  "D_581": {
+    "exact_eigenvalues": [-19.4377],
+    "elapsed_time_exact": 0.0928339,
+    "lanczos_eigenvalues": [-19.4377],
+    "elapsed_time_lanczos": 0.00528965
+  },
+  "D_582": {
+    "exact_eigenvalues": [-19.2636],
+    "elapsed_time_exact": 0.0882603,
+    "lanczos_eigenvalues": [-19.2636],
+    "elapsed_time_lanczos": 0.00454508
+  },
+  "D_583": {
+    "exact_eigenvalues": [-19.4659],
+    "elapsed_time_exact": 0.0958628,
+    "lanczos_eigenvalues": [-19.4659],
+    "elapsed_time_lanczos": 0.0047148
+  },
+  "D_584": {
+    "exact_eigenvalues": [-19.3414],
+    "elapsed_time_exact": 0.0792208,
+    "lanczos_eigenvalues": [-19.3414],
+    "elapsed_time_lanczos": 0.00507803
+  },
+  "D_585": {
+    "exact_eigenvalues": [-19.549],
+    "elapsed_time_exact": 0.0971703,
+    "lanczos_eigenvalues": [-19.549],
+    "elapsed_time_lanczos": 0.00330664
+  },
+  "D_586": {
+    "exact_eigenvalues": [-19.5195],
+    "elapsed_time_exact": 0.0903637,
+    "lanczos_eigenvalues": [-19.5195],
+    "elapsed_time_lanczos": 0.0037781
+  },
+  "D_587": {
+    "exact_eigenvalues": [-19.7509],
+    "elapsed_time_exact": 0.100762,
+    "lanczos_eigenvalues": [-19.7509],
+    "elapsed_time_lanczos": 0.00345755
+  },
+  "D_588": {
+    "exact_eigenvalues": [-19.6592],
+    "elapsed_time_exact": 0.0815026,
+    "lanczos_eigenvalues": [-19.6592],
+    "elapsed_time_lanczos": 0.00445654
+  },
+  "D_589": {
+    "exact_eigenvalues": [-19.7008],
+    "elapsed_time_exact": 0.100601,
+    "lanczos_eigenvalues": [-19.7008],
+    "elapsed_time_lanczos": 0.00503252
+  },
+  "D_590": {
+    "exact_eigenvalues": [-19.7134],
+    "elapsed_time_exact": 0.0915029,
+    "lanczos_eigenvalues": [-19.7134],
+    "elapsed_time_lanczos": 0.00441783
+  },
+  "D_591": {
+    "exact_eigenvalues": [-19.637],
+    "elapsed_time_exact": 0.101965,
+    "lanczos_eigenvalues": [-19.637],
+    "elapsed_time_lanczos": 0.00437104
+  },
+  "D_592": {
+    "exact_eigenvalues": [-19.6964],
+    "elapsed_time_exact": 0.0828154,
+    "lanczos_eigenvalues": [-19.6964],
+    "elapsed_time_lanczos": 0.00423643
+  },
+  "D_593": {
+    "exact_eigenvalues": [-19.5238],
+    "elapsed_time_exact": 0.101407,
+    "lanczos_eigenvalues": [-19.5238],
+    "elapsed_time_lanczos": 0.00692134
+  },
+  "D_594": {
+    "exact_eigenvalues": [-19.6335],
+    "elapsed_time_exact": 0.0935161,
+    "lanczos_eigenvalues": [-19.6335],
+    "elapsed_time_lanczos": 0.0039307
+  },
+  "D_595": {
+    "exact_eigenvalues": [-19.7174],
+    "elapsed_time_exact": 0.105517,
+    "lanczos_eigenvalues": [-19.7174],
+    "elapsed_time_lanczos": 0.00568872
+  },
+  "D_596": {
+    "exact_eigenvalues": [-19.5958],
+    "elapsed_time_exact": 0.0856332,
+    "lanczos_eigenvalues": [-19.5958],
+    "elapsed_time_lanczos": 0.00471541
+  },
+  "D_597": {
+    "exact_eigenvalues": [-19.5076],
+    "elapsed_time_exact": 0.099379,
+    "lanczos_eigenvalues": [-19.5076],
+    "elapsed_time_lanczos": 0.00695154
+  },
+  "D_598": {
+    "exact_eigenvalues": [-19.9768],
+    "elapsed_time_exact": 0.0949713,
+    "lanczos_eigenvalues": [-19.9768],
+    "elapsed_time_lanczos": 0.0054543
+  },
+  "D_599": {
+    "exact_eigenvalues": [-19.5543],
+    "elapsed_time_exact": 0.103554,
+    "lanczos_eigenvalues": [-19.5543],
+    "elapsed_time_lanczos": 0.00578284
+  },
+  "D_600": {
+    "exact_eigenvalues": [-19.9983],
+    "elapsed_time_exact": 0.083791,
+    "lanczos_eigenvalues": [-19.9983],
+    "elapsed_time_lanczos": 0.00511918
+  },
+  "D_601": {
+    "exact_eigenvalues": [-19.9169],
+    "elapsed_time_exact": 0.103483,
+    "lanczos_eigenvalues": [-19.9169],
+    "elapsed_time_lanczos": 0.00409241
+  },
+  "D_602": {
+    "exact_eigenvalues": [-19.9157],
+    "elapsed_time_exact": 0.0955129,
+    "lanczos_eigenvalues": [-19.9157],
+    "elapsed_time_lanczos": 0.00343914
+  },
+  "D_603": {
+    "exact_eigenvalues": [-19.5128],
+    "elapsed_time_exact": 0.107117,
+    "lanczos_eigenvalues": [-19.5128],
+    "elapsed_time_lanczos": 0.00735167
+  },
+  "D_604": {
+    "exact_eigenvalues": [-19.8569],
+    "elapsed_time_exact": 0.0908958,
+    "lanczos_eigenvalues": [-19.8569],
+    "elapsed_time_lanczos": 0.0041807
+  },
+  "D_605": {
+    "exact_eigenvalues": [-19.9244],
+    "elapsed_time_exact": 0.110379,
+    "lanczos_eigenvalues": [-19.9244],
+    "elapsed_time_lanczos": 0.00458826
+  },
+  "D_606": {
+    "exact_eigenvalues": [-19.9349],
+    "elapsed_time_exact": 0.0968135,
+    "lanczos_eigenvalues": [-19.9349],
+    "elapsed_time_lanczos": 0.00408411
+  },
+  "D_607": {
+    "exact_eigenvalues": [-19.9271],
+    "elapsed_time_exact": 0.107077,
+    "lanczos_eigenvalues": [-19.9271],
+    "elapsed_time_lanczos": 0.00427151
+  },
+  "D_608": {
+    "exact_eigenvalues": [-19.7798],
+    "elapsed_time_exact": 0.0896583,
+    "lanczos_eigenvalues": [-19.7798],
+    "elapsed_time_lanczos": 0.00714231
+  },
+  "D_609": {
+    "exact_eigenvalues": [-19.7803],
+    "elapsed_time_exact": 0.110483,
+    "lanczos_eigenvalues": [-19.7803],
+    "elapsed_time_lanczos": 0.00447303
+  },
+  "D_610": {
+    "exact_eigenvalues": [-20.2774],
+    "elapsed_time_exact": 0.100976,
+    "lanczos_eigenvalues": [-20.2774],
+    "elapsed_time_lanczos": 0.00352235
+  },
+  "D_611": {
+    "exact_eigenvalues": [-19.9367],
+    "elapsed_time_exact": 0.108737,
+    "lanczos_eigenvalues": [-19.9367],
+    "elapsed_time_lanczos": 0.00375494
+  },
+  "D_612": {
+    "exact_eigenvalues": [-19.8635],
+    "elapsed_time_exact": 0.0874653,
+    "lanczos_eigenvalues": [-19.8635],
+    "elapsed_time_lanczos": 0.00743301
+  },
+  "D_613": {
+    "exact_eigenvalues": [-19.9637],
+    "elapsed_time_exact": 0.107275,
+    "lanczos_eigenvalues": [-19.9637],
+    "elapsed_time_lanczos": 0.00586489
+  },
+  "D_614": {
+    "exact_eigenvalues": [-20.0302],
+    "elapsed_time_exact": 0.10407,
+    "lanczos_eigenvalues": [-20.0302],
+    "elapsed_time_lanczos": 0.00333324
+  },
+  "D_615": {
+    "exact_eigenvalues": [-20.1205],
+    "elapsed_time_exact": 0.109345,
+    "lanczos_eigenvalues": [-20.1205],
+    "elapsed_time_lanczos": 0.00351518
+  },
+  "D_616": {
+    "exact_eigenvalues": [-20.1053],
+    "elapsed_time_exact": 0.0899245,
+    "lanczos_eigenvalues": [-20.1053],
+    "elapsed_time_lanczos": 0.00451521
+  },
+  "D_617": {
+    "exact_eigenvalues": [-19.9671],
+    "elapsed_time_exact": 0.109751,
+    "lanczos_eigenvalues": [-19.9671],
+    "elapsed_time_lanczos": 0.0078529
+  },
+  "D_618": {
+    "exact_eigenvalues": [-20.2013],
+    "elapsed_time_exact": 0.10304,
+    "lanczos_eigenvalues": [-20.2013],
+    "elapsed_time_lanczos": 0.00369073
+  },
+  "D_619": {
+    "exact_eigenvalues": [-20.0003],
+    "elapsed_time_exact": 0.112519,
+    "lanczos_eigenvalues": [-20.0003],
+    "elapsed_time_lanczos": 0.00363456
+  },
+  "D_620": {
+    "exact_eigenvalues": [-20.0488],
+    "elapsed_time_exact": 0.0921918,
+    "lanczos_eigenvalues": [-20.0488],
+    "elapsed_time_lanczos": 0.00488382
+  },
+  "D_621": {
+    "exact_eigenvalues": [-20.2549],
+    "elapsed_time_exact": 0.112997,
+    "lanczos_eigenvalues": [-20.2549],
+    "elapsed_time_lanczos": 0.00405582
+  },
+  "D_622": {
+    "exact_eigenvalues": [-20.0256],
+    "elapsed_time_exact": 0.105469,
+    "lanczos_eigenvalues": [-20.0256],
+    "elapsed_time_lanczos": 0.00593541
+  },
+  "D_623": {
+    "exact_eigenvalues": [-20.2606],
+    "elapsed_time_exact": 0.11494,
+    "lanczos_eigenvalues": [-20.2606],
+    "elapsed_time_lanczos": 0.00763957
+  },
+  "D_624": {
+    "exact_eigenvalues": [-19.9503],
+    "elapsed_time_exact": 0.0936718,
+    "lanczos_eigenvalues": [-19.9503],
+    "elapsed_time_lanczos": 0.00509537
+  },
+  "D_625": {
+    "exact_eigenvalues": [-19.9453],
+    "elapsed_time_exact": 0.113889,
+    "lanczos_eigenvalues": [-19.9453],
+    "elapsed_time_lanczos": 0.00522816
+  },
+  "D_626": {
+    "exact_eigenvalues": [-20.1728],
+    "elapsed_time_exact": 0.106115,
+    "lanczos_eigenvalues": [-20.1728],
+    "elapsed_time_lanczos": 0.00543416
+  },
+  "D_627": {
+    "exact_eigenvalues": [-20.4126],
+    "elapsed_time_exact": 0.11433,
+    "lanczos_eigenvalues": [-20.4126],
+    "elapsed_time_lanczos": 0.00382386
+  },
+  "D_628": {
+    "exact_eigenvalues": [-20.2161],
+    "elapsed_time_exact": 0.0978272,
+    "lanczos_eigenvalues": [-20.2161],
+    "elapsed_time_lanczos": 0.00657667
+  },
+  "D_629": {
+    "exact_eigenvalues": [-20.2603],
+    "elapsed_time_exact": 0.118542,
+    "lanczos_eigenvalues": [-20.2603],
+    "elapsed_time_lanczos": 0.00483513
+  },
+  "D_630": {
+    "exact_eigenvalues": [-20.4525],
+    "elapsed_time_exact": 0.109886,
+    "lanczos_eigenvalues": [-20.4525],
+    "elapsed_time_lanczos": 0.00482313
+  },
+  "D_631": {
+    "exact_eigenvalues": [-20.2462],
+    "elapsed_time_exact": 0.117769,
+    "lanczos_eigenvalues": [-20.2462],
+    "elapsed_time_lanczos": 0.0031728
+  },
+  "D_632": {
+    "exact_eigenvalues": [-20.3055],
+    "elapsed_time_exact": 0.0960734,
+    "lanczos_eigenvalues": [-20.3055],
+    "elapsed_time_lanczos": 0.00485103
+  },
+  "D_633": {
+    "exact_eigenvalues": [-20.5357],
+    "elapsed_time_exact": 0.120102,
+    "lanczos_eigenvalues": [-20.5357],
+    "elapsed_time_lanczos": 0.00463004
+  },
+  "D_634": {
+    "exact_eigenvalues": [-20.4185],
+    "elapsed_time_exact": 0.113704,
+    "lanczos_eigenvalues": [-20.4185],
+    "elapsed_time_lanczos": 0.00550871
+  },
+  "D_635": {
+    "exact_eigenvalues": [-20.5651],
+    "elapsed_time_exact": 0.121777,
+    "lanczos_eigenvalues": [-20.5651],
+    "elapsed_time_lanczos": 0.00362655
+  },
+  "D_636": {
+    "exact_eigenvalues": [-20.3675],
+    "elapsed_time_exact": 0.0980923,
+    "lanczos_eigenvalues": [-20.3675],
+    "elapsed_time_lanczos": 0.00542228
+  },
+  "D_637": {
+    "exact_eigenvalues": [-20.6093],
+    "elapsed_time_exact": 0.122393,
+    "lanczos_eigenvalues": [-20.6093],
+    "elapsed_time_lanczos": 0.00491092
+  },
+  "D_638": {
+    "exact_eigenvalues": [-20.0791],
+    "elapsed_time_exact": 0.120781,
+    "lanczos_eigenvalues": [-20.0791],
+    "elapsed_time_lanczos": 0.00734358
+  },
+  "D_639": {
+    "exact_eigenvalues": [-20.2875],
+    "elapsed_time_exact": 0.127547,
+    "lanczos_eigenvalues": [-20.2875],
+    "elapsed_time_lanczos": 0.00500675
+  },
+  "D_640": {
+    "exact_eigenvalues": [-20.4732],
+    "elapsed_time_exact": 0.101751,
+    "lanczos_eigenvalues": [-20.4732],
+    "elapsed_time_lanczos": 0.00575588
+  },
+  "D_641": {
+    "exact_eigenvalues": [-20.2891],
+    "elapsed_time_exact": 0.123913,
+    "lanczos_eigenvalues": [-20.2891],
+    "elapsed_time_lanczos": 0.00677856
+  },
+  "D_642": {
+    "exact_eigenvalues": [-20.3393],
+    "elapsed_time_exact": 0.11531,
+    "lanczos_eigenvalues": [-20.3393],
+    "elapsed_time_lanczos": 0.00523599
+  },
+  "D_643": {
+    "exact_eigenvalues": [-20.7235],
+    "elapsed_time_exact": 0.124652,
+    "lanczos_eigenvalues": [-20.7235],
+    "elapsed_time_lanczos": 0.00492046
+  },
+  "D_644": {
+    "exact_eigenvalues": [-20.2907],
+    "elapsed_time_exact": 0.1155,
+    "lanczos_eigenvalues": [-20.2907],
+    "elapsed_time_lanczos": 0.0119086
+  },
+  "D_645": {
+    "exact_eigenvalues": [-20.6047],
+    "elapsed_time_exact": 0.131218,
+    "lanczos_eigenvalues": [-20.6047],
+    "elapsed_time_lanczos": 0.00466081
+  },
+  "D_646": {
+    "exact_eigenvalues": [-20.8187],
+    "elapsed_time_exact": 0.116783,
+    "lanczos_eigenvalues": [-20.8187],
+    "elapsed_time_lanczos": 0.00373943
+  },
+  "D_647": {
+    "exact_eigenvalues": [-20.4509],
+    "elapsed_time_exact": 0.128606,
+    "lanczos_eigenvalues": [-20.4509],
+    "elapsed_time_lanczos": 0.00774949
+  },
+  "D_648": {
+    "exact_eigenvalues": [-20.5439],
+    "elapsed_time_exact": 0.101075,
+    "lanczos_eigenvalues": [-20.5439],
+    "elapsed_time_lanczos": 0.00629059
+  },
+  "D_649": {
+    "exact_eigenvalues": [-20.6773],
+    "elapsed_time_exact": 0.126497,
+    "lanczos_eigenvalues": [-20.6773],
+    "elapsed_time_lanczos": 0.00263918
+  },
+  "D_650": {
+    "exact_eigenvalues": [-20.6295],
+    "elapsed_time_exact": 0.120452,
+    "lanczos_eigenvalues": [-20.6295],
+    "elapsed_time_lanczos": 0.00612368
+  },
+  "D_651": {
+    "exact_eigenvalues": [-20.6937],
+    "elapsed_time_exact": 0.129341,
+    "lanczos_eigenvalues": [-20.6937],
+    "elapsed_time_lanczos": 0.00404814
+  },
+  "D_652": {
+    "exact_eigenvalues": [-20.5748],
+    "elapsed_time_exact": 0.104816,
+    "lanczos_eigenvalues": [-20.5748],
+    "elapsed_time_lanczos": 0.00759273
+  },
+  "D_653": {
+    "exact_eigenvalues": [-20.2889],
+    "elapsed_time_exact": 0.130146,
+    "lanczos_eigenvalues": [-20.2889],
+    "elapsed_time_lanczos": 0.00957562
+  },
+  "D_654": {
+    "exact_eigenvalues": [-20.8064],
+    "elapsed_time_exact": 0.121665,
+    "lanczos_eigenvalues": [-20.8064],
+    "elapsed_time_lanczos": 0.00497619
+  },
+  "D_655": {
+    "exact_eigenvalues": [-20.5755],
+    "elapsed_time_exact": 0.130574,
+    "lanczos_eigenvalues": [-20.5755],
+    "elapsed_time_lanczos": 0.00598214
+  },
+  "D_656": {
+    "exact_eigenvalues": [-20.5105],
+    "elapsed_time_exact": 0.106798,
+    "lanczos_eigenvalues": [-20.5105],
+    "elapsed_time_lanczos": 0.00605993
+  },
+  "D_657": {
+    "exact_eigenvalues": [-20.3674],
+    "elapsed_time_exact": 0.133324,
+    "lanczos_eigenvalues": [-20.3674],
+    "elapsed_time_lanczos": 0.00828742
+  },
+  "D_658": {
+    "exact_eigenvalues": [-20.7898],
+    "elapsed_time_exact": 0.123532,
+    "lanczos_eigenvalues": [-20.7898],
+    "elapsed_time_lanczos": 0.00568962
+  },
+  "D_659": {
+    "exact_eigenvalues": [-20.5257],
+    "elapsed_time_exact": 0.134626,
+    "lanczos_eigenvalues": [-20.5257],
+    "elapsed_time_lanczos": 0.00782516
+  },
+  "D_660": {
+    "exact_eigenvalues": [-20.6087],
+    "elapsed_time_exact": 0.108245,
+    "lanczos_eigenvalues": [-20.6087],
+    "elapsed_time_lanczos": 0.00490253
+  },
+  "D_661": {
+    "exact_eigenvalues": [-20.7508],
+    "elapsed_time_exact": 0.132937,
+    "lanczos_eigenvalues": [-20.7508],
+    "elapsed_time_lanczos": 0.00499319
+  },
+  "D_662": {
+    "exact_eigenvalues": [-21.1224],
+    "elapsed_time_exact": 0.126734,
+    "lanczos_eigenvalues": [-21.1224],
+    "elapsed_time_lanczos": 0.004206
+  },
+  "D_663": {
+    "exact_eigenvalues": [-20.8021],
+    "elapsed_time_exact": 0.137683,
+    "lanczos_eigenvalues": [-20.8021],
+    "elapsed_time_lanczos": 0.00596294
+  },
+  "D_664": {
+    "exact_eigenvalues": [-20.9274],
+    "elapsed_time_exact": 0.108635,
+    "lanczos_eigenvalues": [-20.9274],
+    "elapsed_time_lanczos": 0.00527269
+  },
+  "D_665": {
+    "exact_eigenvalues": [-20.9254],
+    "elapsed_time_exact": 0.136017,
+    "lanczos_eigenvalues": [-20.9254],
+    "elapsed_time_lanczos": 0.00445164
+  },
+  "D_666": {
+    "exact_eigenvalues": [-20.7745],
+    "elapsed_time_exact": 0.130509,
+    "lanczos_eigenvalues": [-20.7745],
+    "elapsed_time_lanczos": 0.00962829
+  },
+  "D_667": {
+    "exact_eigenvalues": [-20.8506],
+    "elapsed_time_exact": 0.144295,
+    "lanczos_eigenvalues": [-20.8506],
+    "elapsed_time_lanczos": 0.0062812
+  },
+  "D_668": {
+    "exact_eigenvalues": [-21.1753],
+    "elapsed_time_exact": 0.117403,
+    "lanczos_eigenvalues": [-21.1753],
+    "elapsed_time_lanczos": 0.00422589
+  },
+  "D_669": {
+    "exact_eigenvalues": [-20.9382],
+    "elapsed_time_exact": 0.141051,
+    "lanczos_eigenvalues": [-20.9382],
+    "elapsed_time_lanczos": 0.00561512
+  },
+  "D_670": {
+    "exact_eigenvalues": [-21.1646],
+    "elapsed_time_exact": 0.131332,
+    "lanczos_eigenvalues": [-21.1646],
+    "elapsed_time_lanczos": 0.0052195
+  },
+  "D_671": {
+    "exact_eigenvalues": [-20.7453],
+    "elapsed_time_exact": 0.141289,
+    "lanczos_eigenvalues": [-20.7453],
+    "elapsed_time_lanczos": 0.00398809
+  },
+  "D_672": {
+    "exact_eigenvalues": [-21.0652],
+    "elapsed_time_exact": 0.115105,
+    "lanczos_eigenvalues": [-21.0652],
+    "elapsed_time_lanczos": 0.00456269
+  },
+  "D_673": {
+    "exact_eigenvalues": [-21.0466],
+    "elapsed_time_exact": 0.139965,
+    "lanczos_eigenvalues": [-21.0466],
+    "elapsed_time_lanczos": 0.0042107
+  },
+  "D_674": {
+    "exact_eigenvalues": [-21.1546],
+    "elapsed_time_exact": 0.133586,
+    "lanczos_eigenvalues": [-21.1546],
+    "elapsed_time_lanczos": 0.00431736
+  },
+  "D_675": {
+    "exact_eigenvalues": [-21.0819],
+    "elapsed_time_exact": 0.143385,
+    "lanczos_eigenvalues": [-21.0819],
+    "elapsed_time_lanczos": 0.00584772
+  },
+  "D_676": {
+    "exact_eigenvalues": [-20.9859],
+    "elapsed_time_exact": 0.116265,
+    "lanczos_eigenvalues": [-20.9859],
+    "elapsed_time_lanczos": 0.00468281
+  },
+  "D_677": {
+    "exact_eigenvalues": [-21.0791],
+    "elapsed_time_exact": 0.145944,
+    "lanczos_eigenvalues": [-21.079],
+    "elapsed_time_lanczos": 0.0051634
+  },
+  "D_678": {
+    "exact_eigenvalues": [-20.872],
+    "elapsed_time_exact": 0.136107,
+    "lanczos_eigenvalues": [-20.872],
+    "elapsed_time_lanczos": 0.00742334
+  },
+  "D_679": {
+    "exact_eigenvalues": [-20.7923],
+    "elapsed_time_exact": 0.145878,
+    "lanczos_eigenvalues": [-20.7923],
+    "elapsed_time_lanczos": 0.00720618
+  },
+  "D_680": {
+    "exact_eigenvalues": [-21.3181],
+    "elapsed_time_exact": 0.118886,
+    "lanczos_eigenvalues": [-21.3181],
+    "elapsed_time_lanczos": 0.00505273
+  },
+  "D_681": {
+    "exact_eigenvalues": [-20.7756],
+    "elapsed_time_exact": 0.147993,
+    "lanczos_eigenvalues": [-20.7756],
+    "elapsed_time_lanczos": 0.00933561
+  },
+  "D_682": {
+    "exact_eigenvalues": [-20.9976],
+    "elapsed_time_exact": 0.135705,
+    "lanczos_eigenvalues": [-20.9976],
+    "elapsed_time_lanczos": 0.00534976
+  },
+  "D_683": {
+    "exact_eigenvalues": [-21.1151],
+    "elapsed_time_exact": 0.147865,
+    "lanczos_eigenvalues": [-21.1151],
+    "elapsed_time_lanczos": 0.00451445
+  },
+  "D_684": {
+    "exact_eigenvalues": [-21.0146],
+    "elapsed_time_exact": 0.121235,
+    "lanczos_eigenvalues": [-21.0146],
+    "elapsed_time_lanczos": 0.00548092
+  },
+  "D_685": {
+    "exact_eigenvalues": [-20.9995],
+    "elapsed_time_exact": 0.148832,
+    "lanczos_eigenvalues": [-20.9995],
+    "elapsed_time_lanczos": 0.00742791
+  },
+  "D_686": {
+    "exact_eigenvalues": [-21.4647],
+    "elapsed_time_exact": 0.141803,
+    "lanczos_eigenvalues": [-21.4647],
+    "elapsed_time_lanczos": 0.0042942
+  },
+  "D_687": {
+    "exact_eigenvalues": [-21.0656],
+    "elapsed_time_exact": 0.152786,
+    "lanczos_eigenvalues": [-21.0656],
+    "elapsed_time_lanczos": 0.00786405
+  },
+  "D_688": {
+    "exact_eigenvalues": [-21.2736],
+    "elapsed_time_exact": 0.123028,
+    "lanczos_eigenvalues": [-21.2736],
+    "elapsed_time_lanczos": 0.00472574
+  },
+  "D_689": {
+    "exact_eigenvalues": [-21.4312],
+    "elapsed_time_exact": 0.154766,
+    "lanczos_eigenvalues": [-21.4312],
+    "elapsed_time_lanczos": 0.00437248
+  },
+  "D_690": {
+    "exact_eigenvalues": [-21.2435],
+    "elapsed_time_exact": 0.141527,
+    "lanczos_eigenvalues": [-21.2435],
+    "elapsed_time_lanczos": 0.00589886
+  },
+  "D_691": {
+    "exact_eigenvalues": [-21.1798],
+    "elapsed_time_exact": 0.16353,
+    "lanczos_eigenvalues": [-21.1798],
+    "elapsed_time_lanczos": 0.00556983
+  },
+  "D_692": {
+    "exact_eigenvalues": [-21.4287],
+    "elapsed_time_exact": 0.124215,
+    "lanczos_eigenvalues": [-21.4287],
+    "elapsed_time_lanczos": 0.00492996
+  },
+  "D_693": {
+    "exact_eigenvalues": [-21.393],
+    "elapsed_time_exact": 0.154751,
+    "lanczos_eigenvalues": [-21.393],
+    "elapsed_time_lanczos": 0.00724539
+  },
+  "D_694": {
+    "exact_eigenvalues": [-21.3787],
+    "elapsed_time_exact": 0.149561,
+    "lanczos_eigenvalues": [-21.3787],
+    "elapsed_time_lanczos": 0.00869353
+  },
+  "D_695": {
+    "exact_eigenvalues": [-21.7346],
+    "elapsed_time_exact": 0.160245,
+    "lanczos_eigenvalues": [-21.7346],
+    "elapsed_time_lanczos": 0.00486886
+  },
+  "D_696": {
+    "exact_eigenvalues": [-21.0955],
+    "elapsed_time_exact": 0.128035,
+    "lanczos_eigenvalues": [-21.0955],
+    "elapsed_time_lanczos": 0.00992234
+  },
+  "D_697": {
+    "exact_eigenvalues": [-21.3409],
+    "elapsed_time_exact": 0.155781,
+    "lanczos_eigenvalues": [-21.3409],
+    "elapsed_time_lanczos": 0.00607149
+  },
+  "D_698": {
+    "exact_eigenvalues": [-21.3249],
+    "elapsed_time_exact": 0.148885,
+    "lanczos_eigenvalues": [-21.3249],
+    "elapsed_time_lanczos": 0.00718165
+  },
+  "D_699": {
+    "exact_eigenvalues": [-21.4602],
+    "elapsed_time_exact": 0.159416,
+    "lanczos_eigenvalues": [-21.4602],
+    "elapsed_time_lanczos": 0.00778169
+  },
+  "D_700": {
+    "exact_eigenvalues": [-21.8452],
+    "elapsed_time_exact": 0.128586,
+    "lanczos_eigenvalues": [-21.8452],
+    "elapsed_time_lanczos": 0.00384205
+  },
+  "D_701": {
+    "exact_eigenvalues": [-21.7622],
+    "elapsed_time_exact": 0.158613,
+    "lanczos_eigenvalues": [-21.7622],
+    "elapsed_time_lanczos": 0.00414884
+  },
+  "D_702": {
+    "exact_eigenvalues": [-21.5442],
+    "elapsed_time_exact": 0.149818,
+    "lanczos_eigenvalues": [-21.5442],
+    "elapsed_time_lanczos": 0.00827638
+  },
+  "D_703": {
+    "exact_eigenvalues": [-21.053],
+    "elapsed_time_exact": 0.163637,
+    "lanczos_eigenvalues": [-21.053],
+    "elapsed_time_lanczos": 0.00816709
+  },
+  "D_704": {
+    "exact_eigenvalues": [-21.5168],
+    "elapsed_time_exact": 0.13331,
+    "lanczos_eigenvalues": [-21.5168],
+    "elapsed_time_lanczos": 0.00697137
+  },
+  "D_705": {
+    "exact_eigenvalues": [-21.3025],
+    "elapsed_time_exact": 0.162478,
+    "lanczos_eigenvalues": [-21.3025],
+    "elapsed_time_lanczos": 0.00576688
+  },
+  "D_706": {
+    "exact_eigenvalues": [-21.31],
+    "elapsed_time_exact": 0.153249,
+    "lanczos_eigenvalues": [-21.31],
+    "elapsed_time_lanczos": 0.00540168
+  },
+  "D_707": {
+    "exact_eigenvalues": [-21.637],
+    "elapsed_time_exact": 0.165836,
+    "lanczos_eigenvalues": [-21.637],
+    "elapsed_time_lanczos": 0.00538815
+  },
+  "D_708": {
+    "exact_eigenvalues": [-21.6846],
+    "elapsed_time_exact": 0.134758,
+    "lanczos_eigenvalues": [-21.6846],
+    "elapsed_time_lanczos": 0.00561998
+  },
+  "D_709": {
+    "exact_eigenvalues": [-21.7089],
+    "elapsed_time_exact": 0.16576,
+    "lanczos_eigenvalues": [-21.7089],
+    "elapsed_time_lanczos": 0.00544655
+  },
+  "D_710": {
+    "exact_eigenvalues": [-21.6598],
+    "elapsed_time_exact": 0.157797,
+    "lanczos_eigenvalues": [-21.6598],
+    "elapsed_time_lanczos": 0.00444784
+  },
+  "D_711": {
+    "exact_eigenvalues": [-21.4822],
+    "elapsed_time_exact": 0.167931,
+    "lanczos_eigenvalues": [-21.4822],
+    "elapsed_time_lanczos": 0.00729077
+  },
+  "D_712": {
+    "exact_eigenvalues": [-21.9223],
+    "elapsed_time_exact": 0.134622,
+    "lanczos_eigenvalues": [-21.9223],
+    "elapsed_time_lanczos": 0.00610313
+  },
+  "D_713": {
+    "exact_eigenvalues": [-21.5222],
+    "elapsed_time_exact": 0.165726,
+    "lanczos_eigenvalues": [-21.5222],
+    "elapsed_time_lanczos": 0.00934038
+  },
+  "D_714": {
+    "exact_eigenvalues": [-21.6408],
+    "elapsed_time_exact": 0.15868,
+    "lanczos_eigenvalues": [-21.6408],
+    "elapsed_time_lanczos": 0.00552111
+  },
+  "D_715": {
+    "exact_eigenvalues": [-22.062],
+    "elapsed_time_exact": 0.167695,
+    "lanczos_eigenvalues": [-22.062],
+    "elapsed_time_lanczos": 0.00471355
+  },
+  "D_716": {
+    "exact_eigenvalues": [-21.7049],
+    "elapsed_time_exact": 0.139786,
+    "lanczos_eigenvalues": [-21.7049],
+    "elapsed_time_lanczos": 0.00721081
+  },
+  "D_717": {
+    "exact_eigenvalues": [-22.1292],
+    "elapsed_time_exact": 0.174061,
+    "lanczos_eigenvalues": [-22.1292],
+    "elapsed_time_lanczos": 0.00584617
+  },
+  "D_718": {
+    "exact_eigenvalues": [-21.9103],
+    "elapsed_time_exact": 0.172532,
+    "lanczos_eigenvalues": [-21.9103],
+    "elapsed_time_lanczos": 0.00716271
+  },
+  "D_719": {
+    "exact_eigenvalues": [-21.8294],
+    "elapsed_time_exact": 0.173855,
+    "lanczos_eigenvalues": [-21.8294],
+    "elapsed_time_lanczos": 0.00520951
+  },
+  "D_720": {
+    "exact_eigenvalues": [-21.5775],
+    "elapsed_time_exact": 0.139024,
+    "lanczos_eigenvalues": [-21.5775],
+    "elapsed_time_lanczos": 0.00944271
+  },
+  "D_721": {
+    "exact_eigenvalues": [-21.4676],
+    "elapsed_time_exact": 0.172944,
+    "lanczos_eigenvalues": [-21.4676],
+    "elapsed_time_lanczos": 0.00746108
+  },
+  "D_722": {
+    "exact_eigenvalues": [-21.9148],
+    "elapsed_time_exact": 0.164051,
+    "lanczos_eigenvalues": [-21.9148],
+    "elapsed_time_lanczos": 0.0049834
+  },
+  "D_723": {
+    "exact_eigenvalues": [-21.5763],
+    "elapsed_time_exact": 0.174372,
+    "lanczos_eigenvalues": [-21.5763],
+    "elapsed_time_lanczos": 0.00646451
+  },
+  "D_724": {
+    "exact_eigenvalues": [-21.8588],
+    "elapsed_time_exact": 0.141212,
+    "lanczos_eigenvalues": [-21.8588],
+    "elapsed_time_lanczos": 0.0058752
+  },
+  "D_725": {
+    "exact_eigenvalues": [-22.162],
+    "elapsed_time_exact": 0.176549,
+    "lanczos_eigenvalues": [-22.162],
+    "elapsed_time_lanczos": 0.00506261
+  },
+  "D_726": {
+    "exact_eigenvalues": [-21.5362],
+    "elapsed_time_exact": 0.168486,
+    "lanczos_eigenvalues": [-21.5362],
+    "elapsed_time_lanczos": 0.00756854
+  },
+  "D_727": {
+    "exact_eigenvalues": [-21.8106],
+    "elapsed_time_exact": 0.177981,
+    "lanczos_eigenvalues": [-21.8106],
+    "elapsed_time_lanczos": 0.00552417
+  },
+  "D_728": {
+    "exact_eigenvalues": [-21.812],
+    "elapsed_time_exact": 0.142819,
+    "lanczos_eigenvalues": [-21.812],
+    "elapsed_time_lanczos": 0.00854614
+  },
+  "D_729": {
+    "exact_eigenvalues": [-22.1143],
+    "elapsed_time_exact": 0.178854,
+    "lanczos_eigenvalues": [-22.1143],
+    "elapsed_time_lanczos": 0.00473425
+  },
+  "D_730": {
+    "exact_eigenvalues": [-21.6775],
+    "elapsed_time_exact": 0.169737,
+    "lanczos_eigenvalues": [-21.6775],
+    "elapsed_time_lanczos": 0.00472941
+  },
+  "D_731": {
+    "exact_eigenvalues": [-22.2037],
+    "elapsed_time_exact": 0.184598,
+    "lanczos_eigenvalues": [-22.2037],
+    "elapsed_time_lanczos": 0.00442539
+  },
+  "D_732": {
+    "exact_eigenvalues": [-22.063],
+    "elapsed_time_exact": 0.148002,
+    "lanczos_eigenvalues": [-22.063],
+    "elapsed_time_lanczos": 0.00490596
+  },
+  "D_733": {
+    "exact_eigenvalues": [-21.743],
+    "elapsed_time_exact": 0.181036,
+    "lanczos_eigenvalues": [-21.743],
+    "elapsed_time_lanczos": 0.0070496
+  },
+  "D_734": {
+    "exact_eigenvalues": [-21.9324],
+    "elapsed_time_exact": 0.172397,
+    "lanczos_eigenvalues": [-21.9324],
+    "elapsed_time_lanczos": 0.00578847
+  },
+  "D_735": {
+    "exact_eigenvalues": [-21.9133],
+    "elapsed_time_exact": 0.184773,
+    "lanczos_eigenvalues": [-21.9133],
+    "elapsed_time_lanczos": 0.0084104
+  },
+  "D_736": {
+    "exact_eigenvalues": [-21.9915],
+    "elapsed_time_exact": 0.151558,
+    "lanczos_eigenvalues": [-21.9915],
+    "elapsed_time_lanczos": 0.00706668
+  },
+  "D_737": {
+    "exact_eigenvalues": [-21.8556],
+    "elapsed_time_exact": 0.190282,
+    "lanczos_eigenvalues": [-21.8556],
+    "elapsed_time_lanczos": 0.00785746
+  },
+  "D_738": {
+    "exact_eigenvalues": [-22.033],
+    "elapsed_time_exact": 0.175809,
+    "lanczos_eigenvalues": [-22.033],
+    "elapsed_time_lanczos": 0.00583707
+  },
+  "D_739": {
+    "exact_eigenvalues": [-22.3504],
+    "elapsed_time_exact": 0.190704,
+    "lanczos_eigenvalues": [-22.3504],
+    "elapsed_time_lanczos": 0.00509083
+  },
+  "D_740": {
+    "exact_eigenvalues": [-22.2369],
+    "elapsed_time_exact": 0.165888,
+    "lanczos_eigenvalues": [-22.2369],
+    "elapsed_time_lanczos": 0.00580034
+  },
+  "D_741": {
+    "exact_eigenvalues": [-22.1282],
+    "elapsed_time_exact": 0.190644,
+    "lanczos_eigenvalues": [-22.1282],
+    "elapsed_time_lanczos": 0.00730668
+  },
+  "D_742": {
+    "exact_eigenvalues": [-22.0287],
+    "elapsed_time_exact": 0.177099,
+    "lanczos_eigenvalues": [-22.0287],
+    "elapsed_time_lanczos": 0.00649924
+  },
+  "D_743": {
+    "exact_eigenvalues": [-22.1042],
+    "elapsed_time_exact": 0.189178,
+    "lanczos_eigenvalues": [-22.1042],
+    "elapsed_time_lanczos": 0.00910868
+  },
+  "D_744": {
+    "exact_eigenvalues": [-21.843],
+    "elapsed_time_exact": 0.152801,
+    "lanczos_eigenvalues": [-21.843],
+    "elapsed_time_lanczos": 0.0078738
+  },
+  "D_745": {
+    "exact_eigenvalues": [-21.9512],
+    "elapsed_time_exact": 0.188624,
+    "lanczos_eigenvalues": [-21.9512],
+    "elapsed_time_lanczos": 0.00635986
+  },
+  "D_746": {
+    "exact_eigenvalues": [-21.8143],
+    "elapsed_time_exact": 0.18055,
+    "lanczos_eigenvalues": [-21.8143],
+    "elapsed_time_lanczos": 0.00880144
+  },
+  "D_747": {
+    "exact_eigenvalues": [-22.2932],
+    "elapsed_time_exact": 0.192904,
+    "lanczos_eigenvalues": [-22.2932],
+    "elapsed_time_lanczos": 0.00565205
+  },
+  "D_748": {
+    "exact_eigenvalues": [-22.2588],
+    "elapsed_time_exact": 0.157991,
+    "lanczos_eigenvalues": [-22.2588],
+    "elapsed_time_lanczos": 0.0070175
+  },
+  "D_749": {
+    "exact_eigenvalues": [-22.0582],
+    "elapsed_time_exact": 0.193995,
+    "lanczos_eigenvalues": [-22.0582],
+    "elapsed_time_lanczos": 0.00618752
+  },
+  "D_750": {
+    "exact_eigenvalues": [-22.3799],
+    "elapsed_time_exact": 0.181803,
+    "lanczos_eigenvalues": [-22.3799],
+    "elapsed_time_lanczos": 0.00719101
+  },
+  "D_751": {
+    "exact_eigenvalues": [-22.1984],
+    "elapsed_time_exact": 0.197382,
+    "lanczos_eigenvalues": [-22.1984],
+    "elapsed_time_lanczos": 0.00799577
+  },
+  "D_752": {
+    "exact_eigenvalues": [-22.1515],
+    "elapsed_time_exact": 0.158641,
+    "lanczos_eigenvalues": [-22.1515],
+    "elapsed_time_lanczos": 0.00612553
+  },
+  "D_753": {
+    "exact_eigenvalues": [-21.8524],
+    "elapsed_time_exact": 0.197826,
+    "lanczos_eigenvalues": [-21.8524],
+    "elapsed_time_lanczos": 0.0136554
+  },
+  "D_754": {
+    "exact_eigenvalues": [-22.4768],
+    "elapsed_time_exact": 0.183957,
+    "lanczos_eigenvalues": [-22.4768],
+    "elapsed_time_lanczos": 0.00556519
+  },
+  "D_755": {
+    "exact_eigenvalues": [-22.2191],
+    "elapsed_time_exact": 0.200662,
+    "lanczos_eigenvalues": [-22.2191],
+    "elapsed_time_lanczos": 0.0060892
+  },
+  "D_756": {
+    "exact_eigenvalues": [-22.2526],
+    "elapsed_time_exact": 0.161684,
+    "lanczos_eigenvalues": [-22.2526],
+    "elapsed_time_lanczos": 0.00599366
+  },
+  "D_757": {
+    "exact_eigenvalues": [-22.3948],
+    "elapsed_time_exact": 0.206042,
+    "lanczos_eigenvalues": [-22.3948],
+    "elapsed_time_lanczos": 0.0047207
+  },
+  "D_758": {
+    "exact_eigenvalues": [-22.7087],
+    "elapsed_time_exact": 0.198603,
+    "lanczos_eigenvalues": [-22.7087],
+    "elapsed_time_lanczos": 0.00512698
+  },
+  "D_759": {
+    "exact_eigenvalues": [-22.2069],
+    "elapsed_time_exact": 0.217113,
+    "lanczos_eigenvalues": [-22.2069],
+    "elapsed_time_lanczos": 0.00579293
+  },
+  "D_760": {
+    "exact_eigenvalues": [-22.2824],
+    "elapsed_time_exact": 0.182684,
+    "lanczos_eigenvalues": [-22.2824],
+    "elapsed_time_lanczos": 0.00614089
+  },
+  "D_761": {
+    "exact_eigenvalues": [-22.3716],
+    "elapsed_time_exact": 0.205161,
+    "lanczos_eigenvalues": [-22.3716],
+    "elapsed_time_lanczos": 0.00667565
+  },
+  "D_762": {
+    "exact_eigenvalues": [-22.2463],
+    "elapsed_time_exact": 0.192599,
+    "lanczos_eigenvalues": [-22.2463],
+    "elapsed_time_lanczos": 0.00748275
+  },
+  "D_763": {
+    "exact_eigenvalues": [-22.4399],
+    "elapsed_time_exact": 0.206311,
+    "lanczos_eigenvalues": [-22.4399],
+    "elapsed_time_lanczos": 0.00604673
+  },
+  "D_764": {
+    "exact_eigenvalues": [-22.2834],
+    "elapsed_time_exact": 0.166357,
+    "lanczos_eigenvalues": [-22.2834],
+    "elapsed_time_lanczos": 0.0117187
+  },
+  "D_765": {
+    "exact_eigenvalues": [-22.5738],
+    "elapsed_time_exact": 0.205271,
+    "lanczos_eigenvalues": [-22.5738],
+    "elapsed_time_lanczos": 0.00520253
+  },
+  "D_766": {
+    "exact_eigenvalues": [-22.4801],
+    "elapsed_time_exact": 0.196479,
+    "lanczos_eigenvalues": [-22.4801],
+    "elapsed_time_lanczos": 0.00600824
+  },
+  "D_767": {
+    "exact_eigenvalues": [-22.3357],
+    "elapsed_time_exact": 0.209714,
+    "lanczos_eigenvalues": [-22.3357],
+    "elapsed_time_lanczos": 0.00705985
+  },
+  "D_768": {
+    "exact_eigenvalues": [-22.5105],
+    "elapsed_time_exact": 0.173284,
+    "lanczos_eigenvalues": [-22.5105],
+    "elapsed_time_lanczos": 0.00645636
+  },
+  "D_769": {
+    "exact_eigenvalues": [-22.3511],
+    "elapsed_time_exact": 0.212904,
+    "lanczos_eigenvalues": [-22.3511],
+    "elapsed_time_lanczos": 0.0063622
+  },
+  "D_770": {
+    "exact_eigenvalues": [-22.5231],
+    "elapsed_time_exact": 0.198935,
+    "lanczos_eigenvalues": [-22.5231],
+    "elapsed_time_lanczos": 0.00690371
+  },
+  "D_771": {
+    "exact_eigenvalues": [-22.4596],
+    "elapsed_time_exact": 0.211234,
+    "lanczos_eigenvalues": [-22.4596],
+    "elapsed_time_lanczos": 0.00565005
+  },
+  "D_772": {
+    "exact_eigenvalues": [-22.4282],
+    "elapsed_time_exact": 0.191016,
+    "lanczos_eigenvalues": [-22.4282],
+    "elapsed_time_lanczos": 0.00636961
+  },
+  "D_773": {
+    "exact_eigenvalues": [-22.2679],
+    "elapsed_time_exact": 0.212948,
+    "lanczos_eigenvalues": [-22.2679],
+    "elapsed_time_lanczos": 0.00781209
+  },
+  "D_774": {
+    "exact_eigenvalues": [-22.4229],
+    "elapsed_time_exact": 0.199169,
+    "lanczos_eigenvalues": [-22.4229],
+    "elapsed_time_lanczos": 0.00856484
+  },
+  "D_775": {
+    "exact_eigenvalues": [-22.7946],
+    "elapsed_time_exact": 0.217509,
+    "lanczos_eigenvalues": [-22.7946],
+    "elapsed_time_lanczos": 0.00770016
+  },
+  "D_776": {
+    "exact_eigenvalues": [-22.642],
+    "elapsed_time_exact": 0.172546,
+    "lanczos_eigenvalues": [-22.642],
+    "elapsed_time_lanczos": 0.00636036
+  },
+  "D_777": {
+    "exact_eigenvalues": [-22.4361],
+    "elapsed_time_exact": 0.218316,
+    "lanczos_eigenvalues": [-22.4361],
+    "elapsed_time_lanczos": 0.00878081
+  },
+  "D_778": {
+    "exact_eigenvalues": [-22.648],
+    "elapsed_time_exact": 0.215091,
+    "lanczos_eigenvalues": [-22.648],
+    "elapsed_time_lanczos": 0.0062361
+  },
+  "D_779": {
+    "exact_eigenvalues": [-22.6689],
+    "elapsed_time_exact": 0.225598,
+    "lanczos_eigenvalues": [-22.6689],
+    "elapsed_time_lanczos": 0.00666866
+  },
+  "D_780": {
+    "exact_eigenvalues": [-22.5845],
+    "elapsed_time_exact": 0.179988,
+    "lanczos_eigenvalues": [-22.5845],
+    "elapsed_time_lanczos": 0.00685215
+  },
+  "D_781": {
+    "exact_eigenvalues": [-22.6292],
+    "elapsed_time_exact": 0.221886,
+    "lanczos_eigenvalues": [-22.6292],
+    "elapsed_time_lanczos": 0.00578388
+  },
+  "D_782": {
+    "exact_eigenvalues": [-22.4498],
+    "elapsed_time_exact": 0.20879,
+    "lanczos_eigenvalues": [-22.4498],
+    "elapsed_time_lanczos": 0.0109501
+  },
+  "D_783": {
+    "exact_eigenvalues": [-22.3401],
+    "elapsed_time_exact": 0.226472,
+    "lanczos_eigenvalues": [-22.3401],
+    "elapsed_time_lanczos": 0.0168512
+  },
+  "D_784": {
+    "exact_eigenvalues": [-23.0393],
+    "elapsed_time_exact": 0.178926,
+    "lanczos_eigenvalues": [-23.0393],
+    "elapsed_time_lanczos": 0.00666789
+  },
+  "D_785": {
+    "exact_eigenvalues": [-22.5826],
+    "elapsed_time_exact": 0.222253,
+    "lanczos_eigenvalues": [-22.5826],
+    "elapsed_time_lanczos": 0.00841237
+  },
+  "D_786": {
+    "exact_eigenvalues": [-22.964],
+    "elapsed_time_exact": 0.212415,
+    "lanczos_eigenvalues": [-22.964],
+    "elapsed_time_lanczos": 0.00534958
+  },
+  "D_787": {
+    "exact_eigenvalues": [-22.875],
+    "elapsed_time_exact": 0.22816,
+    "lanczos_eigenvalues": [-22.875],
+    "elapsed_time_lanczos": 0.00667214
+  },
+  "D_788": {
+    "exact_eigenvalues": [-22.8275],
+    "elapsed_time_exact": 0.18315,
+    "lanczos_eigenvalues": [-22.8275],
+    "elapsed_time_lanczos": 0.00856831
+  },
+  "D_789": {
+    "exact_eigenvalues": [-22.6278],
+    "elapsed_time_exact": 0.223529,
+    "lanczos_eigenvalues": [-22.6278],
+    "elapsed_time_lanczos": 0.00698388
+  },
+  "D_790": {
+    "exact_eigenvalues": [-22.8049],
+    "elapsed_time_exact": 0.211646,
+    "lanczos_eigenvalues": [-22.8049],
+    "elapsed_time_lanczos": 0.0120708
+  },
+  "D_791": {
+    "exact_eigenvalues": [-22.5799],
+    "elapsed_time_exact": 0.228102,
+    "lanczos_eigenvalues": [-22.5799],
+    "elapsed_time_lanczos": 0.00714141
+  },
+  "D_792": {
+    "exact_eigenvalues": [-22.6557],
+    "elapsed_time_exact": 0.185057,
+    "lanczos_eigenvalues": [-22.6557],
+    "elapsed_time_lanczos": 0.00812858
+  },
+  "D_793": {
+    "exact_eigenvalues": [-22.7995],
+    "elapsed_time_exact": 0.229195,
+    "lanczos_eigenvalues": [-22.7995],
+    "elapsed_time_lanczos": 0.0047339
+  },
+  "D_794": {
+    "exact_eigenvalues": [-22.7137],
+    "elapsed_time_exact": 0.215685,
+    "lanczos_eigenvalues": [-22.7137],
+    "elapsed_time_lanczos": 0.00733057
+  },
+  "D_795": {
+    "exact_eigenvalues": [-22.4606],
+    "elapsed_time_exact": 0.238227,
+    "lanczos_eigenvalues": [-22.4606],
+    "elapsed_time_lanczos": 0.0101522
+  },
+  "D_796": {
+    "exact_eigenvalues": [-23.0454],
+    "elapsed_time_exact": 0.203472,
+    "lanczos_eigenvalues": [-23.0454],
+    "elapsed_time_lanczos": 0.00663352
+  },
+  "D_797": {
+    "exact_eigenvalues": [-22.9869],
+    "elapsed_time_exact": 0.2311,
+    "lanczos_eigenvalues": [-22.9869],
+    "elapsed_time_lanczos": 0.0056165
+  },
+  "D_798": {
+    "exact_eigenvalues": [-23.1723],
+    "elapsed_time_exact": 0.217066,
+    "lanczos_eigenvalues": [-23.1723],
+    "elapsed_time_lanczos": 0.00533622
+  },
+  "D_799": {
+    "exact_eigenvalues": [-22.8651],
+    "elapsed_time_exact": 0.235945,
+    "lanczos_eigenvalues": [-22.8651],
+    "elapsed_time_lanczos": 0.00634428
+  },
+  "D_800": {
+    "exact_eigenvalues": [-23.1683],
+    "elapsed_time_exact": 0.187315,
+    "lanczos_eigenvalues": [-23.1683],
+    "elapsed_time_lanczos": 0.00847025
+  },
+  "D_801": {
+    "exact_eigenvalues": [-22.7088],
+    "elapsed_time_exact": 0.23925,
+    "lanczos_eigenvalues": [-22.7088],
+    "elapsed_time_lanczos": 0.00934544
+  },
+  "D_802": {
+    "exact_eigenvalues": [-23.3156],
+    "elapsed_time_exact": 0.223023,
+    "lanczos_eigenvalues": [-23.3156],
+    "elapsed_time_lanczos": 0.00580211
+  },
+  "D_803": {
+    "exact_eigenvalues": [-23.2129],
+    "elapsed_time_exact": 0.238201,
+    "lanczos_eigenvalues": [-23.2129],
+    "elapsed_time_lanczos": 0.00521404
+  },
+  "D_804": {
+    "exact_eigenvalues": [-23.132],
+    "elapsed_time_exact": 0.192626,
+    "lanczos_eigenvalues": [-23.132],
+    "elapsed_time_lanczos": 0.00644434
+  },
+  "D_805": {
+    "exact_eigenvalues": [-22.9423],
+    "elapsed_time_exact": 0.239752,
+    "lanczos_eigenvalues": [-22.9423],
+    "elapsed_time_lanczos": 0.00578663
+  },
+  "D_806": {
+    "exact_eigenvalues": [-23.1578],
+    "elapsed_time_exact": 0.228347,
+    "lanczos_eigenvalues": [-23.1578],
+    "elapsed_time_lanczos": 0.00778579
+  },
+  "D_807": {
+    "exact_eigenvalues": [-23.0565],
+    "elapsed_time_exact": 0.241199,
+    "lanczos_eigenvalues": [-23.0565],
+    "elapsed_time_lanczos": 0.00843511
+  },
+  "D_808": {
+    "exact_eigenvalues": [-23.1799],
+    "elapsed_time_exact": 0.193773,
+    "lanczos_eigenvalues": [-23.1799],
+    "elapsed_time_lanczos": 0.0066398
+  },
+  "D_809": {
+    "exact_eigenvalues": [-23.0966],
+    "elapsed_time_exact": 0.247693,
+    "lanczos_eigenvalues": [-23.0965],
+    "elapsed_time_lanczos": 0.00905307
+  },
+  "D_810": {
+    "exact_eigenvalues": [-22.8354],
+    "elapsed_time_exact": 0.233605,
+    "lanczos_eigenvalues": [-22.8354],
+    "elapsed_time_lanczos": 0.010902
+  },
+  "D_811": {
+    "exact_eigenvalues": [-23.0767],
+    "elapsed_time_exact": 0.248822,
+    "lanczos_eigenvalues": [-23.0767],
+    "elapsed_time_lanczos": 0.0106238
+  },
+  "D_812": {
+    "exact_eigenvalues": [-22.9138],
+    "elapsed_time_exact": 0.213904,
+    "lanczos_eigenvalues": [-22.9138],
+    "elapsed_time_lanczos": 0.0103409
+  },
+  "D_813": {
+    "exact_eigenvalues": [-23.0742],
+    "elapsed_time_exact": 0.24991,
+    "lanczos_eigenvalues": [-23.0742],
+    "elapsed_time_lanczos": 0.00616234
+  },
+  "D_814": {
+    "exact_eigenvalues": [-23.1202],
+    "elapsed_time_exact": 0.230655,
+    "lanczos_eigenvalues": [-23.1202],
+    "elapsed_time_lanczos": 0.00759918
+  },
+  "D_815": {
+    "exact_eigenvalues": [-22.9828],
+    "elapsed_time_exact": 0.250073,
+    "lanczos_eigenvalues": [-22.9828],
+    "elapsed_time_lanczos": 0.0111348
+  },
+  "D_816": {
+    "exact_eigenvalues": [-23.0491],
+    "elapsed_time_exact": 0.200722,
+    "lanczos_eigenvalues": [-23.0491],
+    "elapsed_time_lanczos": 0.0112513
+  },
+  "D_817": {
+    "exact_eigenvalues": [-23.0449],
+    "elapsed_time_exact": 0.249565,
+    "lanczos_eigenvalues": [-23.0449],
+    "elapsed_time_lanczos": 0.00674208
+  },
+  "D_818": {
+    "exact_eigenvalues": [-23.4428],
+    "elapsed_time_exact": 0.233985,
+    "lanczos_eigenvalues": [-23.4428],
+    "elapsed_time_lanczos": 0.00852214
+  },
+  "D_819": {
+    "exact_eigenvalues": [-22.945],
+    "elapsed_time_exact": 0.254974,
+    "lanczos_eigenvalues": [-22.945],
+    "elapsed_time_lanczos": 0.0126364
+  },
+  "D_820": {
+    "exact_eigenvalues": [-23.0932],
+    "elapsed_time_exact": 0.201182,
+    "lanczos_eigenvalues": [-23.0932],
+    "elapsed_time_lanczos": 0.00925627
+  },
+  "D_821": {
+    "exact_eigenvalues": [-23.2044],
+    "elapsed_time_exact": 0.257726,
+    "lanczos_eigenvalues": [-23.2044],
+    "elapsed_time_lanczos": 0.00726933
+  },
+  "D_822": {
+    "exact_eigenvalues": [-23.1735],
+    "elapsed_time_exact": 0.236431,
+    "lanczos_eigenvalues": [-23.1735],
+    "elapsed_time_lanczos": 0.0111217
+  },
+  "D_823": {
+    "exact_eigenvalues": [-23.2524],
+    "elapsed_time_exact": 0.254303,
+    "lanczos_eigenvalues": [-23.2524],
+    "elapsed_time_lanczos": 0.00670713
+  },
+  "D_824": {
+    "exact_eigenvalues": [-23.0469],
+    "elapsed_time_exact": 0.209081,
+    "lanczos_eigenvalues": [-23.0469],
+    "elapsed_time_lanczos": 0.011884
+  },
+  "D_825": {
+    "exact_eigenvalues": [-23.4375],
+    "elapsed_time_exact": 0.258143,
+    "lanczos_eigenvalues": [-23.4375],
+    "elapsed_time_lanczos": 0.00641435
+  },
+  "D_826": {
+    "exact_eigenvalues": [-23.3306],
+    "elapsed_time_exact": 0.2442,
+    "lanczos_eigenvalues": [-23.3306],
+    "elapsed_time_lanczos": 0.0107651
+  },
+  "D_827": {
+    "exact_eigenvalues": [-23.4142],
+    "elapsed_time_exact": 0.270866,
+    "lanczos_eigenvalues": [-23.4142],
+    "elapsed_time_lanczos": 0.00813473
+  },
+  "D_828": {
+    "exact_eigenvalues": [-23.1445],
+    "elapsed_time_exact": 0.217124,
+    "lanczos_eigenvalues": [-23.1445],
+    "elapsed_time_lanczos": 0.0130612
+  },
+  "D_829": {
+    "exact_eigenvalues": [-23.4326],
+    "elapsed_time_exact": 0.273528,
+    "lanczos_eigenvalues": [-23.4326],
+    "elapsed_time_lanczos": 0.0127072
+  },
+  "D_830": {
+    "exact_eigenvalues": [-23.4762],
+    "elapsed_time_exact": 0.251656,
+    "lanczos_eigenvalues": [-23.4762],
+    "elapsed_time_lanczos": 0.00788846
+  },
+  "D_831": {
+    "exact_eigenvalues": [-23.3928],
+    "elapsed_time_exact": 0.262885,
+    "lanczos_eigenvalues": [-23.3928],
+    "elapsed_time_lanczos": 0.00599995
+  },
+  "D_832": {
+    "exact_eigenvalues": [-23.3131],
+    "elapsed_time_exact": 0.214083,
+    "lanczos_eigenvalues": [-23.3131],
+    "elapsed_time_lanczos": 0.0100522
+  },
+  "D_833": {
+    "exact_eigenvalues": [-23.1491],
+    "elapsed_time_exact": 0.263192,
+    "lanczos_eigenvalues": [-23.1491],
+    "elapsed_time_lanczos": 0.00824549
+  },
+  "D_834": {
+    "exact_eigenvalues": [-23.4619],
+    "elapsed_time_exact": 0.25501,
+    "lanczos_eigenvalues": [-23.4619],
+    "elapsed_time_lanczos": 0.00678413
+  },
+  "D_835": {
+    "exact_eigenvalues": [-23.3632],
+    "elapsed_time_exact": 0.282342,
+    "lanczos_eigenvalues": [-23.3632],
+    "elapsed_time_lanczos": 0.00888792
+  },
+  "D_836": {
+    "exact_eigenvalues": [-23.4314],
+    "elapsed_time_exact": 0.23684,
+    "lanczos_eigenvalues": [-23.4314],
+    "elapsed_time_lanczos": 0.00808628
+  },
+  "D_837": {
+    "exact_eigenvalues": [-23.5692],
+    "elapsed_time_exact": 0.271833,
+    "lanczos_eigenvalues": [-23.5692],
+    "elapsed_time_lanczos": 0.00778407
+  },
+  "D_838": {
+    "exact_eigenvalues": [-23.3225],
+    "elapsed_time_exact": 0.250594,
+    "lanczos_eigenvalues": [-23.3225],
+    "elapsed_time_lanczos": 0.00827512
+  },
+  "D_839": {
+    "exact_eigenvalues": [-23.376],
+    "elapsed_time_exact": 0.272279,
+    "lanczos_eigenvalues": [-23.376],
+    "elapsed_time_lanczos": 0.010723
+  },
+  "D_840": {
+    "exact_eigenvalues": [-23.637],
+    "elapsed_time_exact": 0.218439,
+    "lanczos_eigenvalues": [-23.637],
+    "elapsed_time_lanczos": 0.00783091
+  },
+  "D_841": {
+    "exact_eigenvalues": [-23.4335],
+    "elapsed_time_exact": 0.275153,
+    "lanczos_eigenvalues": [-23.4335],
+    "elapsed_time_lanczos": 0.00925529
+  },
+  "D_842": {
+    "exact_eigenvalues": [-23.7915],
+    "elapsed_time_exact": 0.267733,
+    "lanczos_eigenvalues": [-23.7915],
+    "elapsed_time_lanczos": 0.00622738
+  },
+  "D_843": {
+    "exact_eigenvalues": [-23.2672],
+    "elapsed_time_exact": 0.277565,
+    "lanczos_eigenvalues": [-23.2672],
+    "elapsed_time_lanczos": 0.00790682
+  },
+  "D_844": {
+    "exact_eigenvalues": [-23.681],
+    "elapsed_time_exact": 0.219703,
+    "lanczos_eigenvalues": [-23.681],
+    "elapsed_time_lanczos": 0.00685621
+  },
+  "D_845": {
+    "exact_eigenvalues": [-23.4575],
+    "elapsed_time_exact": 0.27855,
+    "lanczos_eigenvalues": [-23.4575],
+    "elapsed_time_lanczos": 0.00858113
+  },
+  "D_846": {
+    "exact_eigenvalues": [-23.2599],
+    "elapsed_time_exact": 0.258951,
+    "lanczos_eigenvalues": [-23.2599],
+    "elapsed_time_lanczos": 0.0137069
+  },
+  "D_847": {
+    "exact_eigenvalues": [-23.5082],
+    "elapsed_time_exact": 0.282224,
+    "lanczos_eigenvalues": [-23.5082],
+    "elapsed_time_lanczos": 0.00908834
+  },
+  "D_848": {
+    "exact_eigenvalues": [-23.4257],
+    "elapsed_time_exact": 0.21998,
+    "lanczos_eigenvalues": [-23.4257],
+    "elapsed_time_lanczos": 0.0110436
+  },
+  "D_849": {
+    "exact_eigenvalues": [-23.7551],
+    "elapsed_time_exact": 0.280462,
+    "lanczos_eigenvalues": [-23.7551],
+    "elapsed_time_lanczos": 0.00702985
+  },
+  "D_850": {
+    "exact_eigenvalues": [-23.3661],
+    "elapsed_time_exact": 0.263667,
+    "lanczos_eigenvalues": [-23.3661],
+    "elapsed_time_lanczos": 0.0092896
+  },
+  "D_851": {
+    "exact_eigenvalues": [-23.6162],
+    "elapsed_time_exact": 0.283277,
+    "lanczos_eigenvalues": [-23.6162],
+    "elapsed_time_lanczos": 0.00724625
+  },
+  "D_852": {
+    "exact_eigenvalues": [-23.8505],
+    "elapsed_time_exact": 0.227309,
+    "lanczos_eigenvalues": [-23.8505],
+    "elapsed_time_lanczos": 0.00613613
+  },
+  "D_853": {
+    "exact_eigenvalues": [-23.6195],
+    "elapsed_time_exact": 0.287431,
+    "lanczos_eigenvalues": [-23.6195],
+    "elapsed_time_lanczos": 0.00811165
+  },
+  "D_854": {
+    "exact_eigenvalues": [-23.6944],
+    "elapsed_time_exact": 0.268515,
+    "lanczos_eigenvalues": [-23.6944],
+    "elapsed_time_lanczos": 0.00776755
+  },
+  "D_855": {
+    "exact_eigenvalues": [-23.5666],
+    "elapsed_time_exact": 0.289331,
+    "lanczos_eigenvalues": [-23.5666],
+    "elapsed_time_lanczos": 0.0068813
+  },
+  "D_856": {
+    "exact_eigenvalues": [-23.6378],
+    "elapsed_time_exact": 0.240757,
+    "lanczos_eigenvalues": [-23.6378],
+    "elapsed_time_lanczos": 0.00776007
+  },
+  "D_857": {
+    "exact_eigenvalues": [-23.4605],
+    "elapsed_time_exact": 0.306136,
+    "lanczos_eigenvalues": [-23.4605],
+    "elapsed_time_lanczos": 0.00640103
+  },
+  "D_858": {
+    "exact_eigenvalues": [-23.6001],
+    "elapsed_time_exact": 0.275652,
+    "lanczos_eigenvalues": [-23.6001],
+    "elapsed_time_lanczos": 0.0088405
+  },
+  "D_859": {
+    "exact_eigenvalues": [-23.6339],
+    "elapsed_time_exact": 0.294634,
+    "lanczos_eigenvalues": [-23.6339],
+    "elapsed_time_lanczos": 0.0107988
+  },
+  "D_860": {
+    "exact_eigenvalues": [-23.7456],
+    "elapsed_time_exact": 0.230456,
+    "lanczos_eigenvalues": [-23.7456],
+    "elapsed_time_lanczos": 0.00810763
+  },
+  "D_861": {
+    "exact_eigenvalues": [-23.9174],
+    "elapsed_time_exact": 0.304003,
+    "lanczos_eigenvalues": [-23.9174],
+    "elapsed_time_lanczos": 0.00610164
+  },
+  "D_862": {
+    "exact_eigenvalues": [-23.8784],
+    "elapsed_time_exact": 0.28039,
+    "lanczos_eigenvalues": [-23.8784],
+    "elapsed_time_lanczos": 0.00815907
+  },
+  "D_863": {
+    "exact_eigenvalues": [-23.6846],
+    "elapsed_time_exact": 0.310415,
+    "lanczos_eigenvalues": [-23.6846],
+    "elapsed_time_lanczos": 0.00863319
+  },
+  "D_864": {
+    "exact_eigenvalues": [-23.6665],
+    "elapsed_time_exact": 0.237359,
+    "lanczos_eigenvalues": [-23.6665],
+    "elapsed_time_lanczos": 0.0107409
+  },
+  "D_865": {
+    "exact_eigenvalues": [-23.7634],
+    "elapsed_time_exact": 0.30399,
+    "lanczos_eigenvalues": [-23.7634],
+    "elapsed_time_lanczos": 0.00753078
+  },
+  "D_866": {
+    "exact_eigenvalues": [-24.0563],
+    "elapsed_time_exact": 0.281857,
+    "lanczos_eigenvalues": [-24.0563],
+    "elapsed_time_lanczos": 0.0053975
+  },
+  "D_867": {
+    "exact_eigenvalues": [-23.8737],
+    "elapsed_time_exact": 0.299221,
+    "lanczos_eigenvalues": [-23.8737],
+    "elapsed_time_lanczos": 0.00855651
+  },
+  "D_868": {
+    "exact_eigenvalues": [-24.3121],
+    "elapsed_time_exact": 0.2402,
+    "lanczos_eigenvalues": [-24.3121],
+    "elapsed_time_lanczos": 0.00673715
+  },
+  "D_869": {
+    "exact_eigenvalues": [-23.9522],
+    "elapsed_time_exact": 0.314435,
+    "lanczos_eigenvalues": [-23.9522],
+    "elapsed_time_lanczos": 0.010398
+  },
+  "D_870": {
+    "exact_eigenvalues": [-23.9553],
+    "elapsed_time_exact": 0.301694,
+    "lanczos_eigenvalues": [-23.9553],
+    "elapsed_time_lanczos": 0.00766044
+  },
+  "D_871": {
+    "exact_eigenvalues": [-24.1763],
+    "elapsed_time_exact": 0.312899,
+    "lanczos_eigenvalues": [-24.1763],
+    "elapsed_time_lanczos": 0.00713409
+  },
+  "D_872": {
+    "exact_eigenvalues": [-24.1446],
+    "elapsed_time_exact": 0.246726,
+    "lanczos_eigenvalues": [-24.1446],
+    "elapsed_time_lanczos": 0.00942465
+  },
+  "D_873": {
+    "exact_eigenvalues": [-23.6912],
+    "elapsed_time_exact": 0.300541,
+    "lanczos_eigenvalues": [-23.6912],
+    "elapsed_time_lanczos": 0.00976165
+  },
+  "D_874": {
+    "exact_eigenvalues": [-23.7503],
+    "elapsed_time_exact": 0.298552,
+    "lanczos_eigenvalues": [-23.7503],
+    "elapsed_time_lanczos": 0.00870897
+  },
+  "D_875": {
+    "exact_eigenvalues": [-23.8431],
+    "elapsed_time_exact": 0.311732,
+    "lanczos_eigenvalues": [-23.8431],
+    "elapsed_time_lanczos": 0.0137288
+  },
+  "D_876": {
+    "exact_eigenvalues": [-24.1039],
+    "elapsed_time_exact": 0.245429,
+    "lanczos_eigenvalues": [-24.1039],
+    "elapsed_time_lanczos": 0.00892277
+  },
+  "D_877": {
+    "exact_eigenvalues": [-24.0358],
+    "elapsed_time_exact": 0.313657,
+    "lanczos_eigenvalues": [-24.0358],
+    "elapsed_time_lanczos": 0.00948251
+  },
+  "D_878": {
+    "exact_eigenvalues": [-23.8529],
+    "elapsed_time_exact": 0.291003,
+    "lanczos_eigenvalues": [-23.8527],
+    "elapsed_time_lanczos": 0.00902079
+  },
+  "D_879": {
+    "exact_eigenvalues": [-23.8217],
+    "elapsed_time_exact": 0.310676,
+    "lanczos_eigenvalues": [-23.8217],
+    "elapsed_time_lanczos": 0.00781609
+  },
+  "D_880": {
+    "exact_eigenvalues": [-23.9193],
+    "elapsed_time_exact": 0.248448,
+    "lanczos_eigenvalues": [-23.9193],
+    "elapsed_time_lanczos": 0.00830048
+  },
+  "D_881": {
+    "exact_eigenvalues": [-24.0281],
+    "elapsed_time_exact": 0.317039,
+    "lanczos_eigenvalues": [-24.0281],
+    "elapsed_time_lanczos": 0.00694312
+  },
+  "D_882": {
+    "exact_eigenvalues": [-24.2854],
+    "elapsed_time_exact": 0.303081,
+    "lanczos_eigenvalues": [-24.2854],
+    "elapsed_time_lanczos": 0.00762357
+  },
+  "D_883": {
+    "exact_eigenvalues": [-24.0709],
+    "elapsed_time_exact": 0.330998,
+    "lanczos_eigenvalues": [-24.0709],
+    "elapsed_time_lanczos": 0.00657257
+  },
+  "D_884": {
+    "exact_eigenvalues": [-23.9634],
+    "elapsed_time_exact": 0.254352,
+    "lanczos_eigenvalues": [-23.9634],
+    "elapsed_time_lanczos": 0.00934523
+  },
+  "D_885": {
+    "exact_eigenvalues": [-24.0734],
+    "elapsed_time_exact": 0.324874,
+    "lanczos_eigenvalues": [-24.0734],
+    "elapsed_time_lanczos": 0.00673249
+  },
+  "D_886": {
+    "exact_eigenvalues": [-24.0358],
+    "elapsed_time_exact": 0.293321,
+    "lanczos_eigenvalues": [-24.0358],
+    "elapsed_time_lanczos": 0.00873865
+  },
+  "D_887": {
+    "exact_eigenvalues": [-24.4613],
+    "elapsed_time_exact": 0.313213,
+    "lanczos_eigenvalues": [-24.4613],
+    "elapsed_time_lanczos": 0.00694649
+  },
+  "D_888": {
+    "exact_eigenvalues": [-24.2168],
+    "elapsed_time_exact": 0.252617,
+    "lanczos_eigenvalues": [-24.2168],
+    "elapsed_time_lanczos": 0.0102275
+  },
+  "D_889": {
+    "exact_eigenvalues": [-23.9691],
+    "elapsed_time_exact": 0.322191,
+    "lanczos_eigenvalues": [-23.9691],
+    "elapsed_time_lanczos": 0.0110427
+  },
+  "D_890": {
+    "exact_eigenvalues": [-24.131],
+    "elapsed_time_exact": 0.296536,
+    "lanczos_eigenvalues": [-24.131],
+    "elapsed_time_lanczos": 0.01149
+  },
+  "D_891": {
+    "exact_eigenvalues": [-24.4296],
+    "elapsed_time_exact": 0.321942,
+    "lanczos_eigenvalues": [-24.4296],
+    "elapsed_time_lanczos": 0.00562128
+  },
+  "D_892": {
+    "exact_eigenvalues": [-24.3238],
+    "elapsed_time_exact": 0.254316,
+    "lanczos_eigenvalues": [-24.3238],
+    "elapsed_time_lanczos": 0.00788665
+  },
+  "D_893": {
+    "exact_eigenvalues": [-24.0945],
+    "elapsed_time_exact": 0.323504,
+    "lanczos_eigenvalues": [-24.0945],
+    "elapsed_time_lanczos": 0.0107689
+  },
+  "D_894": {
+    "exact_eigenvalues": [-24.2408],
+    "elapsed_time_exact": 0.310534,
+    "lanczos_eigenvalues": [-24.2408],
+    "elapsed_time_lanczos": 0.00896492
+  },
+  "D_895": {
+    "exact_eigenvalues": [-24.3704],
+    "elapsed_time_exact": 0.337353,
+    "lanczos_eigenvalues": [-24.3703],
+    "elapsed_time_lanczos": 0.00791636
+  },
+  "D_896": {
+    "exact_eigenvalues": [-24.232],
+    "elapsed_time_exact": 0.261782,
+    "lanczos_eigenvalues": [-24.232],
+    "elapsed_time_lanczos": 0.0121196
+  },
+  "D_897": {
+    "exact_eigenvalues": [-24.3234],
+    "elapsed_time_exact": 0.32822,
+    "lanczos_eigenvalues": [-24.3234],
+    "elapsed_time_lanczos": 0.010507
+  },
+  "D_898": {
+    "exact_eigenvalues": [-24.1952],
+    "elapsed_time_exact": 0.303649,
+    "lanczos_eigenvalues": [-24.1952],
+    "elapsed_time_lanczos": 0.0126779
+  },
+  "D_899": {
+    "exact_eigenvalues": [-24.3115],
+    "elapsed_time_exact": 0.329396,
+    "lanczos_eigenvalues": [-24.3115],
+    "elapsed_time_lanczos": 0.011504
+  },
+  "D_900": {
+    "exact_eigenvalues": [-24.167],
+    "elapsed_time_exact": 0.265937,
+    "lanczos_eigenvalues": [-24.167],
+    "elapsed_time_lanczos": 0.00938438
+  },
+  "D_901": {
+    "exact_eigenvalues": [-24.2027],
+    "elapsed_time_exact": 0.330744,
+    "lanczos_eigenvalues": [-24.2027],
+    "elapsed_time_lanczos": 0.00819524
+  },
+  "D_902": {
+    "exact_eigenvalues": [-24.4728],
+    "elapsed_time_exact": 0.306683,
+    "lanczos_eigenvalues": [-24.4728],
+    "elapsed_time_lanczos": 0.00760903
+  },
+  "D_903": {
+    "exact_eigenvalues": [-24.2964],
+    "elapsed_time_exact": 0.336756,
+    "lanczos_eigenvalues": [-24.2964],
+    "elapsed_time_lanczos": 0.00940808
+  },
+  "D_904": {
+    "exact_eigenvalues": [-24.3179],
+    "elapsed_time_exact": 0.271255,
+    "lanczos_eigenvalues": [-24.3179],
+    "elapsed_time_lanczos": 0.00797536
+  },
+  "D_905": {
+    "exact_eigenvalues": [-24.1931],
+    "elapsed_time_exact": 0.335164,
+    "lanczos_eigenvalues": [-24.1931],
+    "elapsed_time_lanczos": 0.0180161
+  },
+  "D_906": {
+    "exact_eigenvalues": [-24.2978],
+    "elapsed_time_exact": 0.319402,
+    "lanczos_eigenvalues": [-24.2978],
+    "elapsed_time_lanczos": 0.00995502
+  },
+  "D_907": {
+    "exact_eigenvalues": [-24.1573],
+    "elapsed_time_exact": 0.345053,
+    "lanczos_eigenvalues": [-24.1573],
+    "elapsed_time_lanczos": 0.011011
+  },
+  "D_908": {
+    "exact_eigenvalues": [-24.5882],
+    "elapsed_time_exact": 0.270324,
+    "lanczos_eigenvalues": [-24.5882],
+    "elapsed_time_lanczos": 0.00812356
+  },
+  "D_909": {
+    "exact_eigenvalues": [-24.5292],
+    "elapsed_time_exact": 0.336684,
+    "lanczos_eigenvalues": [-24.5292],
+    "elapsed_time_lanczos": 0.00850838
+  },
+  "D_910": {
+    "exact_eigenvalues": [-24.3271],
+    "elapsed_time_exact": 0.315723,
+    "lanczos_eigenvalues": [-24.3271],
+    "elapsed_time_lanczos": 0.00942599
+  },
+  "D_911": {
+    "exact_eigenvalues": [-24.2962],
+    "elapsed_time_exact": 0.340298,
+    "lanczos_eigenvalues": [-24.2962],
+    "elapsed_time_lanczos": 0.00792525
+  },
+  "D_912": {
+    "exact_eigenvalues": [-24.516],
+    "elapsed_time_exact": 0.270062,
+    "lanczos_eigenvalues": [-24.516],
+    "elapsed_time_lanczos": 0.00746872
+  },
+  "D_913": {
+    "exact_eigenvalues": [-24.5272],
+    "elapsed_time_exact": 0.340681,
+    "lanczos_eigenvalues": [-24.5272],
+    "elapsed_time_lanczos": 0.00891077
+  },
+  "D_914": {
+    "exact_eigenvalues": [-24.5074],
+    "elapsed_time_exact": 0.31888,
+    "lanczos_eigenvalues": [-24.5074],
+    "elapsed_time_lanczos": 0.0133422
+  },
+  "D_915": {
+    "exact_eigenvalues": [-24.762],
+    "elapsed_time_exact": 0.343981,
+    "lanczos_eigenvalues": [-24.762],
+    "elapsed_time_lanczos": 0.00619713
+  },
+  "D_916": {
+    "exact_eigenvalues": [-24.4241],
+    "elapsed_time_exact": 0.278023,
+    "lanczos_eigenvalues": [-24.4241],
+    "elapsed_time_lanczos": 0.013965
+  },
+  "D_917": {
+    "exact_eigenvalues": [-24.4251],
+    "elapsed_time_exact": 0.360879,
+    "lanczos_eigenvalues": [-24.4251],
+    "elapsed_time_lanczos": 0.00627427
+  },
+  "D_918": {
+    "exact_eigenvalues": [-24.5107],
+    "elapsed_time_exact": 0.354616,
+    "lanczos_eigenvalues": [-24.5107],
+    "elapsed_time_lanczos": 0.0103453
+  },
+  "D_919": {
+    "exact_eigenvalues": [-24.7473],
+    "elapsed_time_exact": 0.367691,
+    "lanczos_eigenvalues": [-24.7473],
+    "elapsed_time_lanczos": 0.00811067
+  },
+  "D_920": {
+    "exact_eigenvalues": [-24.8008],
+    "elapsed_time_exact": 0.277895,
+    "lanczos_eigenvalues": [-24.8008],
+    "elapsed_time_lanczos": 0.0101266
+  },
+  "D_921": {
+    "exact_eigenvalues": [-24.6051],
+    "elapsed_time_exact": 0.350697,
+    "lanczos_eigenvalues": [-24.6051],
+    "elapsed_time_lanczos": 0.0152545
+  },
+  "D_922": {
+    "exact_eigenvalues": [-24.4416],
+    "elapsed_time_exact": 0.329463,
+    "lanczos_eigenvalues": [-24.4416],
+    "elapsed_time_lanczos": 0.0107183
+  },
+  "D_923": {
+    "exact_eigenvalues": [-24.6442],
+    "elapsed_time_exact": 0.370988,
+    "lanczos_eigenvalues": [-24.6442],
+    "elapsed_time_lanczos": 0.0102321
+  },
+  "D_924": {
+    "exact_eigenvalues": [-24.6487],
+    "elapsed_time_exact": 0.29525,
+    "lanczos_eigenvalues": [-24.6487],
+    "elapsed_time_lanczos": 0.0097938
+  },
+  "D_925": {
+    "exact_eigenvalues": [-24.4073],
+    "elapsed_time_exact": 0.361099,
+    "lanczos_eigenvalues": [-24.4073],
+    "elapsed_time_lanczos": 0.0132903
+  },
+  "D_926": {
+    "exact_eigenvalues": [-24.79],
+    "elapsed_time_exact": 0.344564,
+    "lanczos_eigenvalues": [-24.79],
+    "elapsed_time_lanczos": 0.00878377
+  },
+  "D_927": {
+    "exact_eigenvalues": [-24.7094],
+    "elapsed_time_exact": 0.368253,
+    "lanczos_eigenvalues": [-24.7094],
+    "elapsed_time_lanczos": 0.0094784
+  },
+  "D_928": {
+    "exact_eigenvalues": [-24.6106],
+    "elapsed_time_exact": 0.29465,
+    "lanczos_eigenvalues": [-24.6106],
+    "elapsed_time_lanczos": 0.0100915
+  },
+  "D_929": {
+    "exact_eigenvalues": [-24.5977],
+    "elapsed_time_exact": 0.391742,
+    "lanczos_eigenvalues": [-24.5977],
+    "elapsed_time_lanczos": 0.0105114
+  },
+  "D_930": {
+    "exact_eigenvalues": [-24.7407],
+    "elapsed_time_exact": 0.366187,
+    "lanczos_eigenvalues": [-24.7407],
+    "elapsed_time_lanczos": 0.00861952
+  },
+  "D_931": {
+    "exact_eigenvalues": [-24.553],
+    "elapsed_time_exact": 0.362059,
+    "lanczos_eigenvalues": [-24.553],
+    "elapsed_time_lanczos": 0.0115564
+  },
+  "D_932": {
+    "exact_eigenvalues": [-24.7634],
+    "elapsed_time_exact": 0.295006,
+    "lanczos_eigenvalues": [-24.7634],
+    "elapsed_time_lanczos": 0.0112704
+  },
+  "D_933": {
+    "exact_eigenvalues": [-24.7711],
+    "elapsed_time_exact": 0.381093,
+    "lanczos_eigenvalues": [-24.7711],
+    "elapsed_time_lanczos": 0.0077718
+  },
+  "D_934": {
+    "exact_eigenvalues": [-24.6581],
+    "elapsed_time_exact": 0.353736,
+    "lanczos_eigenvalues": [-24.6581],
+    "elapsed_time_lanczos": 0.0100862
+  },
+  "D_935": {
+    "exact_eigenvalues": [-24.9705],
+    "elapsed_time_exact": 0.389561,
+    "lanczos_eigenvalues": [-24.9705],
+    "elapsed_time_lanczos": 0.0111958
+  },
+  "D_936": {
+    "exact_eigenvalues": [-24.9052],
+    "elapsed_time_exact": 0.297977,
+    "lanczos_eigenvalues": [-24.9052],
+    "elapsed_time_lanczos": 0.00828996
+  },
+  "D_937": {
+    "exact_eigenvalues": [-24.7007],
+    "elapsed_time_exact": 0.388462,
+    "lanczos_eigenvalues": [-24.7007],
+    "elapsed_time_lanczos": 0.00985577
+  },
+  "D_938": {
+    "exact_eigenvalues": [-24.7104],
+    "elapsed_time_exact": 0.351882,
+    "lanczos_eigenvalues": [-24.7104],
+    "elapsed_time_lanczos": 0.00908631
+  },
+  "D_939": {
+    "exact_eigenvalues": [-24.9616],
+    "elapsed_time_exact": 0.385153,
+    "lanczos_eigenvalues": [-24.9616],
+    "elapsed_time_lanczos": 0.00652185
+  },
+  "D_940": {
+    "exact_eigenvalues": [-24.5402],
+    "elapsed_time_exact": 0.306692,
+    "lanczos_eigenvalues": [-24.5402],
+    "elapsed_time_lanczos": 0.00870863
+  },
+  "D_941": {
+    "exact_eigenvalues": [-24.8964],
+    "elapsed_time_exact": 0.378886,
+    "lanczos_eigenvalues": [-24.8964],
+    "elapsed_time_lanczos": 0.0083109
+  },
+  "D_942": {
+    "exact_eigenvalues": [-24.9061],
+    "elapsed_time_exact": 0.353998,
+    "lanczos_eigenvalues": [-24.9061],
+    "elapsed_time_lanczos": 0.00993723
+  },
+  "D_943": {
+    "exact_eigenvalues": [-24.7972],
+    "elapsed_time_exact": 0.375001,
+    "lanczos_eigenvalues": [-24.7972],
+    "elapsed_time_lanczos": 0.0111263
+  },
+  "D_944": {
+    "exact_eigenvalues": [-25.1598],
+    "elapsed_time_exact": 0.296804,
+    "lanczos_eigenvalues": [-25.1598],
+    "elapsed_time_lanczos": 0.00727411
+  },
+  "D_945": {
+    "exact_eigenvalues": [-24.8958],
+    "elapsed_time_exact": 0.374594,
+    "lanczos_eigenvalues": [-24.8958],
+    "elapsed_time_lanczos": 0.00601357
+  },
+  "D_946": {
+    "exact_eigenvalues": [-25.0809],
+    "elapsed_time_exact": 0.368838,
+    "lanczos_eigenvalues": [-25.0809],
+    "elapsed_time_lanczos": 0.00991819
+  },
+  "D_947": {
+    "exact_eigenvalues": [-25.1326],
+    "elapsed_time_exact": 0.382689,
+    "lanczos_eigenvalues": [-25.1326],
+    "elapsed_time_lanczos": 0.00752964
+  },
+  "D_948": {
+    "exact_eigenvalues": [-24.8927],
+    "elapsed_time_exact": 0.306032,
+    "lanczos_eigenvalues": [-24.8927],
+    "elapsed_time_lanczos": 0.00882422
+  },
+  "D_949": {
+    "exact_eigenvalues": [-25.0187],
+    "elapsed_time_exact": 0.381059,
+    "lanczos_eigenvalues": [-25.0187],
+    "elapsed_time_lanczos": 0.00769645
+  },
+  "D_950": {
+    "exact_eigenvalues": [-25.1462],
+    "elapsed_time_exact": 0.36939,
+    "lanczos_eigenvalues": [-25.1462],
+    "elapsed_time_lanczos": 0.00904306
+  },
+  "D_951": {
+    "exact_eigenvalues": [-25.0963],
+    "elapsed_time_exact": 0.390626,
+    "lanczos_eigenvalues": [-25.0963],
+    "elapsed_time_lanczos": 0.00694183
+  },
+  "D_952": {
+    "exact_eigenvalues": [-24.8496],
+    "elapsed_time_exact": 0.30854,
+    "lanczos_eigenvalues": [-24.8496],
+    "elapsed_time_lanczos": 0.010432
+  },
+  "D_953": {
+    "exact_eigenvalues": [-24.7051],
+    "elapsed_time_exact": 0.383605,
+    "lanczos_eigenvalues": [-24.7051],
+    "elapsed_time_lanczos": 0.0122732
+  },
+  "D_954": {
+    "exact_eigenvalues": [-24.9942],
+    "elapsed_time_exact": 0.364118,
+    "lanczos_eigenvalues": [-24.9942],
+    "elapsed_time_lanczos": 0.0156158
+  },
+  "D_955": {
+    "exact_eigenvalues": [-24.9436],
+    "elapsed_time_exact": 0.385393,
+    "lanczos_eigenvalues": [-24.9436],
+    "elapsed_time_lanczos": 0.0103042
+  },
+  "D_956": {
+    "exact_eigenvalues": [-25.0819],
+    "elapsed_time_exact": 0.315885,
+    "lanczos_eigenvalues": [-25.0819],
+    "elapsed_time_lanczos": 0.0117021
+  },
+  "D_957": {
+    "exact_eigenvalues": [-25.0537],
+    "elapsed_time_exact": 0.39304,
+    "lanczos_eigenvalues": [-25.0537],
+    "elapsed_time_lanczos": 0.00759574
+  },
+  "D_958": {
+    "exact_eigenvalues": [-25.1767],
+    "elapsed_time_exact": 0.364713,
+    "lanczos_eigenvalues": [-25.1767],
+    "elapsed_time_lanczos": 0.00679611
+  },
+  "D_959": {
+    "exact_eigenvalues": [-25.0199],
+    "elapsed_time_exact": 0.399355,
+    "lanczos_eigenvalues": [-25.0199],
+    "elapsed_time_lanczos": 0.00931661
+  },
+  "D_960": {
+    "exact_eigenvalues": [-25.1188],
+    "elapsed_time_exact": 0.32092,
+    "lanczos_eigenvalues": [-25.1188],
+    "elapsed_time_lanczos": 0.00742786
+  },
+  "D_961": {
+    "exact_eigenvalues": [-24.9915],
+    "elapsed_time_exact": 0.403148,
+    "lanczos_eigenvalues": [-24.9915],
+    "elapsed_time_lanczos": 0.00792959
+  },
+  "D_962": {
+    "exact_eigenvalues": [-24.9639],
+    "elapsed_time_exact": 0.372141,
+    "lanczos_eigenvalues": [-24.9639],
+    "elapsed_time_lanczos": 0.00935695
+  },
+  "D_963": {
+    "exact_eigenvalues": [-24.8503],
+    "elapsed_time_exact": 0.398708,
+    "lanczos_eigenvalues": [-24.8503],
+    "elapsed_time_lanczos": 0.0180222
+  },
+  "D_964": {
+    "exact_eigenvalues": [-25.3662],
+    "elapsed_time_exact": 0.330588,
+    "lanczos_eigenvalues": [-25.3662],
+    "elapsed_time_lanczos": 0.00709762
+  },
+  "D_965": {
+    "exact_eigenvalues": [-25.0018],
+    "elapsed_time_exact": 0.39956,
+    "lanczos_eigenvalues": [-25.0018],
+    "elapsed_time_lanczos": 0.012915
+  },
+  "D_966": {
+    "exact_eigenvalues": [-25.1283],
+    "elapsed_time_exact": 0.376428,
+    "lanczos_eigenvalues": [-25.1283],
+    "elapsed_time_lanczos": 0.00967936
+  },
+  "D_967": {
+    "exact_eigenvalues": [-25.0688],
+    "elapsed_time_exact": 0.400475,
+    "lanczos_eigenvalues": [-25.0688],
+    "elapsed_time_lanczos": 0.0096443
+  },
+  "D_968": {
+    "exact_eigenvalues": [-25.2001],
+    "elapsed_time_exact": 0.323931,
+    "lanczos_eigenvalues": [-25.2001],
+    "elapsed_time_lanczos": 0.00937177
+  },
+  "D_969": {
+    "exact_eigenvalues": [-25.1204],
+    "elapsed_time_exact": 0.40401,
+    "lanczos_eigenvalues": [-25.1204],
+    "elapsed_time_lanczos": 0.0109027
+  },
+  "D_970": {
+    "exact_eigenvalues": [-25.3224],
+    "elapsed_time_exact": 0.388251,
+    "lanczos_eigenvalues": [-25.3224],
+    "elapsed_time_lanczos": 0.0106622
+  },
+  "D_971": {
+    "exact_eigenvalues": [-25.3502],
+    "elapsed_time_exact": 0.421394,
+    "lanczos_eigenvalues": [-25.3502],
+    "elapsed_time_lanczos": 0.00779636
+  },
+  "D_972": {
+    "exact_eigenvalues": [-25.1328],
+    "elapsed_time_exact": 0.337262,
+    "lanczos_eigenvalues": [-25.1328],
+    "elapsed_time_lanczos": 0.0109512
+  },
+  "D_973": {
+    "exact_eigenvalues": [-25.3696],
+    "elapsed_time_exact": 0.419749,
+    "lanczos_eigenvalues": [-25.3696],
+    "elapsed_time_lanczos": 0.0115467
+  },
+  "D_974": {
+    "exact_eigenvalues": [-25.3142],
+    "elapsed_time_exact": 0.388009,
+    "lanczos_eigenvalues": [-25.3142],
+    "elapsed_time_lanczos": 0.010188
+  },
+  "D_975": {
+    "exact_eigenvalues": [-25.2505],
+    "elapsed_time_exact": 0.419203,
+    "lanczos_eigenvalues": [-25.2505],
+    "elapsed_time_lanczos": 0.0129313
+  },
+  "D_976": {
+    "exact_eigenvalues": [-25.5763],
+    "elapsed_time_exact": 0.327615,
+    "lanczos_eigenvalues": [-25.5763],
+    "elapsed_time_lanczos": 0.0110448
+  },
+  "D_977": {
+    "exact_eigenvalues": [-25.3971],
+    "elapsed_time_exact": 0.421069,
+    "lanczos_eigenvalues": [-25.3971],
+    "elapsed_time_lanczos": 0.00690823
+  },
+  "D_978": {
+    "exact_eigenvalues": [-25.3743],
+    "elapsed_time_exact": 0.389587,
+    "lanczos_eigenvalues": [-25.3743],
+    "elapsed_time_lanczos": 0.00901762
+  },
+  "D_979": {
+    "exact_eigenvalues": [-25.5866],
+    "elapsed_time_exact": 0.432836,
+    "lanczos_eigenvalues": [-25.5866],
+    "elapsed_time_lanczos": 0.00757584
+  },
+  "D_980": {
+    "exact_eigenvalues": [-25.4933],
+    "elapsed_time_exact": 0.365157,
+    "lanczos_eigenvalues": [-25.4933],
+    "elapsed_time_lanczos": 0.0127358
+  },
+  "D_981": {
+    "exact_eigenvalues": [-25.6676],
+    "elapsed_time_exact": 0.426467,
+    "lanczos_eigenvalues": [-25.6676],
+    "elapsed_time_lanczos": 0.00887189
+  },
+  "D_982": {
+    "exact_eigenvalues": [-25.3433],
+    "elapsed_time_exact": 0.393299,
+    "lanczos_eigenvalues": [-25.3433],
+    "elapsed_time_lanczos": 0.0141384
+  },
+  "D_983": {
+    "exact_eigenvalues": [-25.8279],
+    "elapsed_time_exact": 0.428852,
+    "lanczos_eigenvalues": [-25.8279],
+    "elapsed_time_lanczos": 0.00581381
+  },
+  "D_984": {
+    "exact_eigenvalues": [-25.3489],
+    "elapsed_time_exact": 0.338643,
+    "lanczos_eigenvalues": [-25.3488],
+    "elapsed_time_lanczos": 0.00883851
+  },
+  "D_985": {
+    "exact_eigenvalues": [-25.5471],
+    "elapsed_time_exact": 0.429337,
+    "lanczos_eigenvalues": [-25.5471],
+    "elapsed_time_lanczos": 0.00676442
+  },
+  "D_986": {
+    "exact_eigenvalues": [-25.5003],
+    "elapsed_time_exact": 0.399221,
+    "lanczos_eigenvalues": [-25.5003],
+    "elapsed_time_lanczos": 0.010314
+  },
+  "D_987": {
+    "exact_eigenvalues": [-25.5719],
+    "elapsed_time_exact": 0.433395,
+    "lanczos_eigenvalues": [-25.5719],
+    "elapsed_time_lanczos": 0.00910936
+  },
+  "D_988": {
+    "exact_eigenvalues": [-25.5387],
+    "elapsed_time_exact": 0.357789,
+    "lanczos_eigenvalues": [-25.5387],
+    "elapsed_time_lanczos": 0.0109558
+  },
+  "D_989": {
+    "exact_eigenvalues": [-25.5862],
+    "elapsed_time_exact": 0.46684,
+    "lanczos_eigenvalues": [-25.5862],
+    "elapsed_time_lanczos": 0.0111254
+  },
+  "D_990": {
+    "exact_eigenvalues": [-25.5452],
+    "elapsed_time_exact": 0.404352,
+    "lanczos_eigenvalues": [-25.5452],
+    "elapsed_time_lanczos": 0.0130255
+  },
+  "D_991": {
+    "exact_eigenvalues": [-25.2583],
+    "elapsed_time_exact": 0.447587,
+    "lanczos_eigenvalues": [-25.2583],
+    "elapsed_time_lanczos": 0.009195
+  },
+  "D_992": {
+    "exact_eigenvalues": [-25.4756],
+    "elapsed_time_exact": 0.374354,
+    "lanczos_eigenvalues": [-25.4756],
+    "elapsed_time_lanczos": 0.0113633
+  },
+  "D_993": {
+    "exact_eigenvalues": [-25.4256],
+    "elapsed_time_exact": 0.435777,
+    "lanczos_eigenvalues": [-25.4256],
+    "elapsed_time_lanczos": 0.0142877
+  },
+  "D_994": {
+    "exact_eigenvalues": [-25.6519],
+    "elapsed_time_exact": 0.413812,
+    "lanczos_eigenvalues": [-25.6519],
+    "elapsed_time_lanczos": 0.0112539
+  },
+  "D_995": {
+    "exact_eigenvalues": [-25.3569],
+    "elapsed_time_exact": 0.469117,
+    "lanczos_eigenvalues": [-25.3569],
+    "elapsed_time_lanczos": 0.0142554
+  },
+  "D_996": {
+    "exact_eigenvalues": [-25.5312],
+    "elapsed_time_exact": 0.352519,
+    "lanczos_eigenvalues": [-25.5312],
+    "elapsed_time_lanczos": 0.0171705
+  },
+  "D_997": {
+    "exact_eigenvalues": [-25.5802],
+    "elapsed_time_exact": 0.445014,
+    "lanczos_eigenvalues": [-25.5802],
+    "elapsed_time_lanczos": 0.0150663
+  },
+  "D_998": {
+    "exact_eigenvalues": [-25.5249],
+    "elapsed_time_exact": 0.451398,
+    "lanczos_eigenvalues": [-25.5249],
+    "elapsed_time_lanczos": 0.0139376
+  },
+  "D_999": {
+    "exact_eigenvalues": [-25.8483],
+    "elapsed_time_exact": 0.449415,
+    "lanczos_eigenvalues": [-25.8483],
+    "elapsed_time_lanczos": 0.0112241
+  },
+  "D_1000": {
+    "exact_eigenvalues": [-25.5388],
+    "elapsed_time_exact": 0.354118,
+    "lanczos_eigenvalues": [-25.5388],
+    "elapsed_time_lanczos": 0.0118895
+  }
+}

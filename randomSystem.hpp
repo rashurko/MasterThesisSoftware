@@ -1111,7 +1111,7 @@ class randomSystem {
                     idx1++; 
                 }
             }
-            system.A = 0.5 * (system.A + system.A.transpose());
+            system.A = 0.5 * (system.A + system.A.transpose()).eval();
         }
 
         void generateB(const Eigen::MatrixXd& gradBarrier) {
@@ -1377,6 +1377,34 @@ class randomSystem {
             return solver.eigenvectors() * evals.asDiagonal() * solver.eigenvectors().transpose();
         }
 
+        Eigen::MatrixXd getFClosestFrankWolfe(const Eigen::MatrixXd& F, const double Trace_F, const double tol = 1e-6, const unsigned int max_iter = 100) const {
+            unsigned int D = F.rows();
+            // Initial semidefinite matrix with the correct trace
+            Eigen::MatrixXd F_closest = (Trace_F / D) * Eigen::MatrixXd::Identity(D, D);
+
+            for (unsigned int i = 0; i < max_iter; i++) {
+                Eigen::MatrixXd Mi = 2*(F_closest - F);
+                auto eigenvalEigenvec = calcNLowestEigenvalueLanczos(Mi, 1, 1000, tol);
+                double eigenvalMin = eigenvalEigenvec.first(0);
+                Eigen::VectorXd eigenvecMin = eigenvalEigenvec.second[0];
+                Eigen::MatrixXd Si = Trace_F * (eigenvecMin * eigenvecMin.transpose());
+
+                Eigen::MatrixXd Di = Si - F_closest;
+                double gap = -(Mi.cwiseProduct(Di)).sum();
+                if (gap < tol) {
+                    break;
+                }
+
+                double denom = Di.squaredNorm();
+                if (denom < 1e-16) {
+                    break;
+                }
+                double gammai = std::max(0.0, std::min(1.0, gap / (2.0 * denom)));
+                F_closest += gammai * Di;
+            }
+            return F_closest;
+        }
+
         Eigen::MatrixXd getFClosest(const Eigen::MatrixXd& F, double Trace_F, const double bis_tol = 1e-6) const {
             unsigned int D = F.rows();
 
@@ -1457,7 +1485,7 @@ class randomSystem {
                 double f_mu = shifted_evals_f.sum();
                 double g_mu = shifted_evals_g.sum();
                 double G_mu = f_mu*f_mu / g_mu;
-                if (G_mu > Norm_F) {
+                if (G_mu > Trace_F*Trace_F / Norm_F) {
                     mu_min = mu;
                 } else {
                     mu_max = mu;
@@ -1468,11 +1496,30 @@ class randomSystem {
                 }
             }
 
-            Eigen::MatrixXd F_closest(D, D);
+            Eigen::MatrixXd F_closest = Eigen::MatrixXd::Zero(D, D);
             for (unsigned int i = 0; i < D; i++) {
                 double shifted_eval = std::max(0.0, evals(i) - mu);
                 F_closest += beta * shifted_eval * solver.eigenvectors().col(i) * solver.eigenvectors().col(i).transpose();
             }
+            return F_closest;
+        }
+
+        Eigen::MatrixXd getFClosestNormMin(const Eigen::MatrixXd& F, const double Trace_F, const double Norm_FMin, const double Norm_FMax, const unsigned int n_norms, const double bis_tol = 1e-6, const unsigned int max_iter = 100000) const {
+            Eigen::MatrixXd F_closest = Eigen::MatrixXd::Zero(F.rows(), F.cols());
+
+            double energy_old = std::numeric_limits<double>::max();
+            double energy_new = 0.0;
+            for (unsigned int i = 0; i < n_norms; i++) {
+                double Norm_Fi = Norm_FMin + i * (Norm_FMax - Norm_FMin) / (n_norms - 1);
+                Eigen::MatrixXd F_closest_i = getFClosestNorm(F, Trace_F, Norm_Fi, bis_tol, max_iter);
+                energy_new = (system.K.array() * F_closest_i.array()).sum();
+
+                if (energy_new < energy_old) {
+                    energy_old = energy_new;
+                    F_closest = F_closest_i;
+                }
+            }
+
             return F_closest;
         }
 
@@ -1779,22 +1826,156 @@ class randomSystem {
 
         // --------------------------------------------------------------------------------
         // ADMM
-        Eigen::MatrixXd getXGamma(const Eigen::MatrixXd& Gamma, const Eigen::MatrixXd& UGamma) const {
+        std::pair<Eigen::VectorXd, std::vector<Eigen::VectorXd>> calcNLowestEigenvalueLanczos(const Eigen::MatrixXd& A, unsigned int n = 1, unsigned int max_iter = 1000, double tol = 1e-6) const {
+            unsigned int D = A.rows();
+            double beta0 = 0.0;
+            Eigen::VectorXd q0 = Eigen::VectorXd::Zero(D);
+            Eigen::VectorXd b = Eigen::VectorXd::Random(D);
+            Eigen::VectorXd q1 = b.normalized();
+
+            Eigen::VectorXd qn = q1;
+            Eigen::VectorXd qn_1 = q0;
+            double betan_1 = beta0;
+            double betan = beta0;
+
+            std::vector<double> alphas;
+            std::vector<double> betas;
+            Eigen::VectorXd evalsPrev;
+            std::vector<Eigen::VectorXd> q_vectors;
+            std::vector<Eigen::VectorXd> eigvectors;
+
+            bool converged = false;
+            for (unsigned int i = 0; i < std::min(max_iter, D); i++) {
+                q_vectors.push_back(qn);
+
+                Eigen::VectorXd v = A * qn;
+                double alphan = qn.dot(v);
+                v -= alphan * qn + betan_1 * qn_1;
+                betan = v.norm();
+
+                alphas.push_back(alphan);
+                betas.push_back(betan); 
+
+                if (betan < tol) {
+                    // An invariant subspace has been found
+                    break;
+                }
+
+                qn_1 = qn;
+                betan_1 = betan;
+                qn = v / betan; 
+
+                // Calculate the eigenvalues of the tridiagonal matrix T
+                if (i >= n) {
+                    // Construct the tridiagonal matrix T
+                    unsigned int k = alphas.size();
+                    Eigen::MatrixXd T = Eigen::MatrixXd::Zero(k, k);
+                    for (unsigned int i = 0; i < k; i++) {
+                        T(i, i) = alphas[i];
+                        if (i < k - 1) {
+                            T(i, i + 1) = betas[i];
+                            T(i + 1, i) = betas[i];
+                        }
+                    }
+
+                    // Calculate the eigenvalues of T
+                    Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> solver(T);
+                    if (solver.info() != Eigen::Success) {
+                        std::cerr << "Error diagonalizing tridiagonal matrix T" << std::endl;
+                        exit(EXIT_FAILURE);
+                    }
+                    Eigen::VectorXd evals = solver.eigenvalues().head(n); // n lowest eigenvalues
+                    Eigen::MatrixXd Y = solver.eigenvectors().leftCols(n); // Corresponding eigenvectors
+                    Eigen::MatrixXd Q(D, k);
+                    for (unsigned int j = 0; j < k; j++) {
+                        Q.col(j) = q_vectors[j];
+                    }
+                    Eigen::MatrixXd eigvectorsMat = Q * Y; // Approximate eigenvectors of A
+                    eigvectors.clear();
+                    for (unsigned int j = 0; j < n; j++) {
+                        eigvectors.push_back(eigvectorsMat.col(j));
+                    }
+
+
+                    // Check for convergence of the lowest n eigenvalues
+                    if (evalsPrev.size() == n) {
+                        for (unsigned int j = 0; j < n; j++) {
+                            converged = true;
+                            if (std::abs(evals(j) - evalsPrev(j)) > tol) {
+                                converged = false;
+                                break;
+                            }
+                        }
+                        if (converged) {
+                            evalsPrev = evals;
+                            break;
+                        }
+                    }
+                    evalsPrev = evals;
+                }
+            }
+
+            // If the calculation did not converge, calculate the eigenvalues exactly using Eigen's solver
+            if (!converged) {
+                Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> solver(A);
+                if (solver.info() != Eigen::Success) {
+                    std::cerr << "Error diagonalizing matrix A" << std::endl;
+                    exit(EXIT_FAILURE);
+                }
+                evalsPrev = solver.eigenvalues().head(n);
+                eigvectors.clear();
+                for (unsigned int j = 0; j < n; j++) {
+                    eigvectors.push_back(solver.eigenvectors().col(j));
+                }
+            }
+
+            return std::make_pair(evalsPrev, eigvectors);
+        }
+
+        Eigen::MatrixXd getXGamma(const Eigen::MatrixXd& Gamma, const Eigen::MatrixXd& UGamma, const bool norm = false, const bool FrankWolfe = false) const {
             double Trace_Gamma = system.N * (system.N - 1) / 2;
+
+            if (FrankWolfe) {
+                Eigen::MatrixXd XGammaFW = getFClosestFrankWolfe(Gamma - UGamma, Trace_Gamma);
+                return XGammaFW;
+            }
+
             Eigen::MatrixXd XGamma = getFClosest(Gamma - UGamma, Trace_Gamma);
+
+            if (norm) {
+                double normGammaMax = system.M * (system.N - 1) / 2.0;
+                double currentNormGamma = XGamma.squaredNorm();
+
+                if (currentNormGamma > normGammaMax) {
+                    XGamma = getFClosestNorm(XGamma - UGamma, Trace_Gamma, normGammaMax);
+                }
+            }
+
             return XGamma;
         }
 
-        Eigen::MatrixXd getXQ(const Eigen::MatrixXd& Gamma, const Eigen::MatrixXd& UQ) const {
+        Eigen::MatrixXd getXQ(const Eigen::MatrixXd& Gamma, const Eigen::MatrixXd& UQ, const bool FrankWolfe = false) const {
             double Trace_Q = static_cast<double>((system.M - system.N) * (system.M - system.N - 1)) / 2.0;
             Eigen::MatrixXd QGamma = calcQf_i(Gamma);
+
+            if (FrankWolfe) {
+                Eigen::MatrixXd XQFW = getFClosestFrankWolfe(QGamma - UQ, Trace_Q);
+                return XQFW;
+            }
+
             Eigen::MatrixXd XQ = getFClosest(QGamma - UQ, Trace_Q);
             return XQ;
         }
 
-        Eigen::MatrixXd getXG(const Eigen::MatrixXd& Gamma, const Eigen::MatrixXd& UG) const {
+        Eigen::MatrixXd getXG(const Eigen::MatrixXd& Gamma, const Eigen::MatrixXd& UG, const bool FrankWolfe = false) const {
             double Trace_G = system.N * (system.M - system.N + 1);
             Eigen::MatrixXd GGamma = calcGf_i(Gamma);
+
+            if (FrankWolfe) {
+                Eigen::MatrixXd XGFW = getFClosestFrankWolfe(GGamma - UG, Trace_G);
+                return XGFW;
+            }
+
             Eigen::MatrixXd XG = getFClosest(GGamma - UG, Trace_G);
             return XG;
         }
@@ -2560,7 +2741,63 @@ class randomSystem {
 
         // ----------------------------------------------------------------------------
         // ADMM
-        void performADMM(const double alpha, const double rho, const double tolerance = 1e-6, const double mu = 10.0, const double tau = 2.0, const unsigned int max_iter = 100000, std::string logFile = "admm_log.txt") {
+        void compareLanczosToExact(unsigned int Dmin = 2, unsigned int Dmax = 20, unsigned int n = 1, const std::string& logFile = "comparisonLanczosExact.json") const {
+            // Open log file
+            std::ofstream log(logFile);
+            log << "{\n";
+
+            for (unsigned int D = Dmin; D <= Dmax; D++) {
+                Eigen::MatrixXd A = Eigen::MatrixXd::Random(D, D);
+                // Random symmetric matrix
+                A = (0.5 * (A + A.transpose())).eval();
+
+                auto startExact = std::chrono::high_resolution_clock::now();
+                Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> solver(A);
+                if (solver.info() != Eigen::Success) {
+                    std::cerr << "Error diagonalizing matrix A" << std::endl;
+                    exit(EXIT_FAILURE);
+                }
+                Eigen::VectorXd exact_evals = solver.eigenvalues().head(n);
+                auto endExact = std::chrono::high_resolution_clock::now();
+                std::chrono::duration<double> elapsedExact = endExact - startExact;
+
+                auto startLanczos = std::chrono::high_resolution_clock::now();
+                Eigen::VectorXd lanczos_evals = calcNLowestEigenvalueLanczos(A, n).first;
+                auto endLanczos = std::chrono::high_resolution_clock::now();
+                std::chrono::duration<double> elapsedLanczos = endLanczos - startLanczos;
+
+                std::cout << "D = " << D << ", Exact lowest eigenvalue: " << exact_evals 
+                          << ", Lanczos lowest eigenvalues: " << lanczos_evals << std::endl;
+                std::cout << "Elapsed time (Exact): " << elapsedExact.count() << " seconds" << std::endl;
+                std::cout << "Elapsed time (Lanczos): " << elapsedLanczos.count() << " seconds" << std::endl;
+                std::cout << "----------------------------------------" << std::endl;
+
+                // Log results to JSON
+                log << "  \"D_" << D << "\": {\n";
+                log << "    \"exact_eigenvalues\": [";
+                for (int i = 0; i < exact_evals.size(); ++i) {
+                    log << exact_evals(i);
+                    if (i < exact_evals.size() - 1) log << ", ";
+                }
+                log << "],\n";
+                log << "    \"elapsed_time_exact\": " << elapsedExact.count() << ",\n";
+                log << "    \"lanczos_eigenvalues\": [";
+                for (int i = 0; i < lanczos_evals.size(); ++i) {
+                    log << lanczos_evals(i);
+                    if (i < lanczos_evals.size() - 1) log << ", ";
+                }
+                log << "],\n";
+                log << "    \"elapsed_time_lanczos\": " << elapsedLanczos.count() << "\n";
+                if (D < Dmax) {
+                    log << "  },\n";
+                } else {
+                    log << "  }\n";
+                }
+            }
+            log << "}\n";
+        }
+
+        void performADMM(const double alpha, const double rho, const double tolerance = 1e-6, const double mu = 10.0, const double tau = 2.0, const unsigned int max_iter = 100000, const bool norm = false, const bool FrankWolfe = false, std::string logFile = "admm_log.txt") {
             auto start = std::chrono::high_resolution_clock::now();
 
             system.alpha_admm = alpha;
@@ -2612,9 +2849,9 @@ class randomSystem {
                 Gamma_k_1 = solveCG_Gamma_ADMM(B, system.alpha_admm, system.rho_admm, 1e-6, 100000);
 
                 // X's calculation
-                XGamma_k_1 = getXGamma(Gamma_k_1, UGamma_k);
-                XQ_k_1 = getXQ(Gamma_k_1, UQ_k);
-                XG_k_1 = getXG(Gamma_k_1, UG_k);
+                XGamma_k_1 = getXGamma(Gamma_k_1, UGamma_k, norm, FrankWolfe);
+                XQ_k_1 = getXQ(Gamma_k_1, UQ_k, FrankWolfe);
+                XG_k_1 = getXG(Gamma_k_1, UG_k, FrankWolfe);
 
                 // U's calculation
                 UGamma_k_1 = UGamma_k + XGamma_k_1 - Gamma_k_1;
@@ -2691,18 +2928,280 @@ class randomSystem {
 
         // ----------------------------------------------------------------------------
         // Closest PSD matrix with trace and norm constraints
-        Eigen::MatrixXd getClosestGamma(const double alpha, const double bis_tol = 1e-6, const unsigned int max_iter = 100000) {
+        void getClosestGamma(const double alpha, const double bis_tol = 1e-6, const unsigned int max_iter = 100000) {
+            auto start = std::chrono::high_resolution_clock::now();
+
+            system.alpha_closest = alpha;
             Eigen::MatrixXd Gamma = -(1.0 / alpha) * system.K;
             double traceGamma = system.N * (system.N - 1) / 2.0;
             double normGammaMin = (system.N * system.N * (system.N - 1) * (system.N - 1)) / (2.0 * system.M * (system.M - 1));
             double normGammaMax = system.M * (system.N - 1) / 2.0;
             // Choose a random initial guess for the norm of Gamma within the bounds
-            double normGamma = std::rand() / static_cast<double>(RAND_MAX) * (normGammaMax - normGammaMin) + normGammaMin;
+            //double normGamma = std::rand() / static_cast<double>(RAND_MAX) * (normGammaMax - normGammaMin) + normGammaMin;
+            double normGamma = normGammaMin;
+            unsigned int n_norms = 100;
 
-            Eigen::MatrixXd GammaClosest = getFClosestNorm(Gamma, traceGamma, normGamma, bis_tol, max_iter);
-            return GammaClosest;
-        }
+            double energy_old = std::numeric_limits<double>::infinity();
+            double energy_new = 0.0;
+            for (unsigned int i = 0; i < n_norms; i++) {
+                double normGamma_i = normGammaMin + i * (normGammaMax - normGammaMin) / (n_norms - 1);
+                Eigen::MatrixXd GammaClosest_i = getFClosestNorm(Gamma, traceGamma, normGamma_i, bis_tol, max_iter);
+                energy_new = (system.K.array() * GammaClosest_i.array()).sum();
         
+                if (energy_new < energy_old) {
+                    system.Gamma_closest = GammaClosest_i;
+                    system.Eground_closest = energy_new;
+                    energy_old = energy_new;
+                }            
+            }
+
+            std::cout << "Closest Gamma found with energy: " << system.Eground_closest << std::endl;
+            std::cout << "Trace of closest Gamma: " << system.Gamma_closest.trace() << std::endl;
+            std::cout << "Norm of closest Gamma: " << system.Gamma_closest.norm() << std::endl;
+
+            system.durationClosest = std::chrono::duration<double>(std::chrono::high_resolution_clock::now() - start).count();
+        }
+
+        bool test_getFClosestNorm(const unsigned int n_tests) {
+            for (unsigned int i = 0; i < n_tests; i++) {
+                // Generate a random symmetric matrix F, random trace and random norm
+                unsigned int D = system.M * (system.M - 1) / 2;
+                Eigen::MatrixXd F = Eigen::MatrixXd::Random(D, D);
+                F = 0.5 * (F + F.transpose()).eval();
+                double Trace_F = system.N * (system.N - 1) / 2.0; // Fixed trace
+                double Norm_FMin = (system.N * system.N * (system.N - 1) * (system.N - 1)) / (2.0 * system.M * (system.M - 1));
+                double Norm_FMax = (system.N * system.N * (system.N - 1) * (system.N - 1)) / 4.0;
+                double Norm_F = Norm_FMin + (Norm_FMax - Norm_FMin) * ((double) rand() / RAND_MAX);
+                Eigen::MatrixXd F_closest = getFClosestNorm(F, Trace_F, Norm_F, 1e-8, 100000);
+
+                double Trace_F_closest = F_closest.trace();
+                double Norm_F_closest = (F_closest.array() * F_closest.array()).sum();
+                if (std::abs(Trace_F_closest - Trace_F) > 1e-4 || std::abs(Norm_F_closest - Norm_F) > 1e-4) {
+                    std::cerr << "Test failed for getFClosestNorm: Trace_F = " << Trace_F << ", Norm_F = " << Norm_F << ", Trace_F_closest = " << Trace_F_closest << ", Norm_F_closest = " << Norm_F_closest << std::endl;
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        void saveToJsonClosestGamma(const std::string& filename) const {
+            std::ofstream file(filename);
+            if (!file.is_open()) {
+                std::cerr << "Could not open file for writing: " << filename << std::endl;
+                return;
+            }
+
+            file << "{\n";
+            file << "  \"N\": " << system.N << ",\n";
+            file << "  \"M\": " << system.M << ",\n";
+            file << "  \"g\": " << system.g << ",\n";
+            file << "  \"seed\": " << seed << ",\n";
+            file << "  \"alpha\": " << system.alpha_closest << ",\n";
+
+            // Closest Gamma
+            file << "  \"Gamma\": [\n";
+            for (unsigned int i = 0; i < system.Gamma_closest.rows(); i++) {
+                file << "    [";
+                for (unsigned int j = 0; j < system.Gamma_closest.cols(); j++) {
+                    file << system.Gamma_closest(i, j);
+                    if (j < system.Gamma_closest.cols() - 1) file << ", ";
+                }
+                file << "]";
+                if (i < system.Gamma_closest.rows() - 1) file << ",";
+                file << "\n";
+            }
+            file << "  ],\n";
+
+            // Ground state energy
+            double energy = system.Eground_closest;
+            file << "  \"Ground state energy (closest Gamma)\": " << energy << ",\n";
+
+            // Duration
+            double duration = system.durationClosest;
+            file << "  \"Duration (closest Gamma)\": " << duration << "\n";
+
+            file << "}\n";
+        }
+
+        // ----------------------------------------------------------------------------
+        // Comparison of importance of different conditions
+        void calcSmallestEigenval(const std::string method = "ADMM",const std::string& outputFileJson = "smallestEigenval.json") {
+            Eigen::MatrixXd Gamma;
+            if (method == "ADMM") {
+                Gamma = system.Gamma_admm;
+            } else if (method == "Projection") {
+                Gamma = system.Gamma_p;
+            } else if (method == "SDP") {
+                Gamma = system.Gamma;
+            } else {
+                std::cerr << "Unknown method: " << method << std::endl;
+                return;
+            }
+
+            Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolverGamma(Gamma);
+            if (eigensolverGamma.info() != Eigen::Success) {
+                std::cerr << "Eigenvalue decomposition failed!" << std::endl;
+                return;
+            }
+            double MinEigenValGamma = eigensolverGamma.eigenvalues().minCoeff();
+
+            Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolverQ(calcQf_i(Gamma));
+            if (eigensolverQ.info() != Eigen::Success) {
+                std::cerr << "Eigenvalue decomposition failed!" << std::endl;
+                return;
+            }
+            double MinEigenValQ = eigensolverQ.eigenvalues().minCoeff();
+
+            Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolverG(calcGf_i(Gamma));
+            if (eigensolverG.info() != Eigen::Success) {
+                std::cerr << "Eigenvalue decomposition failed!" << std::endl;
+                return;
+            }
+            double MinEigenValG = eigensolverG.eigenvalues().minCoeff();
+
+            // Calculate the saturation ratio
+            double threshold = 1e-6;
+
+            unsigned int dimGamma = Gamma.rows();
+            unsigned int dimQ = calcQf_i(Gamma).rows();
+            unsigned int dimG = calcGf_i(Gamma).rows();
+
+            // Count the number of eigenvalues below the threshold
+            unsigned int countGamma = 0;
+            unsigned int countQ = 0;
+            unsigned int countG = 0;
+
+            Eigen::VectorXd eigenvaluesGamma = eigensolverGamma.eigenvalues();
+            Eigen::VectorXd eigenvaluesQ = eigensolverQ.eigenvalues();
+            Eigen::VectorXd eigenvaluesG = eigensolverG.eigenvalues();
+
+            for (unsigned int i = 0; i < dimGamma; ++i) {
+                if (eigenvaluesGamma(i) < threshold) {
+                    countGamma++;
+                }
+            }
+            for (unsigned int i = 0; i < dimQ; ++i) {
+                if (eigenvaluesQ(i) < threshold) {
+                    countQ++;
+                }
+            }
+            for (unsigned int i = 0; i < dimG; ++i) {
+                if (eigenvaluesG(i) < threshold) {
+                    countG++;
+                }
+            }
+
+            double srGamma = static_cast<double>(countGamma) / dimGamma;
+            double srQ = static_cast<double>(countQ) / dimQ;
+            double srG = static_cast<double>(countG) / dimG;
+
+            std::ofstream file(outputFileJson);
+            if (!file.is_open()) {
+                std::cerr << "Could not open file for writing: " << outputFileJson << std::endl;
+                return;
+            }
+
+            file << "{\n";
+            file << "  \"N\": " << system.N << ",\n";
+            file << "  \"M\": " << system.M << ",\n";
+            file << "  \"g\": " << system.g << ",\n";
+            file << "  \"seed\": " << seed << ",\n";
+            file << "  \"method\": \"" << method << "\",\n";
+            file << "  \"MinEigenValGamma\": " << MinEigenValGamma << ",\n";
+            file << "  \"MinEigenValQ\": " << MinEigenValQ << ",\n";
+            file << "  \"MinEigenValG\": " << MinEigenValG << ",\n";
+            file << "  \"SaturationRatioGamma\": " << srGamma << ",\n";
+            file << "  \"SaturationRatioQ\": " << srQ << ",\n";
+            file << "  \"SaturationRatioG\": " << srG << "\n";
+            file << "}\n";
+        }
+
+        // ----------------------------------------------------------------------------
+        // Saturation ratios for SDP, Dykstra's projection method, and ADMM across M values
+        struct SaturationRatios {
+            double gamma;
+            double q;
+            double g;
+        };
+
+        double calcMatrixSaturationRatio(const Eigen::MatrixXd& mat, double threshold = 1e-6) const {
+            Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolver(mat);
+            if (eigensolver.info() != Eigen::Success) {
+                std::cerr << "Eigenvalue decomposition failed!" << std::endl;
+                return 0.0;
+            }
+            const Eigen::VectorXd& evals = eigensolver.eigenvalues();
+            unsigned int count = 0;
+            for (unsigned int i = 0; i < evals.size(); ++i) {
+                if (evals(i) < threshold) {
+                    count++;
+                }
+            }
+            return static_cast<double>(count) / mat.rows();
+        }
+
+        SaturationRatios calcSaturationRatiosForGamma(const randomSystem& sys, const Eigen::MatrixXd& Gamma, double threshold = 1e-6) const {
+            return {
+                calcMatrixSaturationRatio(Gamma, threshold),
+                calcMatrixSaturationRatio(sys.calcQf_i(Gamma), threshold),
+                calcMatrixSaturationRatio(sys.calcGf_i(Gamma), threshold)
+            };
+        }
+
+        void runSaturationRatiosMultiple(unsigned int N, double g, unsigned int M_min, unsigned int M_max, unsigned int M_step = 1, std::string outputFileJson = "saturationRatios.json") {
+            std::ofstream file(outputFileJson);
+            if (!file.is_open()) {
+                std::cerr << "Could not open file for writing: " << outputFileJson << std::endl;
+                return;
+            }
+
+            double alpha;
+            std::cout << "Enter the value of alpha for the Projection method: ";
+            std::cin >> alpha;
+
+            file << "{\n";
+            file << "  \"N\": " << N << ",\n";
+            file << "  \"g\": " << g << ",\n";
+            file << "  \"seed\": " << seed << ",\n";
+            file << "  \"alpha\": " << alpha << ",\n";
+            file << "  \"results\": [\n";
+
+            for (unsigned int M = M_min; M <= M_max; M += M_step) {
+                randomSystem sys(N, M, g, seed);
+                sys.generateRandomMatrices();
+                sys.performPotentialReduction();
+                sys.performProjectionMethod_Dykstra(alpha);
+                sys.performADMM(alpha, 1.0, 1e-5, 10.0, 2.0, 100000);
+
+                SaturationRatios srSDP = calcSaturationRatiosForGamma(sys, sys.system.Gamma);
+                SaturationRatios srProj = calcSaturationRatiosForGamma(sys, sys.system.Gamma_p);
+                SaturationRatios srADMM = calcSaturationRatiosForGamma(sys, sys.system.Gamma_admm);
+
+                auto writeRatios = [&](const std::string& name, const SaturationRatios& sr, bool trailingComma) {
+                    file << "      \"" << name << "\": {\n";
+                    file << "        \"SaturationRatioGamma\": " << sr.gamma << ",\n";
+                    file << "        \"SaturationRatioQ\": " << sr.q << ",\n";
+                    file << "        \"SaturationRatioG\": " << sr.g << "\n";
+                    file << "      }" << (trailingComma ? "," : "") << "\n";
+                };
+
+                file << "    {\n";
+                file << "      \"M\": " << M << ",\n";
+                writeRatios("SDP", srSDP, true);
+                writeRatios("Projection", srProj, true);
+                writeRatios("ADMM", srADMM, false);
+                file << "    }";
+                if (M + M_step <= M_max) {
+                    file << ",";
+                }
+                file << "\n";
+                file.flush();
+            }
+
+            file << "  ]\n";
+            file << "}\n";
+        }
+
         // ----------------------------------------------------------------------------
         // Comparison of exact diagonalization and SDP and Dykstra's projection method and ADMM
         void runExactDiagAndSDPMultiple(unsigned int N, double g, unsigned int M_min, unsigned int M_max, unsigned int M_step, std::string outputFileJson = "exactDiagSDPcomparison.json") {
