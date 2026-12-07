@@ -44,7 +44,9 @@ int main() {
         std::cout << "13. Run Projection Method for multiple alpha values" << std::endl;
         std::cout << "14. Run Projection Method for multiple step sizes" << std::endl;
         std::cout << "15. Run saturation ratios comparison for multiple M values" << std::endl;
-        std::cout << "16. Exit" << std::endl;
+        std::cout << "16. Run bond-length comparison (H6_bond_lengths)" << std::endl;
+        std::cout << "17. Run geminals comparison" << std::endl;
+        std::cout << "18. Exit" << std::endl;
 
         int choice;
         std::cin >> choice;
@@ -52,6 +54,14 @@ int main() {
         switch (choice) {
             case 1: {
                 sys.loadFromCSV("T_matrix.csv", "V_tensor_flat.csv");
+
+                bool loadEnuclear = false;
+                std::cout << "Load nuclear repulsion energy? (0 for no, 1 for yes): ";
+                std::cin >> loadEnuclear;
+                if (loadEnuclear) {
+                    sys.loadFromCSVEnuc("E_nuc.csv");
+                }
+
                 break;
             }
             case 2: {
@@ -236,6 +246,28 @@ int main() {
             }
 
             case 16: {
+                sys.runBondLengthComparison();
+                break;
+            }
+
+            case 17: {
+                unsigned int M_min;
+                unsigned int M_max;
+                unsigned int M_step;
+                double alpha;
+                std::cout << "Enter the minimum number of 1p-states (M_min): ";
+                std::cin >> M_min;
+                std::cout << "Enter the maximum number of 1p-states (M_max): ";
+                std::cin >> M_max;
+                std::cout << "Enter the step size for 1p-states (M_step): ";
+                std::cin >> M_step;
+                std::cout << "Enter the value of alpha: ";
+                std::cin >> alpha;
+                sys.runGeminalsComparison(N, g, M_min, M_max, M_step, alpha);
+                break;
+            }
+
+            case 18: {
                 running = false;
                 break;
             }

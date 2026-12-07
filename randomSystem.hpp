@@ -11,6 +11,8 @@
 #include <unistd.h>
 #include <stdexcept>
 #include <thread>
+#include <filesystem>
+#include <algorithm>
 
 #include <Eigen/Dense>
 #include <Eigen/Eigenvalues>
@@ -104,6 +106,9 @@ struct System {
     double durationProj;
     double durationADMM;
     double durationClosest;
+
+    // -----------------
+    double E_nuclear = 0.0; // Nuclear repulsion energy contribution of the system
 };
 
 class randomSystem {
@@ -2199,6 +2204,18 @@ class randomSystem {
             //generateHMatrix();
         }
 
+        void loadFromCSVEnuc(const std::string& Enuc_file) {
+            std::ifstream enuc_stream(Enuc_file);
+            if (!enuc_stream.is_open()) {
+                std::cerr << "Could not open file for reading: " << Enuc_file << std::endl;
+                return;
+            }
+            std::string line;
+            if (std::getline(enuc_stream, line)) {
+                system.E_nuclear = std::stod(line);
+            }
+        }
+
         void saveToJson(const std::string& filename) const {
             std::ofstream file(filename);
             if (!file.is_open()) {
@@ -2272,7 +2289,7 @@ class randomSystem {
             // Save eigenenergies
             file << "  \"eigenenergies\": [\n";
             for (unsigned int i = 0; i < system.dimBasis; ++i) {
-                file << "    " << system.exactEnergies[i];
+                file << "    " << system.exactEnergies[i] + system.E_nuclear;
                 if (i < system.dimBasis - 1) file << ",";
                 file << "\n";
             }
@@ -2509,7 +2526,7 @@ class randomSystem {
             file << "  ],\n";
 
             // Ground state energy
-            file << "  \"Ground state energy (SDP)\": " << system.Eground_pr << ",\n";
+            file << "  \"Ground state energy (SDP)\": " << system.Eground_pr + system.E_nuclear << ",\n";
 
             // Duality gap
             file << "  \"Duality gap\": " << system.duality_gap << ",\n";
@@ -2732,7 +2749,7 @@ class randomSystem {
             file << "  ],\n";
 
             // Ground state energy
-            double energy = system.Eground_proj;
+            double energy = system.Eground_proj + system.E_nuclear;
             file << "  \"Ground state energy (Projection method)\": " << energy << ",\n";
             file << "  \"durationProj\": " << system.durationProj << "\n";
 
@@ -2919,7 +2936,7 @@ class randomSystem {
             file << "  ],\n";
 
             // Ground state energy
-            double energy = system.Eground_admm;
+            double energy = system.Eground_admm + system.E_nuclear;
             file << "  \"Ground state energy (ADMM)\": " << energy << ",\n";
             file << "  \"durationADMM\": " << system.durationADMM << "\n";
 
@@ -3117,6 +3134,111 @@ class randomSystem {
         }
 
         // ----------------------------------------------------------------------------
+        // Bond-length scan comparison (FCI from Python + SDP, Projection, ADMM)
+        static double readScalarCSV(const std::string& filename) {
+            std::ifstream f(filename);
+            if (!f.is_open()) {
+                throw std::runtime_error("Could not open scalar CSV file: " + filename);
+            }
+            double val = 0.0;
+            f >> val;
+            return val;
+        }
+
+        void runBondLengthComparison(const std::string& inputDir = "H6_bond_lengths", const std::string& outputFileJson = "bondLengthComparison.json") const {
+            namespace fs = std::filesystem;
+            if (!fs::exists(inputDir) || !fs::is_directory(inputDir)) {
+                std::cerr << "Input directory does not exist: " << inputDir << std::endl;
+                return;
+            }
+
+            std::vector<std::pair<double, fs::path>> points;
+            for (const auto& entry : fs::directory_iterator(inputDir)) {
+                if (!entry.is_directory()) continue;
+                std::string name = entry.path().filename().string();
+                if (name.rfind("R_", 0) == 0) {
+                    try {
+                        double R = std::stod(name.substr(2));
+                        points.emplace_back(R, entry.path());
+                    } catch (...) {
+                        continue;
+                    }
+                }
+            }
+
+            std::sort(points.begin(), points.end(),
+                      [](const auto& a, const auto& b) { return a.first < b.first; });
+
+            if (points.empty()) {
+                std::cerr << "No R_* subdirectories found in: " << inputDir << std::endl;
+                return;
+            }
+
+            double alpha;
+            std::cout << "Enter the value of alpha for the Projection method: ";
+            std::cin >> alpha;
+
+            std::ofstream file(outputFileJson);
+            if (!file.is_open()) {
+                std::cerr << "Could not open file for writing: " << outputFileJson << std::endl;
+                return;
+            }
+
+            file << "{\n";
+            file << "  \"N\": " << system.N << ",\n";
+            file << "  \"M\": " << system.M << ",\n";
+            file << "  \"g\": 1.0,\n";
+            file << "  \"alpha\": " << alpha << ",\n";
+            file << "  \"results\": [\n";
+
+            for (size_t idx = 0; idx < points.size(); ++idx) {
+                double R = points[idx].first;
+                const fs::path& dir = points[idx].second;
+
+                std::string t_file = (dir / "T_matrix.csv").string();
+                std::string v_file = (dir / "V_tensor_flat.csv").string();
+                double E_nuc = readScalarCSV((dir / "E_nuc.csv").string());
+                double E_fci = readScalarCSV((dir / "E_fci.csv").string());
+
+                std::cout << "Running bond length R = " << R << " A..." << std::endl;
+
+                randomSystem sys(system.N, system.M, 1.0, seed);
+                sys.loadFromCSV(t_file, v_file);
+                sys.performPotentialReduction();
+                sys.performProjectionMethod_Dykstra(alpha);
+                sys.performADMM(alpha, 1.0, 1e-5, 10.0, 2.0, 100000);
+
+                double E_SDP_elec = sys.system.Eground_pr;
+                double E_proj_elec = sys.system.Eground_proj;
+                double E_ADMM_elec = sys.system.Eground_admm;
+
+                file << "    {\n";
+                file << "      \"R\": " << R << ",\n";
+                file << "      \"E_nuc\": " << E_nuc << ",\n";
+                file << "      \"E_FCI\": " << E_fci << ",\n";
+                file << "      \"E_SDP\": " << (E_SDP_elec + E_nuc) << ",\n";
+                file << "      \"E_proj\": " << (E_proj_elec + E_nuc) << ",\n";
+                file << "      \"E_ADMM\": " << (E_ADMM_elec + E_nuc) << ",\n";
+                file << "      \"E_SDP_elec\": " << E_SDP_elec << ",\n";
+                file << "      \"E_proj_elec\": " << E_proj_elec << ",\n";
+                file << "      \"E_ADMM_elec\": " << E_ADMM_elec << ",\n";
+                file << "      \"durationPr\": " << sys.system.durationPr << ",\n";
+                file << "      \"durationProj\": " << sys.system.durationProj << ",\n";
+                file << "      \"durationADMM\": " << sys.system.durationADMM << "\n";
+                file << "    }";
+                if (idx + 1 < points.size()) {
+                    file << ",";
+                }
+                file << "\n";
+                file.flush();
+            }
+
+            file << "  ]\n";
+            file << "}\n";
+            std::cout << "Saved bond-length comparison to " << outputFileJson << std::endl;
+        }
+
+        // ----------------------------------------------------------------------------
         // Saturation ratios for SDP, Dykstra's projection method, and ADMM across M values
         struct SaturationRatios {
             double gamma;
@@ -3278,11 +3400,11 @@ class randomSystem {
                     file << "\n";
                 }
                 file << "      ],\n";
-                file << "      \"E_exact\": " << system.system.exactEnergies.minCoeff() << ",\n";
-                file << "      \"E_SDP\": " << system.system.Eground_pr << ",\n";
-                file << "      \"E_proj\": " << system.system.Eground_proj << ",\n";
+                file << "      \"E_exact\": " << system.system.exactEnergies.minCoeff() + system.system.E_nuclear << ",\n";
+                file << "      \"E_SDP\": " << system.system.Eground_pr + system.system.E_nuclear << ",\n";
+                file << "      \"E_proj\": " << system.system.Eground_proj + system.system.E_nuclear << ",\n";
                 file << "      \"Duality gap\": " << system.system.duality_gap << ",\n";
-                file << "      \"E_ADMM\": " << system.system.Eground_admm << ",\n";
+                file << "      \"E_ADMM\": " << system.system.Eground_admm + system.system.E_nuclear << ",\n";
                 file << "      \"durationDiag\": " << system.system.durationDiag << ",\n";
                 file << "      \"durationPr\": " << system.system.durationPr << ",\n";
                 file << "      \"durationProj\": " << system.system.durationProj << ",\n";
@@ -3380,11 +3502,11 @@ class randomSystem {
                     file << "\n";
                 }
                 file << "      ],\n";
-                file << "      \"E_exact\": " << system.exactEnergies.minCoeff() << ",\n";
-                file << "      \"E_SDP\": " << system.Eground_pr << ",\n";
-                file << "      \"E_proj\": " << system.Eground_proj << ",\n";
+                file << "      \"E_exact\": " << system.exactEnergies.minCoeff() + system.E_nuclear << ",\n";
+                file << "      \"E_SDP\": " << system.Eground_pr + system.E_nuclear << ",\n";
+                file << "      \"E_proj\": " << system.Eground_proj + system.E_nuclear << ",\n";
                 file << "      \"Duality gap\": " << system.duality_gap << ",\n";
-                file << "      \"E_ADMM\": " << system.Eground_admm << ",\n";
+                file << "      \"E_ADMM\": " << system.Eground_admm + system.E_nuclear << ",\n";
                 file << "      \"durationDiag\": " << system.durationDiag << ",\n";
                 file << "      \"durationPr\": " << system.durationPr << ",\n";
                 file << "      \"durationProj\": " << system.durationProj << "\n";
@@ -3433,7 +3555,7 @@ class randomSystem {
                     file << "\n";
                 }
                 file << "      ],\n";
-                file << "      \"E_proj\": " << system.Eground_proj << ",\n";
+                file << "      \"E_proj\": " << system.Eground_proj + system.E_nuclear << ",\n";
                 file << "      \"durationProj\": " << system.durationProj << "\n";
                 file << "    }";
                 if (i + 1 < n_alpha) {
@@ -3482,7 +3604,7 @@ class randomSystem {
                     file << "\n";
                 }
                 file << "      ],\n";
-                file << "      \"E_proj\": " << system.Eground_proj << ",\n";
+                file << "      \"E_proj\": " << system.Eground_proj + system.E_nuclear << ",\n";
                 file << "      \"durationProj\": " << system.durationProj << "\n";
                 file << "    }";
                 file << ",";
@@ -3508,12 +3630,131 @@ class randomSystem {
                 file << "\n";
             }
             file << "      ],\n";
-            file << "      \"E_proj\": " << system.Eground_pr << ",\n";
+            file << "      \"E_proj\": " << system.Eground_pr + system.E_nuclear << ",\n";
             file << "      \"durationProj\": " << system.durationPr << "\n";
             file << "    }\n";
 
             file << "\n  ]\n";
             file << "}\n";
+        }
+
+        // Comparison of the geminials of exact diagonalization, SDP, Dykstra's projection and ADMM for different M values
+        void runGeminalsComparison(unsigned int N, double g, unsigned int M_min, unsigned int M_max, unsigned int M_step, double alpha, std::string outputFileJson = "geminalsComparison.json") {
+            std::ofstream file(outputFileJson);
+            if (!file.is_open()) {
+                std::cerr << "Could not open file for writing: " << outputFileJson << std::endl;
+                return;
+            }
+
+            file << "{\n";
+            file << "  \"N\": " << N << ",\n";
+            file << "  \"g\": " << g << ",\n";
+            file << "  \"seed\": " << seed << ",\n";
+            file << "  \"alpha\": " << alpha << ",\n";
+            file << "  \"results\": [\n";
+            file.flush();
+
+            for (unsigned int M = M_min; M <= M_max; M += M_step) {
+                randomSystem system(N, M, g, seed);
+                system.generateRandomMatrices();
+                system.diagonalizeH();
+                system.performPotentialReduction();
+                system.performProjectionMethod_Dykstra(alpha);
+                system.performADMM(0.0, 1.0, 1e-5, 10.0, 2.0, 100000);
+
+                // Calculating geminals in increasing order of eigenvalues
+                Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolverExact(system.system.Gamma_exact);
+                Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolverSDP(system.system.Gamma);
+                Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolverProj(system.system.Gamma_p);
+                Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> eigensolverADMM(system.system.Gamma_admm);
+
+                Eigen::MatrixXd geminalsExact = eigensolverExact.eigenvectors();
+                Eigen::MatrixXd geminalsSDP = eigensolverSDP.eigenvectors();
+                Eigen::MatrixXd geminalsProj = eigensolverProj.eigenvectors();
+                Eigen::MatrixXd geminalsADMM = eigensolverADMM.eigenvectors();
+
+                Eigen::VectorXd eigenvaluesExact = eigensolverExact.eigenvalues();
+                Eigen::VectorXd eigenvaluesSDP = eigensolverSDP.eigenvalues();
+                Eigen::VectorXd eigenvaluesProj = eigensolverProj.eigenvalues();
+                Eigen::VectorXd eigenvaluesADMM = eigensolverADMM.eigenvalues();
+
+                Eigen::VectorXd overlapExactSDP = Eigen::VectorXd::Zero(eigenvaluesExact.size());
+                Eigen::VectorXd overlapExactProj = Eigen::VectorXd::Zero(eigenvaluesExact.size());
+                Eigen::VectorXd overlapExactADMM = Eigen::VectorXd::Zero(eigenvaluesExact.size());
+                for (unsigned int i = 0; i < eigenvaluesExact.size(); ++i) {
+                    overlapExactSDP(i) = std::abs(geminalsExact.col(i).dot(geminalsSDP.col(i)));
+                    overlapExactProj(i) = std::abs(geminalsExact.col(i).dot(geminalsProj.col(i)));
+                    overlapExactADMM(i) = std::abs(geminalsExact.col(i).dot(geminalsADMM.col(i)));
+                }
+
+                file << "    {\n";
+                file << "      \"M\": " << M << ",\n";
+                file << "      \"geminalsExact\": [\n";
+                for (unsigned int i = 0; i < geminalsExact.rows(); ++i) {
+                    file << "        [";
+                    for (unsigned int j = 0; j < geminalsExact.cols(); ++j) {
+                        file << geminalsExact(i, j);
+                        if (j < geminalsExact.cols() - 1) file << ", ";
+                    }
+                    file << "]" << (i < geminalsExact.rows() - 1 ? "," : "") << "\n";
+                }
+                file << "      ],\n";
+                file << "      \"geminalsSDP\": [\n";
+                for (unsigned int i = 0; i < geminalsSDP.rows(); ++i) {
+                    file << "        [";
+                    for (unsigned int j = 0; j < geminalsSDP.cols(); ++j) {
+                        file << geminalsSDP(i, j);
+                        if (j < geminalsSDP.cols() - 1) file << ", ";
+                    }
+                    file << "]" << (i < geminalsSDP.rows() - 1 ? "," : "") << "\n";
+                }
+                file << "      ],\n";
+                file << "      \"geminalsProj\": [\n";
+                for (unsigned int i = 0; i < geminalsProj.rows(); ++i) {
+                    file << "        [";
+                    for (unsigned int j = 0; j < geminalsProj.cols(); ++j) {
+                        file << geminalsProj(i, j);
+                        if (j < geminalsProj.cols() - 1) file << ", ";
+                    }
+                    file << "]" << (i < geminalsProj.rows() - 1 ? "," : "") << "\n";
+                }
+                file << "      ],\n";
+                file << "      \"geminalsADMM\": [\n";
+                for (unsigned int i = 0; i < geminalsADMM.rows(); ++i) {
+                    file << "        [";
+                    for (unsigned int j = 0; j < geminalsADMM.cols(); ++j) {
+                        file << geminalsADMM(i, j);
+                        if (j < geminalsADMM.cols() - 1) file << ", ";
+                    }
+                    file << "]" << (i < geminalsADMM.rows() - 1 ? "," : "") << "\n";
+                }
+                file << "      ],\n";
+                file << "      \"overlapExactSDP\": [\n";
+                for (unsigned int i = 0; i < overlapExactSDP.size(); ++i) {
+                    file << "        " << overlapExactSDP[i] << (i < overlapExactSDP.size() - 1 ? ",\n" : "\n");
+                }
+                file << "      ],\n";
+                file << "      \"overlapExactProj\": [\n";
+                for (unsigned int i = 0; i < overlapExactProj.size(); ++i) {
+                    file << "        " << overlapExactProj[i] << (i < overlapExactProj.size() - 1 ? ",\n" : "\n");
+                }
+                file << "      ],\n";
+                file << "      \"overlapExactADMM\": [\n";
+                for (unsigned int i = 0; i < overlapExactADMM.size(); ++i) {
+                    file << "        " << overlapExactADMM[i] << (i < overlapExactADMM.size() - 1 ? ",\n" : "\n");
+                }
+                file << "      ]\n";
+                if (M + M_step <= M_max) {
+                    file << "    },\n";
+                } else {
+                    file << "    }\n";
+                }
+            }
+
+            file << "  ]\n";
+            file << "}\n";
+
+            file.flush();
         }
 
         // ----------------------------------------------------------------------------
